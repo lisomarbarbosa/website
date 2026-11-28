@@ -10,6 +10,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'inteligencia-artificial-e-responsabilidade-civil-quem-responde-pelos-danos',
+    title: 'Inteligência Artificial e Responsabilidade Civil: Quem Responde pelos Danos?',
+    excerpt: 'Entenda como a legislação brasileira trata a responsabilidade civil por danos de inteligência artificial, do CDC à LGPD e o novo marco regulatório.',
+    date: '2026-11-28',
+    readTime: '10 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'estelionato-eletronico-e-o-direito-penal-penas-protecao-e-direitos-da-vitima',
     title: 'Estelionato Eletrônico e o Direito Penal: Penas, Proteção e Direitos da Vítima',
     excerpt: 'Entenda a tipificação do estelionato eletrônico pela Lei 14.155/2021, a responsabilidade dos bancos, o mecanismo de devolução do Pix e como agir em casos de fraudes na internet.',

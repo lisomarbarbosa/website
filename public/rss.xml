@@ -5,7 +5,16 @@
     <link>https://www.lisomarbarbosa.adv.br/</link>
     <description>Conteúdos jurídicos sobre Direito Digital, LGPD, privacidade, tecnologia e direitos online.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 27 Nov 2026 22:28:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:39:54 GMT</lastBuildDate>
+    <item>
+      <title>Inteligência Artificial e Responsabilidade Civil: Quem Responde pelos Danos?</title>
+      <link>https://www.lisomarbarbosa.adv.br/artigos/inteligencia-artificial-e-responsabilidade-civil-quem-responde-pelos-danos</link>
+      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/inteligencia-artificial-e-responsabilidade-civil-quem-responde-pelos-danos</guid>
+      <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Entenda como a legislação brasileira trata a responsabilidade civil por danos de inteligência artificial, do CDC à LGPD e o novo marco regulatório.</description>
+      <category>Direito Digital</category>
+      <media:content url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+    </item>
     <item>
       <title>Estelionato Eletrônico e o Direito Penal: Penas, Proteção e Direitos da Vítima</title>
       <link>https://www.lisomarbarbosa.adv.br/artigos/estelionato-eletronico-e-o-direito-penal-penas-protecao-e-direitos-da-vitima</link>
@@ -896,15 +905,6 @@
       <description>Entenda como calúnia e injúria ocorrem online, quais provas coletar, a legislação aplicável e passos práticos para se proteger e buscar reparação.</description>
       <category>Direito Digital</category>
       <media:content url="https://images.unsplash.com/photo-1718241905916-1f9786324de9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5ODM3MzUxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
-    </item>
-    <item>
-      <title>Ataques Virtuais e Responsabilidade Civil: Como Funciona a Reparação de Danos na Era Digital</title>
-      <link>https://www.lisomarbarbosa.adv.br/artigos/ataques-virtuais-e-responsabilidade-civil-como-funciona-a-reparacao-de-danos-na-era-digital</link>
-      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/ataques-virtuais-e-responsabilidade-civil-como-funciona-a-reparacao-de-danos-na-era-digital</guid>
-      <pubDate>Sat, 19 Sep 2026 15:00:00 GMT</pubDate>
-      <description>Entenda como a legislação brasileira trata os ataques virtuais, de quem é a responsabilidade pelos prejuízos e como buscar a reparação de danos materiais e morais na justiça.</description>
-      <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1536926568015-57bb3c08fe10?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5ODIwNzkyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
     </item>
   </channel>
 </rss>
