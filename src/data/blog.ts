@@ -10,6 +10,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'responsabilidade-dos-provedores-de-internet-no-brasil-regras-excecoes-e-o-marco-civil',
+    title: 'Responsabilidade dos provedores de internet no Brasil: regras, exceções e o Marco Civil',
+    excerpt: 'Compreenda a responsabilidade dos provedores de internet e redes sociais no Brasil segundo o Marco Civil, CDC e LGPD. Saiba quando cabe indenização e remoção.',
+    date: '2026-11-29',
+    readTime: '9 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1790746442371-81ac708d5325?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTcxNjA4fA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'inteligencia-artificial-e-responsabilidade-civil-quem-responde-pelos-danos',
     title: 'Inteligência Artificial e Responsabilidade Civil: Quem Responde pelos Danos?',
     excerpt: 'Entenda como a legislação brasileira trata a responsabilidade civil por danos de inteligência artificial, do CDC à LGPD e o novo marco regulatório.',
