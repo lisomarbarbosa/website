@@ -10,6 +10,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'ofensas-nas-redes-sociais-limites-da-liberdade-de-expressao-e-consequencias-juridicas',
+    title: 'Ofensas nas Redes Sociais: Limites da Liberdade de Expressão e Consequências Jurídicas',
+    excerpt: 'Entenda os impactos jurídicos de ofensas na internet, a diferença entre crimes contra a honra, indenizações por danos morais e a correta preservação de provas segundo o Direito Digital.',
+    date: '2026-11-29',
+    readTime: '8 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1645570990200-2701a49d45ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTg4Mjk4fA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'responsabilidade-dos-provedores-de-internet-no-brasil-regras-excecoes-e-o-marco-civil',
     title: 'Responsabilidade dos provedores de internet no Brasil: regras, exceções e o Marco Civil',
     excerpt: 'Compreenda a responsabilidade dos provedores de internet e redes sociais no Brasil segundo o Marco Civil, CDC e LGPD. Saiba quando cabe indenização e remoção.',
