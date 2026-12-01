@@ -10,6 +10,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'e-commerce-e-o-direito-de-arrependimento-guia-juridico-completo-do-consumidor',
+    title: 'E-commerce e o Direito de Arrependimento: Guia Jurídico Completo do Consumidor',
+    excerpt: 'Compreenda o direito de arrependimento em compras online segundo o CDC, Decreto do E-commerce e jurisprudência do STJ. Conheça seus direitos e deveres.',
+    date: '2026-12-01',
+    readTime: '8 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDk5MTM2fA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'ofensas-nas-redes-sociais-limites-da-liberdade-de-expressao-e-consequencias-juridicas',
     title: 'Ofensas nas Redes Sociais: Limites da Liberdade de Expressão e Consequências Jurídicas',
     excerpt: 'Entenda os impactos jurídicos de ofensas na internet, a diferença entre crimes contra a honra, indenizações por danos morais e a correta preservação de provas segundo o Direito Digital.',
