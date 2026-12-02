@@ -10,6 +10,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'responsabilidade-por-publicacao-de-conteudo-ilicito-na-internet',
+    title: 'Responsabilidade por publicação de conteúdo ilícito na internet',
+    excerpt: 'Entenda quem responde por conteúdos ilegais online, quais leis se aplicam e como proteger seus direitos.',
+    date: '2026-12-02',
+    readTime: '8 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1645562249772-970ddfe33cd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjEzMzIxfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'e-commerce-e-o-direito-de-arrependimento-guia-juridico-completo-do-consumidor',
     title: 'E-commerce e o Direito de Arrependimento: Guia Jurídico Completo do Consumidor',
     excerpt: 'Compreenda o direito de arrependimento em compras online segundo o CDC, Decreto do E-commerce e jurisprudência do STJ. Conheça seus direitos e deveres.',
