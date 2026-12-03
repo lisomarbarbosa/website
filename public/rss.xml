@@ -5,7 +5,16 @@
     <link>https://www.lisomarbarbosa.adv.br/</link>
     <description>Conteúdos jurídicos sobre Direito Digital, LGPD, privacidade, tecnologia e direitos online.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:56:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:24:23 GMT</lastBuildDate>
+    <item>
+      <title>Responsabilidade Civil por Danos na Internet: Guia Completo Sobre Seus Direitos</title>
+      <link>https://www.lisomarbarbosa.adv.br/artigos/responsabilidade-civil-por-danos-na-internet-guia-completo-sobre-seus-direitos</link>
+      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/responsabilidade-civil-por-danos-na-internet-guia-completo-sobre-seus-direitos</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Entenda como funciona a responsabilidade civil por danos morais e materiais na internet, o papel do Marco Civil, LGPD e como buscar a devida reparação judicial.</description>
+      <category>Direito Digital</category>
+      <media:content url="https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+    </item>
     <item>
       <title>Provas digitais: importância, validade e boas práticas no processo judicial</title>
       <link>https://www.lisomarbarbosa.adv.br/artigos/provas-digitais-importancia-validade-e-boas-praticas-no-processo-judicial</link>
@@ -896,15 +905,6 @@
       <description>Entenda os tipos de crimes contra a honra praticados online, a legislação aplicável e passos práticos para denunciar e se prevenir.</description>
       <category>Direito Digital</category>
       <media:content url="https://images.unsplash.com/photo-1573164713988-8665fc963095?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwMzQyNDMzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
-    </item>
-    <item>
-      <title>Estelionato Eletrônico e Direito Penal: Direitos, Provas e Responsabilidades das Instituições</title>
-      <link>https://www.lisomarbarbosa.adv.br/artigos/estelionato-eletronico-e-direito-penal-direitos-provas-e-responsabilidades-das-instituicoes</link>
-      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/estelionato-eletronico-e-direito-penal-direitos-provas-e-responsabilidades-das-instituicoes</guid>
-      <pubDate>Thu, 24 Sep 2026 15:00:00 GMT</pubDate>
-      <description>Entenda o crime de estelionato eletrônico no Direito Penal brasileiro, a responsabilidade das instituições financeiras, o mecanismo do Pix e como reaver seus valores.</description>
-      <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1782338938305-9c52ddef6bdc?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwMjU2NDcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
     </item>
   </channel>
 </rss>

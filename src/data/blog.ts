@@ -10,6 +10,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'responsabilidade-civil-por-danos-na-internet-guia-completo-sobre-seus-direitos',
+    title: 'Responsabilidade Civil por Danos na Internet: Guia Completo Sobre Seus Direitos',
+    excerpt: 'Entenda como funciona a responsabilidade civil por danos morais e materiais na internet, o papel do Marco Civil, LGPD e como buscar a devida reparação judicial.',
+    date: '2026-12-03',
+    readTime: '9 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'provas-digitais-importancia-validade-e-boas-praticas-no-processo-judicial',
     title: 'Provas digitais: importância, validade e boas práticas no processo judicial',
     excerpt: 'Entenda como as provas digitais são reguladas, admitidas e preservadas no Brasil, com base no CPC, Marco Civil, LGPD e jurisprudência dos tribunais superiores.',
