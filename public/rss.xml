@@ -5,7 +5,16 @@
     <link>https://www.lisomarbarbosa.adv.br/</link>
     <description>Conteúdos jurídicos sobre Direito Digital, LGPD, privacidade, tecnologia e direitos online.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:08:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:56:19 GMT</lastBuildDate>
+    <item>
+      <title>Provas digitais: importância, validade e boas práticas no processo judicial</title>
+      <link>https://www.lisomarbarbosa.adv.br/artigos/provas-digitais-importancia-validade-e-boas-praticas-no-processo-judicial</link>
+      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/provas-digitais-importancia-validade-e-boas-praticas-no-processo-judicial</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Entenda como as provas digitais são reguladas, admitidas e preservadas no Brasil, com base no CPC, Marco Civil, LGPD e jurisprudência dos tribunais superiores.</description>
+      <category>Direito Digital</category>
+      <media:content url="https://images.unsplash.com/photo-1791940279125-0dc93cab782c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjkxNzc4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+    </item>
     <item>
       <title>Responsabilidade por publicação de conteúdo ilícito na internet</title>
       <link>https://www.lisomarbarbosa.adv.br/artigos/responsabilidade-por-publicacao-de-conteudo-ilicito-na-internet</link>
@@ -896,15 +905,6 @@
       <description>Entenda o crime de estelionato eletrônico no Direito Penal brasileiro, a responsabilidade das instituições financeiras, o mecanismo do Pix e como reaver seus valores.</description>
       <category>Direito Digital</category>
       <media:content url="https://images.unsplash.com/photo-1782338938305-9c52ddef6bdc?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwMjU2NDcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
-    </item>
-    <item>
-      <title>Proteção de dados pessoais e responsabilidade no ambiente digital</title>
-      <link>https://www.lisomarbarbosa.adv.br/artigos/protecao-de-dados-pessoais-e-responsabilidade-no-ambiente-digital</link>
-      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/protecao-de-dados-pessoais-e-responsabilidade-no-ambiente-digital</guid>
-      <pubDate>Wed, 23 Sep 2026 15:00:00 GMT</pubDate>
-      <description>Entenda os pilares da LGPD, Marco Civil e CDC para garantir direitos e definir responsabilidades no tratamento de dados online.</description>
-      <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1782330300716-63c167c5efac?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwMTg2OTE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
     </item>
   </channel>
 </rss>

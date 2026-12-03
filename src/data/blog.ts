@@ -10,6 +10,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'provas-digitais-importancia-validade-e-boas-praticas-no-processo-judicial',
+    title: 'Provas digitais: importância, validade e boas práticas no processo judicial',
+    excerpt: 'Entenda como as provas digitais são reguladas, admitidas e preservadas no Brasil, com base no CPC, Marco Civil, LGPD e jurisprudência dos tribunais superiores.',
+    date: '2026-12-03',
+    readTime: '11 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1791940279125-0dc93cab782c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjkxNzc4fA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'responsabilidade-por-publicacao-de-conteudo-ilicito-na-internet',
     title: 'Responsabilidade por publicação de conteúdo ilícito na internet',
     excerpt: 'Entenda quem responde por conteúdos ilegais online, quais leis se aplicam e como proteger seus direitos.',
