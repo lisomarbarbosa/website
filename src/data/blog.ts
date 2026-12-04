@@ -10,6 +10,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'assinaturas-eletronicas-e-validade-dos-negocios-juridicos-no-brasil',
+    title: 'Assinaturas Eletrônicas e Validade dos Negócios Jurídicos no Brasil',
+    excerpt: 'Entenda as diferenças entre assinatura simples, avançada e qualificada e garanta a validade jurídica dos seus contratos digitais segundo a Lei 14.063/2020.',
+    date: '2026-12-04',
+    readTime: '10 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-juridico',
     title: 'Remoção de Conteúdo Online e Responsabilidade das Plataformas: Guia Jurídico',
     excerpt: 'Saiba como remover conteúdos ofensivos na internet, a responsabilidade das redes sociais e os caminhos legais segundo o Marco Civil da Internet e a LGPD.',
