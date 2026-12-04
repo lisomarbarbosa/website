@@ -10,6 +10,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-juridico',
+    title: 'Remoção de Conteúdo Online e Responsabilidade das Plataformas: Guia Jurídico',
+    excerpt: 'Saiba como remover conteúdos ofensivos na internet, a responsabilidade das redes sociais e os caminhos legais segundo o Marco Civil da Internet e a LGPD.',
+    date: '2026-12-04',
+    readTime: '9 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1691415721029-88422e242cfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDAyNTkyfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'responsabilidade-civil-por-danos-na-internet-guia-completo-sobre-seus-direitos',
     title: 'Responsabilidade Civil por Danos na Internet: Guia Completo Sobre Seus Direitos',
     excerpt: 'Entenda como funciona a responsabilidade civil por danos morais e materiais na internet, o papel do Marco Civil, LGPD e como buscar a devida reparação judicial.',
