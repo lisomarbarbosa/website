@@ -1,5 +1,6 @@
 import { Facebook, Instagram, Linkedin, Mail, Phone, MapPin, Youtube } from "lucide-react";
 import { SiTiktok, SiSubstack } from "react-icons/si";
+import { Link } from "react-router-dom";
 import logo from "@/assets/optimized/logo.png";
 import { getScrollBehavior } from "@/lib/utils";
 
@@ -28,9 +29,9 @@ const Footer = () => {
   ];
 
   const legalLinks = [
-    { label: "Política de Privacidade", href: "#" },
-    { label: "Termos de Uso", href: "#" },
-    { label: "LGPD", href: "#" },
+    { label: "Política de Privacidade", href: "/politica-de-privacidade" },
+    { label: "Termos de Uso", href: "/termos-de-uso" },
+    { label: "LGPD", href: "/lgpd" },
   ];
 
   return (
@@ -113,12 +114,12 @@ const Footer = () => {
               <ul className="space-y-3">
                 {legalLinks.map((link, index) => (
                   <li key={index}>
-                    <a
-                      href={link.href}
+                    <Link
+                      to={link.href}
                       className="text-foreground/70 hover:text-primary transition-smooth text-sm"
                     >
                       {link.label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>

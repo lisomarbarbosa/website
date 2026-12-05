@@ -22,7 +22,10 @@ if (missingContent.length > 0) {
 
 const urls = [
   BASE_URL,
-  `${BASE_URL}/artigos`,
+  `${BASE_URL}/blog`,
+  `${BASE_URL}/lgpd`,
+  `${BASE_URL}/termos-de-uso`,
+  `${BASE_URL}/politica-de-privacidade`,
   ...blogSlugs.map(slug => `${BASE_URL}/artigos/${slug}`)
 ];
 

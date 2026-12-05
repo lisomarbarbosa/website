@@ -9,6 +9,7 @@ import Index from "./pages/Index";
 
 const BlogPage = lazy(() => import("./pages/BlogPage"));
 const ArticlePage = lazy(() => import("./pages/ArticlePage"));
+const LegalPage = lazy(() => import("./pages/LegalPage"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 const queryClient = new QueryClient();
@@ -25,6 +26,18 @@ const App = () => (
               <Route path="/" element={<Index />} />
               <Route path="/blog" element={<BlogPage />} />
               <Route path="/artigos/:slug" element={<ArticlePage />} />
+              <Route
+                path="/lgpd"
+                element={<LegalPage documentId="lgpd" />}
+              />
+              <Route
+                path="/termos-de-uso"
+                element={<LegalPage documentId="terms" />}
+              />
+              <Route
+                path="/politica-de-privacidade"
+                element={<LegalPage documentId="privacy" />}
+              />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>
