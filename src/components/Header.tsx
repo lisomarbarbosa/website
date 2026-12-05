@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/optimized/logo.png";
 import ThemeToggle from "@/components/ThemeToggle";
 import { useNavigate, useLocation } from "react-router-dom";
 import { getScrollBehavior } from "@/lib/utils";
@@ -79,7 +78,9 @@ const Header = () => {
             className="flex items-center space-x-3 group"
           >
             <img
-              src={logo}
+              src="/logo.png"
+              srcSet="/logo-192.png 192w, /logo.png 320w"
+              sizes="(min-width: 1024px) 96px, (min-width: 640px) 128px, 96px"
               alt="Lisomar Barbosa Advocacia"
               width={320}
               height={320}

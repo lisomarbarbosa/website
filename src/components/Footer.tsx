@@ -1,7 +1,6 @@
 import { Facebook, Instagram, Linkedin, Mail, Phone, MapPin, Youtube } from "lucide-react";
 import { SiTiktok, SiSubstack } from "react-icons/si";
 import { Link } from "react-router-dom";
-import logo from "@/assets/optimized/logo.png";
 import { getScrollBehavior } from "@/lib/utils";
 
 const Footer = () => {
@@ -43,7 +42,9 @@ const Footer = () => {
             {/* Brand Column */}
             <div className="lg:col-span-1 text-center md:text-left">
               <img
-                src={logo}
+                src="/logo.png"
+                srcSet="/logo-192.png 192w, /logo.png 320w"
+                sizes="112px"
                 alt="Lisomar Barbosa Advocacia"
                 width={320}
                 height={320}
