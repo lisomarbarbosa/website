@@ -1,4 +1,3 @@
-import { copyFileSync } from "fs";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
@@ -10,16 +9,7 @@ export default defineConfig(({ mode }) => ({
     host: mode === "development" ? "::" : "www.lisomarbarbosa.adv.br",
     port: 8080,
   },
-  // Plugins
-  plugins: [
-    react(),
-    {
-      name: "copy-to-404",
-      writeBundle() {
-        copyFileSync("dist/index.html", "dist/404.html");
-      },
-    },
-  ],
+  plugins: [react()],
   // Resolução de aliases
   resolve: {
     alias: {
