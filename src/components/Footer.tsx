@@ -139,7 +139,7 @@ const Footer = () => {
                 <li className="flex items-start gap-3">
                   <Mail size={18} className="text-primary flex-shrink-0 mt-0.5" />
                   <div>
-                    <a href="mailto:advlisomarbarbosa@gmail.com" className="text-sm text-foreground/70 hover:text-primary transition-smooth break-all">
+                    <a href="mailto:lisomarbarbosa.adv@gmail.com" className="text-sm text-foreground/70 hover:text-primary transition-smooth break-all">
                       lisomarbarbosa.adv@gmail.com
                     </a>
                   </div>
