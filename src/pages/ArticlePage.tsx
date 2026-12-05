@@ -18,6 +18,7 @@ import { blogPosts } from "@/data/blog";
 import { buildArticleSchema, buildBreadcrumbSchema } from "@/lib/schema";
 import ReactMarkdown, { Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
+import AdSenseLoader from "@/components/AdSenseLoader";
 
 const contentModules = import.meta.glob<{ content: string }>("../content/blog/*.ts");
 
@@ -237,6 +238,7 @@ const ArticlePage = () => {
 
   return (
     <>
+      <AdSenseLoader />
       <Helmet>
         <title>{post.title} | Lisomar Barbosa | Direito Digital</title>
         <meta name="description" content={post.excerpt} />

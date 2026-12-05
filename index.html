@@ -28,13 +28,6 @@
       content="advocacia digital, direito digital, LGPD, proteção de dados, crimes cibernéticos, marco civil da internet, advogado tecnologia, privacidade online, segurança da informação, consultoria jurídica digital"
     />
 
-    <meta name="robots" content="index,follow" />
-
-    <link
-      rel="canonical"
-      href="https://www.lisomarbarbosa.adv.br"
-    />
-
     <meta
       name="author"
       content="Lisomar Barbosa Advocacia"
@@ -50,36 +43,6 @@
       name="msvalidate.01"
       content="C2F61A32774730BC2F5A56BEE29A93BA"
     />
-
-    <!-- Delay AdSense until the page is ready or the visitor interacts. -->
-    <script>
-      (() => {
-        let adsLoaded = false;
-        const events = ["scroll", "pointerdown", "keydown"];
-        const loadAds = () => {
-          if (adsLoaded) return;
-          adsLoaded = true;
-          events.forEach((event) =>
-            window.removeEventListener(event, loadAds)
-          );
-          const script = document.createElement("script");
-          script.async = true;
-          script.crossOrigin = "anonymous";
-          script.src =
-            "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3852156013923150";
-          document.head.appendChild(script);
-        };
-
-        events.forEach((event) =>
-          window.addEventListener(event, loadAds, { once: true, passive: true })
-        );
-        window.addEventListener(
-          "load",
-          () => window.setTimeout(loadAds, 3000),
-          { once: true }
-        );
-      })();
-    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

@@ -9,10 +9,12 @@ import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 import { organizationSchema } from "@/lib/schema";
 import { Helmet } from "react-helmet";
+import AdSenseLoader from "@/components/AdSenseLoader";
 
 const Index = () => {
   return (
     <>
+      <AdSenseLoader />
       <Helmet>
         <title>Lisomar Barbosa | Direito Digital e Proteção de Dados</title>
         <meta name="description" content="Advogado especialista em Direito Digital, LGPD e Proteção de Dados. Remoção de conteúdo, reputação online e segurança digital em Belém e online." />
