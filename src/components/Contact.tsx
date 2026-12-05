@@ -55,8 +55,8 @@ const Contact = () => {
     {
       icon: Mail,
       title: "E-mail",
-      value: "advlisomarbarbosa@gmail.com",
-      link: "mailto:advlisomarbarbosa@gmail.com",
+      value: "lisomarbarbosa.adv@gmail.com",
+      link: "mailto:lisomarbarbosa.adv@gmail.com",
     },
     {
       icon: MapPin,
