@@ -1,21 +1,29 @@
 // update-sitemap.js - Gera sitemap.xml dinamicamente
 import fs from 'fs';
-import path from 'path';
 
 const BASE_URL = 'https://www.lisomarbarbosa.adv.br';
 const SITEMAP_PATH = './public/sitemap.xml';
 const BLOG_DIR = './src/content/blog';
+const BLOG_DATA_PATH = './src/data/blog.ts';
 
-// Lê todos os arquivos .ts do diret ório de blog
-const blogFiles = fs.readdirSync(BLOG_DIR)
-  .filter(file => file.endsWith('.ts'))
-  .map(file => file.replace('.ts', ''));
+const blogData = fs.readFileSync(BLOG_DATA_PATH, 'utf8');
+const blogSlugs = [...blogData.matchAll(/^\s*slug:\s*['"]([^'"]+)['"]/gm)]
+  .map(([, slug]) => slug);
+const duplicateSlugs = blogSlugs.filter((slug, index) => blogSlugs.indexOf(slug) !== index);
+const missingContent = blogSlugs.filter(slug => !fs.existsSync(`${BLOG_DIR}/${slug}.ts`));
 
-// Gera URLs
+if (duplicateSlugs.length > 0) {
+  throw new Error(`Duplicate article slugs in ${BLOG_DATA_PATH}: ${[...new Set(duplicateSlugs)].join(', ')}`);
+}
+
+if (missingContent.length > 0) {
+  throw new Error(`Published articles are missing content modules: ${missingContent.join(', ')}`);
+}
+
 const urls = [
   BASE_URL,
   `${BASE_URL}/artigos`,
-  ...blogFiles.map(slug => `${BASE_URL}/artigos/${slug}`)
+  ...blogSlugs.map(slug => `${BASE_URL}/artigos/${slug}`)
 ];
 
 // Cria sitemap XML

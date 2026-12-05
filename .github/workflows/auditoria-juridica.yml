@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       artigo:
-        description: "Caminho do arquivo (ex: src/pages/articles/meu-artigo.tsx). Vazio = todos."
+        description: "Slug ou nome de arquivo em src/content/blog (ex: meu-artigo). Vazio = todos."
         required: false
         type: string
 
@@ -12,7 +12,7 @@ on:
     branches:
       - main
     paths:
-      - "src/pages/articles/**"
+      - "src/content/blog/**"
 
 permissions:
   contents: write
@@ -36,15 +36,22 @@ jobs:
 
       - name: 📋 Determinar arquivos a auditar
         id: arquivos
+        env:
+          ARTIGO: ${{ inputs.artigo }}
         run: |
-          if [ -n "${{ inputs.artigo }}" ]; then
-            FILES="${{ inputs.artigo }}"
+          if [ -n "$ARTIGO" ]; then
+            ARTIGO="${ARTIGO%.ts}"
+            if [[ ! "$ARTIGO" =~ ^[a-z0-9-]+$ ]]; then
+              echo "Entrada inválida: informe apenas o slug ou nome do artigo."
+              exit 1
+            fi
+            FILES="src/content/blog/$ARTIGO.ts"
           elif [ "${{ github.event_name }}" = "push" ]; then
-            FILES=$(git diff --name-only HEAD~1 HEAD -- 'src/pages/articles/*.tsx' | tr '\n' ' ')
+            FILES=$(git diff --name-only HEAD~1 HEAD -- 'src/content/blog/*.ts' | tr '\n' ' ')
           fi
 
           if [ -z "$FILES" ]; then
-            FILES=$(find src/pages/articles -name '*.tsx' | tr '\n' ' ')
+            FILES=$(find src/content/blog -name '*.ts' | tr '\n' ' ')
           fi
 
           echo "files=$FILES" >> $GITHUB_OUTPUT
@@ -275,7 +282,7 @@ jobs:
             body += `|---|---|---|---|\n`;
 
             for (const p of problemas) {
-              const arq = p.arquivo.replace('src/pages/articles/', '');
+              const arq = p.arquivo.replace('src/content/blog/', '');
               body += `| \`${arq}\` | ${p.lei} | ${p.problema} | ${p.obs || '—'} |\n`;
             }
 

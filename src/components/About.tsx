@@ -1,5 +1,5 @@
 import { Shield, Award, Users, TrendingUp } from "lucide-react";
-import advogadoPerfil from "@/assets/lisomar-barbossa-adv.png";
+import advogadoPerfil from "@/assets/optimized/lisomar-barbosa.jpg";
 
 const About = () => {
   const features = [
@@ -72,6 +72,11 @@ const About = () => {
                   <img
                     src={advogadoPerfil}
                     alt="Dr. Lisomar Barbosa - Advogado especialista em Direito Digital"
+                    width={534}
+                    height={720}
+                    sizes="(min-width: 1024px) 384px, 320px"
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover object-top"
                   />
                 </div>

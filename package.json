@@ -5,10 +5,14 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "npm run sitemap",
     "build": "vite build",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "sitemap": "node .github/scripts/update-sitemap.js",
+    "audit:integrity": "node .github/scripts/auditoria-integridade.mjs",
+    "audit:legal": "node .github/scripts/auditoria-juridica.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
@@ -56,14 +60,14 @@
     "react-icons": "^5.5.0",
     "react-markdown": "^9.0.1",
     "react-resizable-panels": "^2.1.9",
-    "react-router-dom": "^6.30.1",
+    "react-router-dom": "^7.18.7",
     "recharts": "^2.15.4",
     "remark-gfm": "^4.0.1",
     "sonner": "^1.7.4",
     "tailwind-merge": "^2.6.0",
     "tailwindcss-animate": "^1.0.7",
     "vaul": "^0.9.9",
-    "zod": "^3.25.76"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.32.0",

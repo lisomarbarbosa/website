@@ -1,6 +1,6 @@
 import { Facebook, Instagram, Linkedin, Mail, Phone, MapPin, Youtube } from "lucide-react";
 import { SiTiktok, SiSubstack } from "react-icons/si";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/optimized/logo.png";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -40,7 +40,15 @@ const Footer = () => {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
             {/* Brand Column */}
             <div className="lg:col-span-1">
-              <img src={logo} alt="Lisomar Barbosa Advocacia" className="h-28 w-auto mb-4" />
+              <img
+                src={logo}
+                alt="Lisomar Barbosa Advocacia"
+                width={320}
+                height={320}
+                loading="lazy"
+                decoding="async"
+                className="h-28 w-auto mb-4"
+              />
               <p className="text-foreground/70 text-sm leading-relaxed mb-6">
                 Advocacia Digital Especializada em LGPD, Proteção de Dados, Crimes Cibernéticos e Criptoativos.
               </p>

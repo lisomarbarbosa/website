@@ -6,6 +6,7 @@ export interface BlogPost {
   readTime: string;
   category: string;
   image: string;
+  description?: string;
 }
 
 export const blogPosts: BlogPost[] = [
@@ -1722,6 +1723,36 @@ export const blogPosts: BlogPost[] = [
     readTime: '12 min',
     category: 'LGPD',
     image: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&auto=format&fit=crop&q=80',
+  },
+  {
+    slug: 'deepfake-e-responsabilidade-civil-e-penal-direitos-crimes-e-indenizacoes-no-direito-digital',
+    title: 'Deepfake e Responsabilidade Civil e Penal: Direitos, Crimes e Indenizações no Direito Digital',
+    excerpt: 'Entenda os impactos jurídicos do deepfake. Saiba quais crimes são configurados, como funciona a reparação civil por danos e como agir ao ter sua imagem ou voz clonada.',
+    description: 'Entenda os impactos jurídicos do deepfake. Saiba quais crimes são configurados, como funciona a reparação civil por danos e como agir ao ter sua imagem ou voz clonada.',
+    date: '2026-08-29',
+    readTime: '11 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1620570623737-efc0ec4ab486?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTYyMDIzfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+  {
+    slug: 'lgpd-e-a-protecao-de-dados-pessoais-nas-relacoes-digitais-guia-completo-dos-seus-direitos',
+    title: 'LGPD e a Proteção de Dados Pessoais nas Relações Digitais: Guia Completo dos seus Direitos',
+    excerpt: 'Saiba como a LGPD e o Marco Civil da Internet protegem seus dados pessoais nas relações digitais. Descubra os direitos dos titulares e deveres das empresas no ambiente virtual.',
+    description: 'Saiba como a LGPD e o Marco Civil da Internet protegem seus dados pessoais nas relações digitais. Descubra os direitos dos titulares e deveres das empresas no ambiente virtual.',
+    date: '2026-08-28',
+    readTime: '9 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1677442135136-760c813028c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTU5OTUwfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+  {
+    slug: 'revenge-porn-e-tutela-juridica-da-vitima-seus-direitos-e-como-agir',
+    title: 'Revenge Porn e Tutela Jurídica da Vítima: Seus Direitos e Como Agir',
+    excerpt: 'Entenda o enquadramento legal do revenge porn no Brasil, as penalidades para os agressores e as medidas jurídicas urgentes para proteger as vítimas.',
+    description: 'Entenda o enquadramento legal do revenge porn no Brasil, as penalidades para os agressores e as medidas jurídicas urgentes para proteger as vítimas.',
+    date: '2026-08-29',
+    readTime: '9 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1540569876033-6e5d046a1d77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTY0MjA0fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 ];
 // trigger build Fri Sep 4 00:46:25 UTC 2026
