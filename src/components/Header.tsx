@@ -4,6 +4,7 @@ import { Menu, X } from "lucide-react";
 import logo from "@/assets/optimized/logo.png";
 import ThemeToggle from "@/components/ThemeToggle";
 import { useNavigate, useLocation } from "react-router-dom";
+import { getScrollBehavior } from "@/lib/utils";
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -34,7 +35,7 @@ const Header = () => {
 
     if (item.type === "page") {
       navigate(item.href);
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: getScrollBehavior() });
       return;
     }
 
@@ -44,11 +45,11 @@ const Header = () => {
       // wait for route render then scroll
       setTimeout(() => {
         const element = document.querySelector(item.href);
-        if (element) element.scrollIntoView({ behavior: "smooth" });
+        if (element) element.scrollIntoView({ behavior: getScrollBehavior() });
       }, 100);
     } else {
       const element = document.querySelector(item.href);
-      if (element) element.scrollIntoView({ behavior: "smooth" });
+      if (element) element.scrollIntoView({ behavior: getScrollBehavior() });
     }
   };
 
@@ -56,10 +57,10 @@ const Header = () => {
     e.preventDefault();
     if (location.pathname !== "/") {
       navigate("/");
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: getScrollBehavior() });
     } else {
       const element = document.querySelector("#inicio");
-      if (element) element.scrollIntoView({ behavior: "smooth" });
+      if (element) element.scrollIntoView({ behavior: getScrollBehavior() });
     }
   };
 
@@ -69,7 +70,7 @@ const Header = () => {
         isScrolled ? "bg-background/95 backdrop-blur-lg shadow-cyber" : "bg-transparent"
       }`}
     >
-      <nav className="container mx-auto px-4 lg:px-8">
+      <nav aria-label="Navegação principal" className="container mx-auto px-4 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <a
@@ -115,44 +116,49 @@ const Header = () => {
 
           {/* Mobile Menu Button */}
           <button
+            type="button"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="lg:hidden p-2 text-foreground hover:text-primary transition-smooth"
+            className="lg:hidden flex h-11 w-11 items-center justify-center rounded-md text-foreground hover:text-primary transition-smooth focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            aria-label={isMobileMenuOpen ? "Fechar menu" : "Abrir menu"}
+            aria-expanded={isMobileMenuOpen}
+            aria-controls="mobile-navigation"
           >
-            {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            {isMobileMenuOpen ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}
           </button>
         </div>
 
         {/* Mobile Navigation */}
-        {isMobileMenuOpen && (
-          <div className="lg:hidden py-6 animate-fade-in">
-            <div className="flex flex-col space-y-4 items-center">
-              {navItems.map((item) => (
-                <a
-                  key={item.label}
-                  href={item.href}
-                  onClick={(e) => handleNavClick(e, item)}
-                  className={`text-base font-medium transition-smooth px-2 py-1 text-center ${
-                    item.type === "page" && location.pathname === item.href
-                      ? "text-primary"
-                      : "text-foreground/80 hover:text-primary"
-                  }`}
-                >
-                  {item.label}
-                </a>
-              ))}
-              <div className="flex items-center justify-center gap-4 px-2 py-1">
-                <span className="text-base font-medium text-foreground/80">Tema</span>
-                <ThemeToggle />
-              </div>
-              <Button
-                onClick={() => window.open("https://wa.me/5591980300890?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informações", "_blank")}
-                className="bg-gradient-accent text-background font-semibold shadow-cyber w-full max-w-xs"
+        <div
+          id="mobile-navigation"
+          className={`lg:hidden py-6 animate-fade-in ${isMobileMenuOpen ? "" : "hidden"}`}
+        >
+          <div className="flex flex-col space-y-4 items-center">
+            {navItems.map((item) => (
+              <a
+                key={item.label}
+                href={item.href}
+                onClick={(e) => handleNavClick(e, item)}
+                className={`flex min-h-11 items-center justify-center px-3 py-2 text-base font-medium transition-smooth text-center ${
+                  item.type === "page" && location.pathname === item.href
+                    ? "text-primary"
+                    : "text-foreground/80 hover:text-primary"
+                }`}
               >
-                Agende uma Consulta
-              </Button>
+                {item.label}
+              </a>
+            ))}
+            <div className="flex items-center justify-center gap-4 px-2 py-1">
+              <span className="text-base font-medium text-foreground/80">Tema</span>
+              <ThemeToggle />
             </div>
+            <Button
+              onClick={() => window.open("https://wa.me/5591980300890?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informações", "_blank")}
+              className="bg-gradient-accent text-background font-semibold shadow-cyber w-full max-w-xs"
+            >
+              Agende uma Consulta
+            </Button>
           </div>
-        )}
+        </div>
       </nav>
     </header>
   );

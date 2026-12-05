@@ -170,12 +170,12 @@ const Contact = () => {
                     <CardContent className="p-6">
                       <div className="flex items-center gap-4">
                         <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-gradient-accent flex items-center justify-center shadow-cyber">
-                          <info.icon size={24} className="text-background" />
+                          <info.icon size={24} className="text-background" aria-hidden="true" />
                         </div>
                         <div className="flex-1">
-                          <h4 className="text-sm font-medium text-foreground/60 mb-1">
+                          <p className="text-sm font-medium text-foreground/80 mb-1">
                             {info.title}
-                          </h4>
+                          </p>
                           {info.link ? (
                             <a
                               href={info.link}
@@ -196,7 +196,7 @@ const Contact = () => {
               {/* WhatsApp Direct Button */}
               <Card className="border-2 border-primary/30 bg-gradient-cyber backdrop-blur-sm shadow-cyber">
                 <CardContent className="p-6 text-center">
-                  <MessageCircle size={48} className="text-primary mx-auto mb-4" />
+                  <MessageCircle size={48} className="text-primary mx-auto mb-4" aria-hidden="true" />
                   <h3 className="text-xl font-bold mb-2">Atendimento Imediato</h3>
                   <p className="text-foreground/70 mb-4">
                     Fale diretamente conosco pelo WhatsApp
@@ -206,7 +206,7 @@ const Contact = () => {
                     className="bg-gradient-accent text-background font-bold shadow-cyber hover:shadow-glow transition-smooth"
                     onClick={() => window.open("https://wa.me/5591980300890?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informações", "_blank")}
                   >
-                    <MessageCircle className="mr-2" size={18} />
+                    <MessageCircle className="mr-2" size={18} aria-hidden="true" />
                     Abrir WhatsApp
                   </Button>
                 </CardContent>
