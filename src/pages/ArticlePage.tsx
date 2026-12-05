@@ -362,12 +362,6 @@ const ArticlePage = () => {
                   </Card>
                 </div>
 
-                <div className="mt-10 pt-8 border-t border-border/50">
-                  <p className="text-sm text-foreground/50 italic">
-                    Este artigo tem caráter informativo e não substitui consulta
-                    jurídica personalizada.
-                  </p>
-                </div>
               </article>
             </div>
           </div>
