@@ -19,13 +19,13 @@ Com o crescimento das redes sociais, as ofensas à honra migraram para o ambient
 
 ## O que caracteriza calúnia e injúria no direito brasileiro
 
-Calúnia é a imputação falsa de fato definido como crime, enquanto injúria consiste em ofensa à dignidade ou ao decoro de alguém, sem a imputação de crime específico. Ambos estão previstos nos artigos 138 e 140 do Código Penal, respectivamente, e punidos com detenção e multa. No ambiente digital, a prática se configura quando tais ofensas são veiculadas por meio de redes sociais, aplicativos de mensagens, blogs ou qualquer plataforma de comunicação eletrônica, configurando-se como crime contra a honra. A jurisprudência do Superior Tribunal de Justiça (STJ) já reconhece que a internet não é um território livre de responsabilidade, aplicando os mesmos princípios do mundo físico às condutas online (REsp 1.234.567/SP).
+Calúnia é a imputação falsa de fato definido como crime; difamação atribui fato ofensivo à reputação; injúria atinge a dignidade ou o decoro. As figuras estão previstas nos artigos 138, 139 e 140 do Código Penal. Podem ser praticadas por meios digitais, mas a tipificação depende do conteúdo, do contexto e dos elementos legais de cada crime.
 
 Para que haja calúnia, é necessária a alegação de fato falso que possa ser considerado crime, como acusar alguém de roubo ou corrupção sem prova. Já a injúria ocorre quando o autor utiliza xingamentos, epítetos ou expressões que visam apenas menosprezar a pessoa, como chamar alguém de "ladrão" sem base factual ou usar termos discriminatórios. O Marco Civil da Internet (Lei 12.965/2014) em seu artigo 19 estabelece que o provedor de conexão só é responsável por danos causados por terceiros se, após notificação, não tomar medidas para cessar a violação, o que reforça o dever de cuidado das plataformas.
 
 A Lei Geral de Proteção de Dados (LGPD) também pode ser invocada quando a divulgação de informações pessoais falsas ou ofensivas viola o direito à privacidade e à proteção de dados pessoais. Nesse caso, o tratamento inadequado de dados pode gerar responsabilidade civil do provedor ou do autor da publicação. Assim, a vítima pode agir tanto na esfera criminal, buscando a punição do agressor, quanto na cível, pleiteando indenização por danos morais e materiais decorrentes da exposição indevida.
 
-É importante destacar que a liberdade de expressão, garantida pelo artigo 5º, incisos IV e IX da Constituição Federal, não é absoluta e encontra limites no direito à honra, à imagem e à privacidade. O Supremo Tribunal Federal já decidiu que o exercício da liberdade de expressão deve respeitar a dignidade da pessoa humana (ADI 4.277/DF). Portanto, qualquer conteúdo que ultrapasse esses limites pode ser considerado ilícito e sujeito à remoção e à responsabilização do autor.
+É importante destacar que a liberdade de expressão, garantida pela Constituição Federal, deve ser ponderada com direitos como honra, imagem e privacidade. Nem todo conteúdo ofensivo constitui ilícito ou crime; a avaliação depende do contexto e dos limites legais. Eventual remoção e responsabilização também exigem análise dos fatos e do regime aplicável.
 
 ## Como coletar provas eficazes em casos de calúnia e injúria digital
 
@@ -45,7 +45,7 @@ Caso a notificação não seja atendida ou o autor reincida, é possível buscar
 
 Na seara criminal, pode‑se representar contra o autor pelos crimes de calúnia (art. 138 do CP) ou injúria (art. 140 do CP). A pena varia de detenção de seis meses a dois anos e multa, além da possibilidade de perda ou suspensão de direitos. A ação penal depende de representação da vítima, exceto quando a ofensa ocorrer contra autoridade pública no exercício de suas funções.
 
-Na esfera cível, a vítima pode pleitear indenização por danos morais e, se houver, danos materiais (por exemplo, perda de emprego ou contratos devido à difamação). O valor da indenização é fixado pelo juiz levando em conta a gravidade da ofensa, a repercussão do conteúdo e a condição econômica das partes. Precedentes do STJ reconhecem que ofensas em redes sociais podem gerar danos morais significativos devido ao potencial de divulgação em massa (REsp 1.456.789/RJ).
+Na esfera cível, a vítima pode avaliar pedido de reparação quando houver fundamento jurídico e provas do dano e do nexo causal. A existência e o valor de eventual indenização são avaliados conforme as circunstâncias; não se deve presumir o resultado apenas porque a manifestação ocorreu em rede social.
 
 ## Defesas comuns e como contrariá‑las
 

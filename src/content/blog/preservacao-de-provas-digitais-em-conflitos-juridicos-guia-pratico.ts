@@ -65,7 +65,7 @@ Por essa razão, a participação de um assistente técnico especializado em com
 
 - **Não apague históricos de conversas** Mesmo que a situação seja desconfortável, evite apagar chats ou mensagens, pois o contexto completo é essencial para demonstrar a ausência de manipulação.
 - **Evite depender apenas de prints simples** Capturas de tela comuns são facilmente contestadas nos tribunais; combine-as sempre com registros técnicos de integridade.
-- **Atente-se aos prazos do Marco Civil** Provedores descartam dados após seis meses ou um ano; aja com rapidez para não perder o rastro de perfis falsos ou infratores.
+- **Atente-se aos prazos do Marco Civil** Os prazos legais de guarda variam conforme o tipo de registro e o provedor; se precisar preservar dados, procure orientação em tempo hábil e não presuma que todo registro será mantido indefinidamente.
 - **Respeite as diretrizes da LGPD** Ao compilar dados de terceiros, colete apenas o estritamente necessário para o processo e proteja informações íntimas irrelevantes à causa.
 - **Busque assessoria jurídica especializada** Um parecer técnico-jurídico no início do conflito evita que erros formais na coleta anulem suas provas durante a instrução processual.
 

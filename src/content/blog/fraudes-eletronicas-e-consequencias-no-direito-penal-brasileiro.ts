@@ -31,7 +31,7 @@ A clonagem de cartões de crédito e a fraude em boletos falsificados também me
 
 ## Responsabilidade civil e consumerista
 
-O Código de Defesa do Consumidor (CDC) impõe responsabilidade objetiva aos fornecedores de produtos e serviços, inclusive plataformas digitais, pelos danos causados por falhas na segurança da informação. O artigo 14 do CDC estabelece que o fornecedor responde independentemente de culpa, bastando a demonstração do nexo causal entre a falha e o prejuízo. Jurisprudência do STJ (REsp 1.618.252/SP) consolidou o entendimento de que bancos e operadoras de cartão devem indenizar clientes vítimas de fraudes quando não adotam medidas adequadas de autenticação forte.
+O artigo 14 do CDC prevê responsabilidade do fornecedor por defeitos do serviço, observadas as hipóteses legais e a análise do caso concreto. Em fraudes eletrônicas, devem ser examinadas a operação, a segurança oferecida, o nexo com o dano e as circunstâncias da atuação do consumidor. Não se deve concluir que toda fraude gera automaticamente o dever de indenizar.
 
 Além da reparação patrimonial, o CDC prevê danos morais quando a fraude gera angústia, exposição indevida de dados sensíveis ou restrição indevida de crédito. A LGPD reforça esse direito ao determinar que o controlador deve comunicar incidentes de segurança à autoridade nacional e aos titulares, sob pena de sanções administrativas. A combinação dessas normas permite que a vítima busque indenização cumulativa nas esferas cível e administrativa, fortalecendo a tutela jurisdicional.
 
@@ -43,7 +43,7 @@ A jurisprudência do STJ (HC 598.123/RS) destaca que a quebra da cadeia de cust�
 
 ## Medidas cautelares e bloqueio de ativos
 
-Diante da celeridade das fraudes eletrônicas, o ordenamento permite medidas cautelares para evitar a dissipação do proveito do crime. O artigo 319 do Código de Processo Penal autoriza o sequestro de bens, valores e direitos que sejam produto ou proveito da infração, inclusive contas bancárias e criptomoedas. A jurisprudência do STF (ADI 5.527) reconheceu a possibilidade de bloqueio de ativos virtuais mediante ordem judicial fundamentada, respeitando o devido processo legal.
+A adoção de medidas cautelares para localizar ou indisponibilizar valores depende dos requisitos legais, da fundamentação apresentada e da decisão da autoridade competente no caso concreto. A vítima deve preservar comprovantes e comunicar a instituição financeira e as autoridades pelos canais adequados.
 
 No âmbito cível, o artigo 300 do CPC permite a tutela de urgência para determinar o bloqueio de valores em contas de suspeitos, bem como a suspensão de transferências suspeitas. A cooperação internacional, prevista na Convenção de Budapeste e na Lei 13.964/2019, facilita o rastreamento de recursos movimentados no exterior. Essas ferramentas, quando acionadas tempestivamente, aumentam significativamente a chance de recuperação do prejuízo.
 

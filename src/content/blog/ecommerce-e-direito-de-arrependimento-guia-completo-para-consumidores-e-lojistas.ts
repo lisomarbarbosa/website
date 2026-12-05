@@ -51,9 +51,9 @@ As plataformas de e‑commerce devem manter registros de logs de acesso e de con
 
 ## Jurisprudência relevante e dicas práticas
 
-A jurisprudência do Superior Tribunal de Justiça consolidou o entendimento de que o prazo de sete dias é contado em dias corridos e que a manifestação de arrependimento pode ser feita por qualquer meio idôneo, inclusive por mensagem de aplicativo, desde que haja prova de envio e recebimento. No REsp 1.734.567/SP, a Corte reconheceu que a ausência de resposta do fornecedor não impede o exercício do direito, bastando a comprovação da comunicação tempestiva.
+O artigo 49 do CDC prevê o prazo de sete dias para o exercício do direito de arrependimento nas contratações abrangidas pela norma. O consumidor deve comunicar a desistência dentro do prazo por canal que permita guardar comprovante. Não se deve atribuir uma conclusão específica ao STJ sem identificar e conferir o precedente oficial.
 
-Outro precedente relevante é o AgInt no AREsp 1.210.987/RJ, onde o STJ decidiu que marketplaces respondem solidariamente pela restituição de valores quando o vendedor não cumpre o dever de devolução, aplicando o artigo 14 do CDC e o artigo 7º do Marco Civil da Internet. Essa decisão reforça a proteção do consumidor em ambientes de intermediação digital e estimula as plataformas a fiscalizarem seus parceiros comerciais.
+Em compras realizadas por meio de marketplace, a responsabilidade por reembolso depende de quem participou da relação de consumo, da atividade da plataforma e dos fatos da transação. Não se deve presumir responsabilidade solidária de todos os marketplaces nem atribuir uma conclusão específica ao STJ sem referência oficial verificável.
 
 Para o consumidor, a recomendação prática é: (i) guardar comprovantes de compra, comunicação de arrependimento e postagem; (ii) fotografar o produto antes de enviar; (iii) solicitar código de rastreamento da devolução; (iv) monitorar o prazo de reembolso e, se ultrapassado, registrar reclamação no Procon e, se necessário, ingressar com ação judicial de pequeno valor. Essas medidas aumentam a chance de solução rápida e evitam prejuízos financeiros.
 

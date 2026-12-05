@@ -1272,8 +1272,8 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: 'direito-ao-anonimato-na-internet-limites-e-protecoes-legais',
-    title: 'Direito ao anonimato na internet: limites e proteções legais',
-    excerpt: 'Entenda o direito ao anonimato online, seus fundamentos legais e os limites impostos pela lei para proteger direitos e segurança.',
+    title: 'Anonimato, privacidade e identificação na internet: limites legais',
+    excerpt: 'Entenda a diferença entre privacidade, sigilo de dados e identificação de usuários nos limites da legislação brasileira.',
     date: '2026-09-09',
     readTime: '11 min',
     category: 'Direito Digital',

@@ -11,7 +11,7 @@ Os sinais mais frequentes de invasão são: impossibilidade de login mesmo com a
 
 O tempo é determinante. Quanto mais cedo você agir, menores serão os danos e maiores as chances de sucesso. O primeiro passo é usar a opção **"Esqueci a senha"** na tela de login, tentando recuperar o acesso via e-mail ou número de telefone. Se você ainda controla esses canais, o processo é rápido e direto.
 
-Caso o invasor já tenha alterado o e-mail cadastrado, o Instagram envia uma notificação automática ao endereço anterior contendo um botão **"Desfazer esta alteração"**. Esse link tem prazo limitado — geralmente 48 horas — e deve ser utilizado imediatamente. Se esse caminho também falhar, acesse **instagram.com/hacked**, selecione o tipo de problema e siga as instruções do suporte. A plataforma pode solicitar um vídeo selfie para verificar sua identidade e confirmar que você é o titular legítimo da conta.
+Caso o invasor já tenha alterado o e-mail cadastrado, verifique as mensagens enviadas ao endereço anterior e siga as instruções atuais da plataforma para tentar reverter a alteração. Links de recuperação podem expirar, portanto use-os assim que possível, sem presumir um prazo fixo. Se necessário, acesse **instagram.com/hacked** e siga as orientações do suporte, que pode solicitar uma verificação de identidade.
 
 Independentemente do método escolhido, documente tudo antes de qualquer ação: faça capturas de tela do perfil alterado, das mensagens suspeitas, das notificações recebidas e de toda a comunicação com o suporte. Essa documentação será indispensável tanto para o Boletim de Ocorrência quanto para eventual ação judicial.
 

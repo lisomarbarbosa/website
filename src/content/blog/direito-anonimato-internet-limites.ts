@@ -41,7 +41,7 @@ Com a ata notarial e o BO em mãos, procura-se um advogado para ingressar com a 
 
 ## A responsabilidade das plataformas
 
-O Marco Civil da Internet (artigo 19) estabelece um regime de **responsabilidade subjetiva** para provedores de aplicação: eles só respondem por danos decorrentes de conteúdo gerado por terceiros se, **após ordem judicial específica**, não tomarem as providências para tornar o conteúdo indisponível no prazo assinalado.
+**Atualização jurídica.** A tese final do STF reconheceu a inconstitucionalidade parcial do art. 19 do Marco Civil e estabeleceu regimes distintos conforme o conteúdo e o serviço. Portanto, não é correto afirmar que toda responsabilização por conteúdo de terceiros dependa de ordem judicial prévia. Para crimes ou atos ilícitos contra a honra, mantém-se a aplicação do art. 19, sem impedir pedidos de remoção por notificação extrajudicial. Para outros crimes ou atos ilícitos, a tese prevê responsabilização solidária nos termos do art. 21, ressalvada a dúvida razoável após diligência qualificada. A responsabilização por circulação massiva dos crimes graves previstos em rol taxativo depende de falha sistêmica; anúncios pagos e disseminação artificial de conteúdo ilícito estão sujeitos a presunção relativa de culpa. Não há responsabilidade objetiva automática, e a conclusão depende das circunstâncias.
 
 Exceção importante: a lei prevê que, no caso de **conteúdo que exponha nudez, sexo ou pornografia não consentida** (*revenge porn*), a plataforma deve remover o material **mediante notificação extrajudicial da vítima ou seu representante legal**, sem necessidade de ordem judicial prévia, sob pena de responder solidariamente pelos danos.
 

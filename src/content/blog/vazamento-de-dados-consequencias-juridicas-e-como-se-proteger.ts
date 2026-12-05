@@ -21,7 +21,7 @@ O vazamento de informações pessoais tornou-se uma das maiores ameaças à priv
 
 A Lei Geral de Proteção de Dados (LGPD) define vazamento como qualquer incidente de segurança que cause a destruição, perda, alteração, divulgação ou acesso não autorizado a dados pessoais, conforme o artigo 5º, inciso XII. A norma abrange tanto dados sensíveis — como origem racial, opinião política e saúde — quanto dados comuns, como nome, CPF e endereço. O Marco Civil da Internet (Lei 12.965/2014) também prevê a proteção da intimidade e da vida privada, estabelecendo que o provedor de aplicações deve adotar medidas de segurança compatíveis com a natureza dos dados tratados. A caracterização do vazamento depende, portanto, da demonstração de que houve falha na proteção esperada e de que dados identificáveis foram expostos a terceiros sem consentimento.
 
-Na prática, o vazamento pode ocorrer por falhas técnicas, como bancos de dados mal configurados, ou por ações humanas, como phishing e engenharia social. A jurisprudência do Superior Tribunal de Justiça (STJ) tem reconhecido que a simples exposição de dados, mesmo sem comprovação de uso indevido, já configura dano moral presumido, pois viola a dignidade da pessoa humana (REsp 1.735.872/SP). Além disso, a Autoridade Nacional de Proteção de Dados (ANPD) considera que a notificação do incidente deve ocorrer em até 48 horas após a ciência do fato, sob pena de agravamento das sanções administrativas. Portanto, a definição legal é ampla e abrange tanto a perda acidental quanto a divulgação intencional.
+Na prática, um incidente pode decorrer de falhas técnicas ou de ações humanas. O controlador deve avaliar se o evento envolve risco ou dano relevante e se a comunicação à ANPD e aos titulares é exigida, observando os prazos da regulamentação vigente e as regras setoriais aplicáveis. A existência de dano indenizável depende das circunstâncias e da análise jurídica do caso concreto.
 
 ## Responsabilidade civil e danos morais
 
@@ -50,7 +50,7 @@ Paralelamente, o consumidor pode ingressar com ação judicial pedindo indeniza�
 ## O que fazer quando o problema acontece
 
 1. **Registre o incidente:** Anote data, hora, tipo de dado exposto e todas as comunicações recebidas; guarde prints e e‑mails como prova.
-2. **Comunique a ANPD:** Preencha o formulário de notificação de incidente no site da Autoridade Nacional de Proteção de Dados dentro de 48 horas.
+2. **Avalie a comunicação do incidente:** Verifique se o evento deve ser comunicado à ANPD e aos titulares e observe o prazo aplicável na regulamentação vigente e nas normas setoriais.
 3. **Acione órgãos de proteção ao crédito:** Solicite alerta de fraude no SPC/Serasa e monitore seu CPF para evitar uso indevido.
 4. **Exija direitos do titular:** Requeira à empresa acesso, retificação, eliminação e portabilidade dos seus dados, conforme art. 18 da LGPD.
 5. **Busque assessoria jurídica:** Consulte advogado especializado para avaliar ação de indenização e eventual tutela de urgência.

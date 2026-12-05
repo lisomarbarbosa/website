@@ -23,7 +23,7 @@ Revenge porn, ou pornografia vingativa, consiste na divulgação de imagens ou v
 
 Do ponto de vista jurídico, o revenge porn configura crime previsto no art. 218‑C do Código Penal, que penaliza a divulgação de cenas de sexo, pornografia ou conteúdo íntimo sem autorização da vítima, com pena de detenção de 1 a 5 anos e multa. Além da responsabilidade criminal, o ato gera responsabilidade civil, pois viola os direitos da personalidade, tais como imagem, honra e privacidade, assegurados pelos arts. 5º, X e XXII da Constituição e arts. 20 e 21 do Código Civil. A LGPD também pode ser invocada quando há tratamento inadequado de dados pessoais sensíveis, possibilitando multas administrativas pela ANPD.
 
-Os tribunais têm reconhecido a gravidade do ato, aplicando tanto a esfera criminal quanto a civil. O Superior Tribunal de Justiça (STJ) já decidiu que a divulgação não consentida de vídeo íntimo configura crime contra a dignidade sexual e merece indenização por dano moral (REsp 1.785.432/SP). Tribunais de Justiça estaduais também têm concedido liminares para remoção imediata de conteúdo das plataformas, fundamentando‑se no art. 300 do CPC e na teoria do risco da atividade. Essa jurisprudência demonstra que a vítima pode buscar proteção rápida e eficaz, desde que apresente prova clara da falta de consentimento e do dano sofrido.
+A divulgação não consentida de conteúdo íntimo pode envolver ilícitos civis e criminais, conforme o material, a forma de obtenção e divulgação e os elementos legais aplicáveis. A vítima pode preservar provas e buscar medidas de proteção ou remoção; a existência de crime, dano indenizável e tutela de urgência depende da análise concreta, sem garantia de resultado ou prazo.
 
 ## Direitos fundamentais violados pela divulgação não consentida
 
@@ -45,7 +45,7 @@ Outra medida protetiva prevista na Lei nº 12.730/2012 (Lei de Proteção de Dad
 
 O primeiro passo é preservar todas as provas disponíveis: tirar prints das postagens, salvar URLs completas, anotar data e hora do acesso e, se possível, extrair metadata das imagens ou vídeos (como geolocalização e dispositivo utilizado). Esses elementos são fundamentais para comprovar a autoria do conteúdo e a ausência de consentimento, além de servir como base para eventuais pedidos de remoção e de responsabilização civil ou criminal.
 
-Em seguida, utilize os mecanismos de denúncia das plataformas onde o material foi publicado. Redes sociais como Facebook, Instagram, Twitter e TikTok possuem formulários específicos para denunciar conteúdo não consentido, que geralmente resultam em remoção em até 24 horas. É recomendável enviar também um e‑mail formal ao responsável pelo conteúdo, solicitando a exclusão e advertindo sobre as consequências legais da manutenção do material.
+Em seguida, use os canais de denúncia da plataforma e guarde o protocolo. Os procedimentos e os prazos de resposta variam entre serviços e não há garantia geral de remoção em 24 horas. Se o material continuar disponível ou houver risco urgente, procure orientação sobre as medidas cabíveis.
 
 Por fim, busque apoio psicológico e jurídico. Um profissional de saúde mental pode ajudar a lidar com o trauma, enquanto um advogado especializado em direito digital orientará sobre a viabilidade de ações civis, criminais e de tutela de urgência. Manter um registro detalhado de todas as comunicações e das medidas tomadas facilita o acompanhamento do caso e aumenta as chances de sucesso nas esferas judicial e administrativa.
 

@@ -1,7 +1,10 @@
 name: Auto Generate Digital Law Article
 
 on:
-  # Agendamentos pausados durante a revisão editorial do acervo.
+  schedule:
+    # Cada publicação é bloqueada se fontes oficiais não forem verificadas.
+    - cron: "0 8 * * *"
+    - cron: "0 14 * * *"
   workflow_dispatch:
     inputs:
       tema:
@@ -204,6 +207,11 @@ jobs:
 
           if [ -z "$OPENROUTER_API_KEY" ]; then
             echo "❌ OPENROUTER_API_KEY não configurada."
+            exit 1
+          fi
+
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "❌ GEMINI_API_KEY não configurada; a pesquisa jurídica fundamentada é obrigatória."
             exit 1
           fi
 

@@ -47,7 +47,7 @@ Quando o software processa dados pessoais, o fornecedor atua como operador e o c
 
 O Marco Civil da Internet (Lei 12.965/14) estabelece a neutralidade da rede e a responsabilidade civil de provedores de aplicação por danos decorrentes de conteúdo gerado por terceiros, mas exige ordem judicial para remoção, exceto em casos de nudez não consentida. No contexto de SaaS, o fornecedor deve garantir que a plataforma não seja utilizada para práticas ilícitas, implementando mecanismos de moderação e logs de acesso compatíveis com o artigo 15 da LGPD.
 
-A transferência internacional de dados exige cláusulas padrão contratuais (Standard Contractual Clauses) ou decisão de adequação da ANPD. Muitos provedores de nuvem hospedam servidores fora do Brasil; o contrato deve prever a localização dos data centers, a possibilidade de auditoria e a obrigação de notificar a autoridade em até 48 horas após incidente de segurança, conforme Resolução CD/ANPD nº 1/2021.
+A transferência internacional de dados deve observar as hipóteses e garantias previstas na LGPD e na regulamentação vigente da ANPD. Contratos com provedores de nuvem podem especificar localização dos dados, auditoria, responsabilidades e procedimentos de resposta a incidentes, sem presumir um prazo geral de 48 horas.
 
 ## Resolução de conflitos e boas práticas de gestão
 

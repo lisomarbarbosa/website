@@ -19,7 +19,7 @@ A disseminação de informações na internet trouxe a necessidade de equilibrar
 
 ## Fundamentos legais da remoção de conteúdo
 
-O Marco Civil da Internet (Lei 12.965/2014) estabelece em seus artigos 19 a 21 o regime de responsabilidade dos provedores de aplicações de internet. O artigo 19 determina que o provedor só será responsabilizado por danos decorrentes de conteúdo gerado por terceiros se, após notificação judicial, não remover o material no prazo legal. O artigo 20 prevê a possibilidade de notificação extrajudicial para conteúdos que violem direitos de personalidade, enquanto o artigo 21 trata da guarda de registros de acesso por seis meses, facilitando a identificação de autores.
+**Atualização jurídica.** A tese final do STF reconheceu a inconstitucionalidade parcial do art. 19 do Marco Civil e estabeleceu regimes distintos conforme o conteúdo e o serviço. Portanto, não é correto afirmar que toda responsabilização por conteúdo de terceiros dependa de ordem judicial prévia. Para crimes ou atos ilícitos contra a honra, mantém-se a aplicação do art. 19, sem impedir pedidos de remoção por notificação extrajudicial. Para outros crimes ou atos ilícitos, a tese prevê responsabilização solidária nos termos do art. 21, ressalvada a dúvida razoável após diligência qualificada. A responsabilização por circulação massiva dos crimes graves previstos em rol taxativo depende de falha sistêmica; anúncios pagos e disseminação artificial de conteúdo ilícito estão sujeitos a presunção relativa de culpa. Não há responsabilidade objetiva automática, e a conclusão depende das circunstâncias.
 
 A Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018) complementa esse arcabouço ao conferir ao titular o direito de solicitar a eliminação de dados pessoais que sejam excessivos, desnecessários ou tratados em desconformidade com a lei (artigo 18, inciso VI). A base legal para a remoção pode ser o consentimento revogado, o legítimo interesse do controlador ou a proteção de direitos fundamentais, o que amplia o espectro de situações em que a plataforma deve atuar.
 
@@ -27,7 +27,7 @@ O Código de Defesa do Consumidor (CDC, Lei 8.078/1990) também incide nas rela�
 
 ## Procedimento de notificação e retirada (notice-and-takedown)
 
-A notificação extrajudicial deve conter identificação clara do notificante, descrição precisa do conteúdo alegadamente ilícito, indicação da URL e fundamentação jurídica do pedido. O Marco Civil exige que a plataforma, ao receber a notificação, retire o conteúdo no prazo de 24 horas para conteúdos que violem direitos de personalidade (artigo 20, § 1º) e de 48 horas para demais hipóteses, sob pena de responsabilização solidária.
+A notificação extrajudicial deve identificar o notificante, descrever o conteúdo, indicar sua localização e explicar o pedido. O Marco Civil não estabelece um prazo geral de 24 ou 48 horas para todos os pedidos de remoção; o regime depende do tipo de conteúdo e da situação concreta.
 
 Quando a notificação extrajudicial não surte efeito, o interessado pode buscar medida judicial urgente. O artigo 22 do Marco Civil autoriza o juiz a determinar a remoção imediata, inclusive com bloqueio de acesso, mediante prova da verossimilhança das alegações e perigo de dano irreparável. Decisões do Superior Tribunal de Justiça (STJ) têm confirmado a possibilidade de tutela antecipada em casos de revenge porn e discurso de ódio.
 
@@ -35,9 +35,7 @@ As grandes plataformas mantêm canais próprios de denúncia e publicam relatór
 
 ## Responsabilidade civil das plataformas
 
-A responsabilidade civil das plataformas é classificada como secundária ou subsidiária: o provedor não responde pelo ato ilícito do usuário, mas pela omissão na remoção após ciência inequívoca. O artigo 19 do Marco Civil estabelece que a responsabilidade só surge após ordem judicial, salvo nos casos de notificação extrajudicial para violação de direitos de personalidade, onde a ciência é presumida.
-
-A jurisprudência do STJ (REsp 1.727.123/SP) firmou entendimento de que a plataforma deve atuar com diligência razoável, não sendo exigida a monitoração prévia de todo conteúdo. O Supremo Tribunal Federal (STF), na ADI 5.527, declarou a constitucionalidade do artigo 19, reforçando que a regra não fere a liberdade de expressão, pois condiciona a responsabilidade à omissão após notificação válida.
+A análise da responsabilidade da plataforma depende do conteúdo, do tipo de serviço e da conduta adotada diante da notificação ou de uma ordem judicial. Não há um prazo fixo de remoção aplicável a todas as situações, e a comunicação à plataforma não substitui a avaliação jurídica dos fatos.
 
 Quando comprovada a omissão, a plataforma pode ser condenada ao pagamento de danos materiais e morais. O quantum indenizatório leva em conta a gravidade da exposição, a extensão do alcance do conteúdo e a conduta da plataforma após a notificação. Precedentes do Tribunal de Justiça de São Paulo têm fixado valores entre R$ 10.000,00 e R$ 100.000,00 para casos de divulgação não consentida de imagens íntimas.
 
@@ -69,7 +67,7 @@ Diante desse cenário, a expectativa é de que o Judiciário brasileiro passe a 
 
 1. **Identifique e documente o conteúdo:** Capture tela, salve a URL, registre data, hora e metadados; esses elementos compõem a prova necessária para notificação.
 2. **Envie notificação extrajudicial à plataforma:** Utilize o canal oficial de denúncia, descreva a ilicitude, fundamente juridicamente e exija a remoção no prazo legal.
-3. **Acompanhe o prazo de resposta:** A plataforma tem 24 a 48 horas para remover conteúdos que violem direitos de personalidade; guarde comprovante de envio e resposta.
+3. **Acompanhe a resposta:** Guarde o comprovante de envio e a resposta do provedor. O prazo depende do regime aplicável e de eventual determinação judicial; não presuma um limite geral de 24 ou 48 horas.
 4. **Se não houver remoção, busque medida judicial urgente:** Ingresse com pedido de tutela antecipada demonstrando verossimilhança e perigo de dano irreparável, com base no artigo 22 do Marco Civil.
 5. **Exija reparação de danos, se cabível:** Após a remoção, avalie a possibilidade de ação de indenização por danos morais e materiais, apresentando as provas coletadas.
 

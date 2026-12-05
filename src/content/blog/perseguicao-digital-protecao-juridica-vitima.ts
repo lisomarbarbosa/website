@@ -13,7 +13,7 @@ No digital, a reiteração ganha escala: mensagens sucessivas, criação de perf
 
 ## Lei Maria da Penha: medidas protetivas urgentes
 
-Quando o perseguidor é o ex-companheiro ou familiar, a **Lei Maria da Penha (Lei nº 11.340/2006)** é instrumento poderoso. O Art. 22 autoriza medidas protetivas que incluem **proibição de contato por qualquer meio de comunicação** — WhatsApp, e-mail, redes sociais, SMS e interações indiretas. O descumprimento é crime autônomo (Art. 24-A), com pena de detenção de 3 meses a 2 anos e possibilidade de prisão em flagrante. A medida pode ser concedida em **24 a 48 horas**.
+Quando a perseguição envolve violência doméstica ou familiar, a **Lei Maria da Penha (Lei nº 11.340/2006)** pode ser relevante. A autoridade competente avalia medidas protetivas adequadas às circunstâncias; não se deve prometer um prazo fixo de concessão.
 
 ## LGPD: seus dados não são munição para o agressor
 
@@ -31,7 +31,7 @@ Independentemente do processo penal, a vítima pode ingressar com **ação de in
 
 1. **Preserve as provas com método** — prints com data/hora, vídeos da tela, ata notarial em cartório para maior segurança jurídica.
 2. **Registre o Boletim de Ocorrência** — presencial ou online, mencionando expressamente "perseguição digital (stalking), Art. 147-A do CP".
-3. **Solicite medida protetiva de urgência** — na delegacia, Defensoria Pública ou com advogado. Pode ser obtida em 24–48h.
+3. **Solicite medida protetiva de urgência** — procure a autoridade policial, a Defensoria Pública ou assistência jurídica. A análise e o prazo dependem das circunstâncias e dos procedimentos aplicáveis.
 4. **Fortaleça sua higiene digital** — troque todas as senhas, ative 2FA, revise dispositivos confiáveis e verifique se há spyware instalado.
 5. **Denuncie às plataformas** — use os canais de cada rede social para reportar assédio e perfis falsos, anexando o BO.
 6. **Consulte um advogado especializado** em Direito Digital para avaliar ação penal, medidas protetivas, ação indenizatória e notificações LGPD.

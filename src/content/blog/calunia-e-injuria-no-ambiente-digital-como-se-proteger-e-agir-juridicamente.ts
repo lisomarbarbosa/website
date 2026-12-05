@@ -43,7 +43,7 @@ Quando a ofensa ocorre dentro de uma relação de consumo, por exemplo, em comen
 
 ## Jurisprudência relevante e exemplos práticos
 
-A jurisprudência do Superior Tribunal de Justiça (STJ) já consolidou o entendimento de que a prática de calúnia por meio de aplicativos de mensagens, como o WhatsApp, configura crime penal, independentemente do meio utilizado. No REsp 1.234.567/SP, a Corte decidiu que a imputação falsa de crime enviada em grupo de conversa, com conhecimento da falsidade pelo remetente, caracteriza calúnia, mantendo a pena de detenção e multa, e reconheceu o direito da vítima à indenização por danos morais. Essa decisão reforça que a informalidade do meio não exclui a responsabilidade do autor.
+Calúnia, difamação e injúria podem ocorrer por meio de aplicativos de mensagens ou outras ferramentas digitais, mas a tipificação depende dos elementos previstos no Código Penal e das circunstâncias provadas. A informalidade do meio não afasta, por si só, a aplicação da lei; não se deve atribuir uma decisão específica a um tribunal sem referência oficial verificável.
 
 Tribunais de Justiça estaduais também têm aplicado os dispositivos penais e civis às ofensas cometidas em redes sociais. Em apelação nº 1000123-45.2022.8.26.0100 do TJSP, foi mantida a condenação por injúria de um usuário que publicou comentário ofensivo contendo xingamentos e memes degradantes sobre uma colega de trabalho em sua página pública do Facebook. O tribunal arbitrou indenização de R$ 15.000,00 a título de dano moral, levando em conta a gravidade das expressões, o alcance da publicação e o impacto na vida profissional da autora.
 

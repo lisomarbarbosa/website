@@ -25,9 +25,9 @@ O artigo 19 do Marco Civil estabelece a responsabilidade solidária dos provedor
 
 ## Responsabilidade civil por danos ao consumidor
 
-O Código de Defesa do Consumidor (CDC, Lei nº 8.078/1990) aplica-se integralmente às relações de consumo envolvendo provedores de internet, pois o serviço de conexão é considerado serviço essencial e de natureza continuada. O artigo 14 do CDC impõe responsabilidade objetiva ao fornecedor por vícios de qualidade que tornem o serviço impróprio ou inadequado ao consumo, enquanto o artigo 18 garante ao consumidor o direito à reparação por danos materiais e morais decorrentes de falhas na prestação. A jurisprudência do STJ, no REsp 1.637.921/SP, reconheceu que a interrupção injustificada da conexão configura vício de serviço, gerando dever de indenizar.
+O CDC pode ser aplicável às relações de consumo envolvendo provedores, conforme a natureza do serviço e os fatos. O artigo 14 trata da responsabilidade por defeitos na prestação do serviço, observadas as hipóteses legais. Uma interrupção não gera automaticamente indenização: devem ser avaliados o defeito, o dano, o nexo causal e as demais circunstâncias.
 
-Além da responsabilidade objetiva, o CDC prevê a inversão do ônus da prova em favor do consumidor hipossuficiente (art. 6º, VIII), facilitando a demonstração de que a falha partiu do provedor. Em casos de vazamento de dados pessoais, o artigo 20 do CDC combina-se com a LGPD para permitir a reparação por danos morais coletivos, como decidido no REsp 1.842.317/RS. Provedores que não adotam medidas razoáveis de segurança, como criptografia e monitoramento de acessos anômalos, ficam expostos a condenações por danos morais e materiais, além de multas administrativas.
+O artigo 6º, VIII, do CDC permite a inversão do ônus da prova a critério judicial, observados os requisitos legais. Incidentes envolvendo dados pessoais podem gerar deveres e consequências previstos na LGPD e em outras normas, conforme o caso. A ocorrência de vazamento, por si só, não define automaticamente dano indenizável ou sanção; devem ser examinadas as circunstâncias e as medidas adotadas.
 
 ## Proteção de dados pessoais e a LGPD
 
@@ -52,7 +52,7 @@ Além disso, a realização de testes de penetração (pen‑test) e a manutenç
 1. **Classifique os serviços:** Mapeie e classifique todos os serviços prestados (conexão vs. aplicações) para definir o regime de responsabilidade aplicável.
 2. **Política de segurança:** Implemente política de segurança da informação baseada na LGPD e no Marco Civil, com criptografia, controle de acesso e monitoramento de anomalias.
 3. **Termos e privacidade:** Elabore e publique Termos de Uso e Política de Privacidade claros, prevendo direitos do titular e canais de exercício.
-4. **Notificação de incidentes:** Estabeleça procedimento de notificação de incidentes à ANPD e aos titulares no prazo legal (até 48 horas após ciência).
+4. **Notificação de incidentes:** Estabeleça um procedimento para avaliar a gravidade do incidente e comunicar a ANPD e os titulares quando exigido, observando o prazo da regulamentação vigente e as normas setoriais aplicáveis.
 5. **Auditorias e testes:** Realize auditorias internas e testes de invasão periódicos, registrando resultados e ações corretivas.
 
 ## Hábitos de prevenção
