@@ -8,7 +8,7 @@ import { readFileSync, readdirSync, writeFileSync } from "fs";
 import { join, basename } from "path";
 
 const ROOT          = process.cwd();
-const ARTICLES_DIR  = join(ROOT, "src/pages/articles");
+const ARTICLES_DIR  = join(ROOT, "src/content/blog");
 const REPORT_DIR    = join(ROOT, ".github");
 const TODAY         = new Date().toISOString().slice(0, 10);
 const REPORT_PATH   = join(REPORT_DIR, `auditoria-juridica-${TODAY}.md`);
@@ -295,9 +295,18 @@ async function verificarNorma(citacao) {
 }
 
 async function main() {
-  const arquivos = readdirSync(ARTICLES_DIR).filter((f) => f.endsWith(".tsx"));
-  const alvo = process.argv[2];
-  const lista = alvo ? arquivos.filter((f) => f.includes(alvo)) : arquivos;
+  const arquivos = readdirSync(ARTICLES_DIR).filter((f) => f.endsWith(".ts"));
+  const alvos = process.argv.slice(2).map((alvo) => alvo.replace(/\.ts$/, ""));
+  const lista = alvos.length
+    ? arquivos.filter((arquivo) => alvos.includes(basename(arquivo, ".ts")))
+    : arquivos;
+
+  const naoEncontrados = alvos.filter(
+    (alvo) => !arquivos.some((arquivo) => basename(arquivo, ".ts") === alvo)
+  );
+  if (naoEncontrados.length > 0) {
+    throw new Error(`Article(s) not found in src/content/blog: ${naoEncontrados.join(", ")}`);
+  }
 
   console.log(`\n⚖️  Auditoria Jurídica — ${TODAY}`);
   console.log(`📂 Artigos a auditar: ${lista.length}\n`);
@@ -319,7 +328,7 @@ async function main() {
   let totalErros = 0;
 
   for (const arquivo of lista) {
-    const nome = basename(arquivo, ".tsx");
+    const nome = basename(arquivo, ".ts");
     const conteudo = readFileSync(join(ARTICLES_DIR, arquivo), "utf-8");
     const citacoes = extrairCitacoes(conteudo);
 

@@ -1,5 +1,5 @@
 import { useParams, Navigate, Link } from "react-router-dom";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Helmet } from "react-helmet";
 import {
   ArrowLeft,
@@ -19,17 +19,7 @@ import { buildArticleSchema, buildBreadcrumbSchema } from "@/lib/schema";
 import ReactMarkdown, { Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 
-// Importa estaticamente todos os módulos de conteúdo
-const contentModules = import.meta.glob<{ content: string }>(
-  "../content/blog/*.ts",
-  { eager: true }
-);
-
-function getContent(slug: string): string | null {
-  const key = `../content/blog/${slug}.ts`;
-  const mod = contentModules[key];
-  return mod?.content ?? null;
-}
+const contentModules = import.meta.glob<{ content: string }>("../content/blog/*.ts");
 
 function slugify(value: string) {
   return value
@@ -174,12 +164,60 @@ const articleComponents: Components = {
 const ArticlePage = () => {
   const { slug } = useParams<{ slug: string }>();
   const post = blogPosts.find((p) => p.slug === slug);
+  const [content, setContent] = useState<string | null>();
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [slug]);
 
+  useEffect(() => {
+    let active = true;
+    setContent(undefined);
+
+    const loadContent = slug ? contentModules[`../content/blog/${slug}.ts`] : undefined;
+    if (!loadContent) {
+      setContent(null);
+      return () => {
+        active = false;
+      };
+    }
+
+    loadContent()
+      .then((module) => {
+        if (active) setContent(module.content);
+      })
+      .catch((error: unknown) => {
+        console.error(`Failed to load article content for "${slug}".`, error);
+        if (active) setContent(null);
+      });
+
+    return () => {
+      active = false;
+    };
+  }, [slug]);
+
   if (!post) return <Navigate to="/blog" replace />;
+  if (content === undefined) {
+    return (
+      <div
+        className="min-h-screen bg-background"
+        role="status"
+        aria-live="polite"
+      >
+        Carregando artigo...
+      </div>
+    );
+  }
+  if (content === null) {
+    return (
+      <div
+        className="min-h-screen bg-background px-4 pt-32 text-center text-foreground"
+        role="alert"
+      >
+        Não foi possível carregar este artigo.
+      </div>
+    );
+  }
 
   const articleUrl = `https://www.lisomarbarbosa.adv.br/artigos/${post.slug}`;
 
@@ -196,8 +234,6 @@ const ArticlePage = () => {
     { name: "Blog", url: "https://www.lisomarbarbosa.adv.br/blog" },
     { name: post.title, url: articleUrl },
   ]);
-
-  const content = getContent(slug!) ?? post.excerpt;
 
   return (
     <>
