@@ -2,10 +2,10 @@ import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ChevronLeft, ChevronRight, Star, Quote } from "lucide-react";
-import diegoSoaresImg from "@/assets/testimonials/dhyservice.jpeg";
-import diegoLimaImg from "@/assets/testimonials/lan-telecom.jpeg";
-import pauloHenriqueImg from "@/assets/testimonials/paulo-henrique.jpeg";
-import washingtonLimaImg from "@/assets/testimonials/washington-lima.jpeg";
+import diegoSoaresImg from "@/assets/optimized/testimonials/dhyservice.jpg";
+import diegoLimaImg from "@/assets/optimized/testimonials/lan-telecom.jpg";
+import pauloHenriqueImg from "@/assets/optimized/testimonials/paulo-henrique.jpg";
+import washingtonLimaImg from "@/assets/optimized/testimonials/washington-lima.jpg";
 
 const Testimonials = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -15,6 +15,8 @@ const Testimonials = () => {
       name: "Diego Soares",
       role: "CEO, Dhyservice",
       image: diegoSoaresImg,
+      imageWidth: 320,
+      imageHeight: 319,
       text: "O suporte jurídico em Direito Digital foi essencial para proteger nossos contratos e dados estratégicos. Trouxe segurança e tranquilidade para a gestão da empresa.",
       rating: 5,
     },
@@ -22,6 +24,8 @@ const Testimonials = () => {
       name: "Diego Lima",
       role: "Diretor, Lan Telecom",
       image: diegoLimaImg,
+      imageWidth: 320,
+      imageHeight: 320,
       text: "A consultoria garantiu que a Lan Telecom estivesse totalmente adequada à LGPD. O trabalho foi rápido, claro e nos trouxe confiança para expandir nossos serviços.",
       rating: 5,
     },
@@ -29,6 +33,8 @@ const Testimonials = () => {
       name: "Paulo Henrique",
       role: "Servidor Público",
       image: pauloHenriqueImg,
+      imageWidth: 180,
+      imageHeight: 320,
       text: "Como servidor público, precisei de orientação sobre responsabilidade digital e encontrei um atendimento técnico, objetivo e comprometido. Foi fundamental para evitar problemas futuros.",
       rating: 5,
     },
@@ -36,6 +42,8 @@ const Testimonials = () => {
       name: "Washington Lima",
       role: "Empreendedor Digital",
       image: washingtonLimaImg,
+      imageWidth: 180,
+      imageHeight: 320,
       text: "Consegui resolver uma situação de fraude digital que estava afetando meu negócio online. Profissionalismo e resultados que realmente fazem a diferença.",
       rating: 5,
     },
@@ -86,6 +94,10 @@ const Testimonials = () => {
                     <img
                       src={current.image}
                       alt={current.name}
+                      width={current.imageWidth}
+                      height={current.imageHeight}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover"
                     />
                   </div>

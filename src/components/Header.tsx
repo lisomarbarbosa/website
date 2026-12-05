@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/logo.png";
+import logo from "@/assets/optimized/logo.png";
 import ThemeToggle from "@/components/ThemeToggle";
 import { useNavigate, useLocation } from "react-router-dom";
 
@@ -77,7 +77,14 @@ const Header = () => {
             onClick={handleLogoClick}
             className="flex items-center space-x-3 group"
           >
-            <img src={logo} alt="Lisomar Barbosa Advocacia" className="h-24 lg:h-24 md:h-32 sm:h-32 w-auto transition-smooth group-hover:scale-105" />
+            <img
+              src={logo}
+              alt="Lisomar Barbosa Advocacia"
+              width={320}
+              height={320}
+              fetchPriority="high"
+              className="h-24 lg:h-24 md:h-32 sm:h-32 w-auto transition-smooth group-hover:scale-105"
+            />
           </a>
 
           {/* Desktop Navigation */}
