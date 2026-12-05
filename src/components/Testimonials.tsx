@@ -60,13 +60,13 @@ const Testimonials = () => {
   const current = testimonials[currentIndex];
 
   return (
-    <section id="depoimentos" className="py-20 lg:py-32 bg-background/50 relative overflow-hidden">
+    <section id="depoimentos" aria-labelledby="testimonials-heading" className="py-20 lg:py-32 bg-background/50 relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute top-20 left-10 opacity-10">
-        <Quote size={200} className="text-primary" />
+        <Quote size={200} className="text-primary" aria-hidden="true" />
       </div>
       <div className="absolute bottom-20 right-10 opacity-10">
-        <Quote size={200} className="text-secondary rotate-180" />
+        <Quote size={200} className="text-secondary rotate-180" aria-hidden="true" />
       </div>
 
       <div className="container mx-auto px-4 lg:px-8 relative z-10">
@@ -76,7 +76,7 @@ const Testimonials = () => {
             <span className="inline-block px-4 py-1 rounded-full bg-secondary/10 text-secondary text-sm font-medium mb-4">
               Depoimentos
             </span>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+            <h2 id="testimonials-heading" className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
               O Que Dizem Nossos <span className="gradient-text">Clientes</span>
             </h2>
             <p className="text-lg text-foreground/80">
@@ -102,14 +102,14 @@ const Testimonials = () => {
                     />
                   </div>
                   <div className="absolute -bottom-2 -right-2 w-10 h-10 rounded-full bg-gradient-accent flex items-center justify-center shadow-cyber">
-                    <Quote size={20} className="text-background" />
+                    <Quote size={20} className="text-background" aria-hidden="true" />
                   </div>
                 </div>
 
                 {/* Rating */}
-                <div className="flex gap-1 mb-6">
+                <div className="flex gap-1 mb-6" role="img" aria-label={`Avaliação: ${current.rating} de 5 estrelas`}>
                   {[...Array(current.rating)].map((_, i) => (
-                    <Star key={i} size={20} className="fill-accent text-accent" />
+                    <Star key={i} size={20} className="fill-accent text-accent" aria-hidden="true" />
                   ))}
                 </div>
 
@@ -120,7 +120,7 @@ const Testimonials = () => {
 
                 {/* Author Info */}
                 <div>
-                  <h4 className="text-xl font-bold text-foreground mb-1">{current.name}</h4>
+                  <h3 className="text-xl font-bold text-foreground mb-1">{current.name}</h3>
                   <p className="text-foreground/60">{current.role}</p>
                 </div>
               </div>
@@ -130,36 +130,48 @@ const Testimonials = () => {
           {/* Navigation */}
           <div className="flex items-center justify-center gap-4 mt-8">
             <Button
+              type="button"
               variant="outline"
               size="icon"
               onClick={prevTestimonial}
-              className="rounded-full border-primary/30 hover:border-primary hover:bg-primary/10"
+              className="h-11 w-11 rounded-full border-primary/30 hover:border-primary hover:bg-primary/10"
+              aria-label="Ver depoimento anterior"
             >
-              <ChevronLeft size={20} />
+              <ChevronLeft size={20} aria-hidden="true" />
             </Button>
 
             {/* Dots */}
-            <div className="flex gap-2">
-              {testimonials.map((_, index) => (
+            <div className="flex gap-1" role="group" aria-label="Selecionar depoimento">
+              {testimonials.map((testimonial, index) => (
                 <button
                   key={index}
+                  type="button"
                   onClick={() => setCurrentIndex(index)}
-                  className={`w-2 h-2 rounded-full transition-smooth ${
-                    index === currentIndex
-                      ? "bg-primary w-8"
-                      : "bg-foreground/30 hover:bg-foreground/50"
-                  }`}
-                />
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  aria-label={`Mostrar depoimento de ${testimonial.name}`}
+                  aria-pressed={index === currentIndex}
+                >
+                  <span
+                    aria-hidden="true"
+                    className={`block h-2 rounded-full transition-smooth ${
+                      index === currentIndex
+                        ? "w-8 bg-primary"
+                        : "w-2 bg-foreground/50"
+                    }`}
+                  />
+                </button>
               ))}
             </div>
 
             <Button
+              type="button"
               variant="outline"
               size="icon"
               onClick={nextTestimonial}
-              className="rounded-full border-primary/30 hover:border-primary hover:bg-primary/10"
+              className="h-11 w-11 rounded-full border-primary/30 hover:border-primary hover:bg-primary/10"
+              aria-label="Ver próximo depoimento"
             >
-              <ChevronRight size={20} />
+              <ChevronRight size={20} aria-hidden="true" />
             </Button>
           </div>
         </div>

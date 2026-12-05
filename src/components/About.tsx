@@ -55,7 +55,7 @@ const About = () => {
                       style={{ animationDelay: `${index * 0.1}s` }}
                     >
                       <div className="flex-shrink-0 w-12 h-12 rounded-lg bg-gradient-accent flex items-center justify-center shadow-cyber">
-                        <feature.icon size={24} className="text-background" />
+                        <feature.icon size={24} className="text-background" aria-hidden="true" />
                       </div>
                       <div className="flex-1">
                         <h3 className="text-lg font-bold mb-1 text-foreground">{feature.title}</h3>

@@ -35,8 +35,14 @@ const Index = () => {
         </script>
       </Helmet>
       <div className="min-h-screen bg-background">
+        <a
+          href="#main-content"
+          className="sr-only z-[100] rounded-md bg-background px-4 py-3 text-foreground focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        >
+          Pular para o conteúdo
+        </a>
         <Header />
-        <main>
+        <main id="main-content" tabIndex={-1}>
           <Hero />
           <About />
           <PracticeAreas />

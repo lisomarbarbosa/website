@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { ArrowUp } from "lucide-react";
+import { getScrollBehavior } from "@/lib/utils";
 
 const ScrollToTop = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -21,7 +22,7 @@ const ScrollToTop = () => {
   const scrollToTop = () => {
     window.scrollTo({
       top: 0,
-      behavior: "smooth",
+      behavior: getScrollBehavior(),
     });
   };
 
@@ -33,7 +34,7 @@ const ScrollToTop = () => {
           className="fixed bottom-6 right-6 z-50 p-3 md:p-4 rounded-lg bg-primary text-primary-foreground shadow-cyber hover:shadow-glow transition-smooth animate-float hover:scale-110 active:scale-95"
           aria-label="Voltar ao topo"
         >
-          <ArrowUp className="w-5 h-5 md:w-6 md:h-6" />
+          <ArrowUp className="w-5 h-5 md:w-6 md:h-6" aria-hidden="true" />
         </button>
       )}
     </>

@@ -1,6 +1,7 @@
 import { Facebook, Instagram, Linkedin, Mail, Phone, MapPin, Youtube } from "lucide-react";
 import { SiTiktok, SiSubstack } from "react-icons/si";
 import logo from "@/assets/optimized/logo.png";
+import { getScrollBehavior } from "@/lib/utils";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -61,9 +62,9 @@ const Footer = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={social.label}
-                      className="w-10 h-10 rounded-lg bg-card/50 border border-border/50 flex items-center justify-center hover:border-primary/50 hover:bg-primary/10 transition-smooth group"
+                      className="w-11 h-11 rounded-lg bg-card/50 border border-border/50 flex items-center justify-center hover:border-primary/50 hover:bg-primary/10 transition-smooth group"
                     >
-                      <social.icon size={18} className="text-foreground/70 group-hover:text-primary transition-smooth" />
+                      <social.icon size={18} className="text-foreground/70 group-hover:text-primary transition-smooth" aria-hidden="true" focusable="false" />
                     </a>
                   ))}
                 </div>
@@ -75,9 +76,9 @@ const Footer = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={social.label}
-                      className="w-10 h-10 rounded-lg bg-card/50 border border-border/50 flex items-center justify-center hover:border-primary/50 hover:bg-primary/10 transition-smooth group"
+                      className="w-11 h-11 rounded-lg bg-card/50 border border-border/50 flex items-center justify-center hover:border-primary/50 hover:bg-primary/10 transition-smooth group"
                     >
-                      <social.icon size={18} className="text-foreground/70 group-hover:text-primary transition-smooth" />
+                      <social.icon size={18} className="text-foreground/70 group-hover:text-primary transition-smooth" aria-hidden="true" focusable="false" />
                     </a>
                   ))}
                 </div>
@@ -95,9 +96,9 @@ const Footer = () => {
                       onClick={(e) => {
                         e.preventDefault();
                         const element = document.querySelector(link.href);
-                        element?.scrollIntoView({ behavior: "smooth" });
+                        element?.scrollIntoView({ behavior: getScrollBehavior() });
                       }}
-                      className="text-foreground/70 hover:text-primary transition-smooth text-sm"
+                      className="flex min-h-11 items-center text-foreground/80 hover:text-primary transition-smooth text-sm"
                     >
                       {link.label}
                     </a>

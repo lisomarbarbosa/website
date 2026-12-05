@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { MessageCircle, Shield, Scale } from "lucide-react";
+import { getScrollBehavior } from "@/lib/utils";
 
 const Hero = () => {
   const whatsappLink = "https://wa.me/5591980300890?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informações";
@@ -14,10 +15,10 @@ const Hero = () => {
       
       {/* Floating Icons */}
       <div className="absolute top-1/4 left-10 opacity-20 animate-float">
-        <Shield size={60} className="text-primary" />
+        <Shield size={60} className="text-primary" aria-hidden="true" />
       </div>
       <div className="absolute bottom-1/4 right-10 opacity-20 animate-float" style={{ animationDelay: "1s" }}>
-        <Scale size={60} className="text-secondary" />
+        <Scale size={60} className="text-secondary" aria-hidden="true" />
       </div>
 
       {/* Content */}
@@ -25,7 +26,7 @@ const Hero = () => {
         <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-in">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 backdrop-blur-sm">
-            <Shield size={16} className="text-primary" />
+            <Shield size={16} className="text-primary" aria-hidden="true" />
             <span className="text-sm font-medium text-primary">Advocacia Digital Especializada</span>
           </div>
 
@@ -48,7 +49,7 @@ const Hero = () => {
               className="bg-gradient-accent text-background font-bold shadow-cyber hover:shadow-glow transition-smooth group px-8 py-6 text-lg"
               onClick={() => window.open(whatsappLink, "_blank")}
             >
-              <MessageCircle className="mr-2 group-hover:scale-110 transition-smooth" size={20} />
+              <MessageCircle className="mr-2 group-hover:scale-110 transition-smooth" size={20} aria-hidden="true" />
               Fale Agora no WhatsApp
             </Button>
             <Button
@@ -57,7 +58,7 @@ const Hero = () => {
               className="border-2 border-primary/30 hover:border-primary hover:bg-primary/10 font-semibold px-8 py-6 text-lg backdrop-blur-sm transition-smooth"
               onClick={() => {
                 const element = document.querySelector("#sobre");
-                element?.scrollIntoView({ behavior: "smooth" });
+                element?.scrollIntoView({ behavior: getScrollBehavior() });
               }}
             >
               Conheça Nosso Trabalho

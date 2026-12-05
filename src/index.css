@@ -17,17 +17,17 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
 
-    --primary: 195 100% 50%;
+    --primary: 195 100% 32%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 270 60% 55%;
+    --secondary: 270 60% 38%;
     --secondary-foreground: 0 0% 100%;
 
     --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted-foreground: 215.4 16.3% 40%;
 
-    --accent: 45 100% 55%;
-    --accent-foreground: 222.2 84% 4.9%;
+    --accent: 45 100% 28%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
@@ -42,7 +42,7 @@ All colors MUST be HSL.
     --gradient-cyber: linear-gradient(135deg, hsl(195, 100%, 95%) 0%, hsl(195, 100%, 85%) 50%, hsl(270, 60%, 90%) 100%);
     --gradient-hero: linear-gradient(135deg, hsl(195, 100%, 96%) 0%, hsl(195, 80%, 88%) 40%, hsl(270, 50%, 92%) 100%);
     --gradient-card: linear-gradient(145deg, hsl(0, 0%, 98%) 0%, hsl(210, 20%, 95%) 100%);
-    --gradient-accent: linear-gradient(90deg, hsl(195, 100%, 50%) 0%, hsl(270, 60%, 55%) 100%);
+    --gradient-accent: linear-gradient(90deg, hsl(195, 100%, 32%) 0%, hsl(270, 60%, 38%) 100%);
     
     /* Shadows with glow - Light mode */
     --shadow-cyber: 0 10px 40px -10px hsl(195 100% 50% / 0.2);
@@ -76,8 +76,8 @@ All colors MUST be HSL.
     --primary: 195 100% 50%;
     --primary-foreground: 220 25% 10%;
 
-    --secondary: 270 60% 55%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 270 70% 72%;
+    --secondary-foreground: 220 25% 10%;
 
     --muted: 220 20% 25%;
     --muted-foreground: 215 15% 65%;
@@ -96,7 +96,7 @@ All colors MUST be HSL.
     --gradient-cyber: linear-gradient(135deg, hsl(220, 70%, 15%) 0%, hsl(195, 100%, 25%) 50%, hsl(270, 60%, 35%) 100%);
     --gradient-hero: linear-gradient(135deg, hsl(220, 70%, 12%) 0%, hsl(195, 80%, 20%) 40%, hsl(270, 50%, 25%) 100%);
     --gradient-card: linear-gradient(145deg, hsl(220, 25%, 14%) 0%, hsl(220, 30%, 18%) 100%);
-    --gradient-accent: linear-gradient(90deg, hsl(195, 100%, 50%) 0%, hsl(270, 60%, 55%) 100%);
+    --gradient-accent: linear-gradient(90deg, hsl(195, 100%, 50%) 0%, hsl(270, 70%, 72%) 100%);
     
     /* Shadows with glow - Dark mode */
     --shadow-cyber: 0 10px 40px -10px hsl(195 100% 50% / 0.3);
@@ -128,7 +128,22 @@ All colors MUST be HSL.
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
 @layer utilities {
+  .bg-gradient-accent {
+    background-image: var(--gradient-accent);
+  }
+
   .gradient-cyber {
     background: var(--gradient-cyber);
   }
