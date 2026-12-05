@@ -40,7 +40,7 @@ const Footer = () => {
           {/* Main Footer Content */}
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
             {/* Brand Column */}
-            <div className="lg:col-span-1">
+            <div className="lg:col-span-1 text-center md:text-left">
               <img
                 src={logo}
                 alt="Lisomar Barbosa Advocacia"
@@ -48,12 +48,12 @@ const Footer = () => {
                 height={320}
                 loading="lazy"
                 decoding="async"
-                className="h-28 w-auto mb-4"
+                className="h-28 w-auto mb-4 mx-auto md:mx-0"
               />
               <p className="text-foreground/70 text-sm leading-relaxed mb-6">
                 Advocacia Digital Especializada em LGPD, Proteção de Dados, Crimes Cibernéticos e Criptoativos.
               </p>
-              <div className="flex flex-col gap-3">
+              <div className="flex flex-col items-center gap-3 md:items-start">
                 <div className="flex gap-3">
                   {socialLinksTop.map((social, index) => (
                     <a
@@ -86,7 +86,7 @@ const Footer = () => {
             </div>
 
             {/* Quick Links */}
-            <div>
+            <div className="text-center md:text-left">
               <h3 className="text-lg font-bold mb-4">Links Rápidos</h3>
               <ul className="space-y-3">
                 {quickLinks.map((link, index) => (
@@ -98,7 +98,7 @@ const Footer = () => {
                         const element = document.querySelector(link.href);
                         element?.scrollIntoView({ behavior: getScrollBehavior() });
                       }}
-                      className="flex min-h-11 items-center text-foreground/80 hover:text-primary transition-smooth text-sm"
+                      className="flex min-h-11 items-center justify-center text-center text-foreground/80 hover:text-primary transition-smooth text-sm md:justify-start md:text-left"
                     >
                       {link.label}
                     </a>
@@ -108,7 +108,7 @@ const Footer = () => {
             </div>
 
             {/* Legal Links */}
-            <div>
+            <div className="text-center md:text-left">
               <h3 className="text-lg font-bold mb-4">Legal</h3>
               <ul className="space-y-3">
                 {legalLinks.map((link, index) => (
@@ -125,10 +125,10 @@ const Footer = () => {
             </div>
 
             {/* Contact Info */}
-            <div>
+            <div className="text-center md:text-left">
               <h3 className="text-lg font-bold mb-4">Contato</h3>
               <ul className="space-y-4">
-                <li className="flex items-start gap-3">
+                <li className="flex flex-col items-center gap-3 text-center md:flex-row md:items-start md:text-left">
                   <Phone size={18} className="text-primary flex-shrink-0 mt-0.5" />
                   <div>
                     <a href="tel:+5591980300890" className="text-sm text-foreground/70 hover:text-primary transition-smooth">
@@ -136,7 +136,7 @@ const Footer = () => {
                     </a>
                   </div>
                 </li>
-                <li className="flex items-start gap-3">
+                <li className="flex flex-col items-center gap-3 text-center md:flex-row md:items-start md:text-left">
                   <Mail size={18} className="text-primary flex-shrink-0 mt-0.5" />
                   <div>
                     <a href="mailto:lisomarbarbosa.adv@gmail.com" className="text-sm text-foreground/70 hover:text-primary transition-smooth break-all">
@@ -144,7 +144,7 @@ const Footer = () => {
                     </a>
                   </div>
                 </li>
-                <li className="flex items-start gap-3">
+                <li className="flex flex-col items-center gap-3 text-center md:flex-row md:items-start md:text-left">
                   <MapPin size={18} className="text-primary flex-shrink-0 mt-0.5" />
                   <div>
                     <p className="text-sm text-foreground/70">
@@ -158,7 +158,7 @@ const Footer = () => {
 
           {/* Bottom Bar */}
           <div className="pt-8 border-t border-border/30">
-            <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-foreground/60">
+            <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left text-sm text-foreground/60">
               <p>
                 © {currentYear} Lisomar Barbosa Advocacia. Todos os direitos reservados.
               </p>
