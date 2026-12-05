@@ -1,12 +1,7 @@
 name: Auto Generate Digital Law Article
 
 on:
-  schedule:
-    # Artigo 1 — todos os dias às 08h UTC (05h Brasília)
-    - cron: "0 8 * * *"
-    # Artigo 2 — todos os dias às 14h UTC (11h Brasília)
-    - cron: "0 14 * * *"
-
+  # Agendamentos pausados durante a revisão editorial do acervo.
   workflow_dispatch:
     inputs:
       tema:

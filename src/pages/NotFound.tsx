@@ -1,43 +1,60 @@
-import { useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { useEffect } from "react";
-import { Helmet } from "react-helmet";
 
 const NotFound = () => {
   const location = useLocation();
 
   useEffect(() => {
     console.error("404 Error: User attempted to access non-existent route:", location.pathname);
+
+    const previousTitle = document.title;
+    document.title = "Página não encontrada | Lisomar Barbosa";
+
+    const descriptionMeta = document.querySelector<HTMLMetaElement>(
+      'meta[name="description"]'
+    );
+    const previousDescription = descriptionMeta?.content;
+    if (descriptionMeta) {
+      descriptionMeta.content = "A página que você procurou não foi encontrada.";
+    }
+
+    let robotsMeta = document.querySelector<HTMLMetaElement>(
+      'meta[name="robots"]'
+    );
+    const previousRobots = robotsMeta?.content;
+    if (!robotsMeta) {
+      robotsMeta = document.createElement("meta");
+      robotsMeta.name = "robots";
+      document.head.appendChild(robotsMeta);
+    }
+    robotsMeta.content = "noindex, nofollow";
+
+    return () => {
+      document.title = previousTitle;
+      if (descriptionMeta && previousDescription !== undefined) {
+        descriptionMeta.content = previousDescription;
+      }
+      if (previousRobots === undefined) {
+        robotsMeta.remove();
+      } else {
+        robotsMeta.content = previousRobots;
+      }
+    };
   }, [location.pathname]);
 
   return (
     <>
-      <Helmet>
-        <title>Notfound | Lisomar Barbosa | Direito Digital e Proteção de Dados</title>
-        <meta name="description" content="Direito Digital, LGPD, proteção de dados e tecnologia." />
-        <link rel="canonical" href="https://www.lisomarbarbosa.adv.br/notfound" />
-        <meta name="robots" content="index, follow" />
-
-        <meta property="og:site_name" content="Lisomar Barbosa | Direito Digital" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://www.lisomarbarbosa.adv.br/notfound" />
-        <meta property="og:image" content="https://www.lisomarbarbosa.adv.br/og-image.jpg" />
-        <meta property="og:title" content="Notfound | Lisomar Barbosa | Direito Digital e Proteção de Dados" />
-        <meta property="og:description" content="Direito Digital, LGPD, proteção de dados e tecnologia." />
-
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Notfound | Lisomar Barbosa | Direito Digital e Proteção de Dados" />
-        <meta name="twitter:description" content="Direito Digital, LGPD, proteção de dados e tecnologia." />
-        <meta name="twitter:image" content="https://www.lisomarbarbosa.adv.br/og-image.jpg" />
-      </Helmet>
-      <div className="flex min-h-screen items-center justify-center bg-gray-100">
+      <main className="flex min-h-screen items-center justify-center bg-background px-4 text-foreground">
         <div className="text-center">
-          <h1 className="mb-4 text-4xl font-bold">404</h1>
-          <p className="mb-4 text-xl text-gray-600">Oops! Page not found</p>
-          <a href="/" className="text-blue-500 underline hover:text-blue-700">
-            Return to Home
-          </a>
+          <h1 className="mb-4 text-4xl font-bold">Página não encontrada</h1>
+          <p className="mb-6 text-lg text-foreground/70">
+            O endereço pode estar incorreto ou a página pode ter sido removida.
+          </p>
+          <Link to="/" className="text-primary underline underline-offset-4">
+            Voltar à página inicial
+          </Link>
         </div>
-      </div>
+      </main>
     </>
   );
 };

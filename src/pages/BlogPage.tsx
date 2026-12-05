@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet";
 import { blogPosts } from "@/data/blog";
+import AdSenseLoader from "@/components/AdSenseLoader";
 
 function formatDate(dateStr: string): string {
   try {
@@ -50,6 +51,7 @@ const BlogPage = () => {
 
   return (
     <>
+      <AdSenseLoader />
       <Helmet>
         <title>Blog | Lisomar Barbosa | Direito Digital e Proteção de Dados</title>
         <meta name="description" content="Artigos sobre Direito Digital, LGPD, proteção de dados, crimes cibernéticos e criptoativos." />
