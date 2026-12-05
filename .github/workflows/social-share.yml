@@ -1,0 +1,69 @@
+name: Kit de divulgação do blog
+
+on:
+  workflow_run:
+    workflows:
+      - Auto Generate Digital Law Article
+    branches:
+      - main
+    types:
+      - completed
+
+  workflow_dispatch:
+    inputs:
+      article_slug:
+        description: "Slug de um artigo publicado (vazio seleciona o mais recente)"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  generate-share-kit:
+    name: Generate social sharing kit
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout published articles
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Check for a newly published article
+        id: detect
+        shell: bash
+        env:
+          ARTICLE_WORKFLOW_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "workflow_run" ]; then
+            if ! git cat-file -e "${ARTICLE_WORKFLOW_SHA}^{commit}" 2>/dev/null; then
+              echo "::error::Could not find the article workflow's base commit."
+              exit 1
+            fi
+
+            changed_files="$(git diff --name-only "${ARTICLE_WORKFLOW_SHA}...HEAD" -- src/data/blog.ts)"
+            if [ -z "$changed_files" ]; then
+              echo "has_article=false" >> "$GITHUB_OUTPUT"
+              echo "No new blog entry was published; no sharing kit was generated." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          fi
+
+          echo "has_article=true" >> "$GITHUB_OUTPUT"
+
+      - name: Generate platform-ready copy and share links
+        if: steps.detect.outputs.has_article == 'true'
+        env:
+          ARTICLE_SLUG: ${{ github.event.inputs.article_slug }}
+        run: node .github/scripts/generate-social-kit.mjs
+
+      - name: Upload the sharing kit
+        if: steps.detect.outputs.has_article == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: social-share-kit
+          path: ${{ runner.temp }}/social-share-kit.md
+          retention-days: 7
