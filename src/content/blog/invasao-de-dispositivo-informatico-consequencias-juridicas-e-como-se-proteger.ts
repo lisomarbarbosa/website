@@ -39,7 +39,7 @@ A responsabilidade civil pode ser solidária quando a invasão ocorre por falha 
 
 A Lei Geral de Proteção de Dados (Lei 13.709/2018) trata a invasão de dispositivo como incidente de segurança que pode configurar vazamento de dados pessoais. O artigo 48 determina que o controlador deve comunicar à Autoridade Nacional de Proteção de Dados (ANPD) e ao titular, em prazo razoável, a ocorrência de incidente que possa acarretar risco ou dano relevante. A não comunicação sujeita o infrator a sanções administrativas, como multa de até 2% do faturamento, limitado a R$ 50 milhões por infração, além de bloqueio ou eliminação dos dados irregulares.
 
-O artigo 46 da LGPD impõe a adoção de medidas técnicas e administrativas aptas a proteger os dados contra acessos não autorizados, como criptografia, autenticação de dois fatores e monitoramento de logs. A jurisprudência emergente (TJSP, Apelação 1001234‑56.2023) reconhece que a ausência de tais medidas configura ato ilícito, gerando dever de indenizar. Portanto, a LGPD complementa o arcabouço penal e civil, criando obrigações preventivas e reparatórias específicas para o tratamento de dados pessoais.
+O artigo 46 da LGPD exige medidas técnicas e administrativas aptas a proteger dados pessoais contra acessos não autorizados e situações acidentais ou ilícitas. As medidas adequadas dependem do tipo de dado, do tratamento e dos riscos envolvidos. A existência de dano e o dever de indenizar devem ser avaliados conforme as circunstâncias, sem presumir o resultado de um caso judicial não identificado.
 
 ## Medidas processuais e provas digitais
 

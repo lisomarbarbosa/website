@@ -45,7 +45,7 @@ Por fim, a jurisprudência dos tribunais superiores tem reiterado que a remoçã
 
 Primeiro, identifique o conteúdo que deseja remover e verifique se ele se enquadra nas hipóteses da LGPD ou do Marco Civil. Recolha provas: prints da página, URL completa, data e hora de acesso, e, se possível, registros de conversas com o responsável pela publicação. Essa documentação será essencial tanto para o pedido extrajudicial quanto para eventual ação judicial.
 
-Em seguida, encaminhe uma notificação formal ao responsável pelo conteúdo ou ao provedor de hospedagem, conforme o art. 19 do Marco Civil, solicitando a retirada imediata e indicando os fundamentos legais (ex.: art. 18, III da LGPD; art. 19, §1º do Marco Civil). Mantenha cópia da notificação e aguarde o prazo legalmente estabelecido (geralmente 48 horas para provedores de conexão e 24 horas para provedores de aplicação, conforme a natureza do pedido).
+Em seguida, encaminhe uma notificação formal ao responsável pelo conteúdo ou ao provedor, identificando o material e explicando o fundamento do pedido. Mantenha cópia e protocolo. Não há um prazo geral de 24 ou 48 horas aplicável a todos os pedidos; se houver urgência, avalie as medidas judiciais cabíveis sem aguardar um prazo presumido.
 
 Se o conteúdo não for removido dentro do prazo, você pode propor uma ação de obrigação de fazer ou buscar tutela de urgência para obter liminar que determine a exclusão. Nesse processo, é recomendável contar com o apoio de um advogado especializado em direito digital, pois a demanda envolve análise de provas, interpretação de normas e possível produção de perícia técnica para demonstrar o dano ou a ilegalidade do tratamento dos dados.
 
@@ -62,7 +62,7 @@ Olhando para o futuro, espera‑se que a Autoridade Nacional de Proteção de Da
 1. **Documente o conteúdo:** Faça prints da página, salve a URL completa e registre a data e hora de acesso. Esses elementos servem como prova caso seja necessário comprovar o pedido ou recorrer de uma negativa.
 2. **Verifique a base legal:** Confirme se o conteúdo se enquadra nas hipóteses de eliminação previstas no art. 18, III da LGPD ou no art. 19 do Marco Civil, considerando excesso, falta de consentimento ou ilegalidade do tratamento.
 3. **Envie notificação formal:** Encaminhe uma comunicação ao responsável pelo conteúdo ou ao provedor de hospedagem, citando os artigos legais pertinentes e solicitando a remoção imediata. Guarde cópia da notificação e o protocolo de envio.
-4. **Aguarde o prazo legal:** Respeite o prazo estabelecido pela lei (geralmente 24 a 48 horas para provedores de aplicação e conexão) antes de partir para medidas judiciais. Esse intervalo demonstra boa-fé e pode evitar custos processuais desnecessários.
+4. **Acompanhe a resposta:** Guarde o protocolo e a resposta do provedor. O prazo depende do fundamento e das circunstâncias; se a permanência do conteúdo causar risco ou dano urgente, busque orientação sobre as medidas judiciais adequadas sem esperar um período fixo.
 5. **Busque tutela de urgência se necessário:** Se o conteúdo não for removido, procure um advogado especializado para pedir liminar de obrigação de fazer ou ação de indenização por danos morais, apresentando a documentação coletada como prova do dano ou da ilegalidade.
 
 ## Hábitos de prevenção

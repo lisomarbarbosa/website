@@ -23,7 +23,7 @@ Em seguida, registre o **Boletim de Ocorrência**. Vários estados possuem Deleg
 
 O Marco Civil da Internet estabelece que plataformas digitais não são responsáveis por conteúdos publicados por terceiros, salvo após **ordem judicial específica determinando a remoção** e o descumprimento desta. Na prática, isso significa que, para forçar a retirada de conteúdo ofensivo, caluniante ou íntimo divulgado sem consentimento, frequentemente é necessária uma decisão judicial. Advogados especializados podem obter **tutelas de urgência** com remoção em questão de horas — o que faz diferença crucial em casos de violação de privacidade ou *revenge porn*.
 
-Há exceções importantes: para crimes contra a honra e para divulgação não consentida de nudez ou atos sexuais, o Marco Civil prevê remoção **sem necessidade de ordem judicial**, bastando notificação extrajudicial documentada à plataforma. Mesmo assim, a assessoria jurídica acelera o processo e garante que a notificação tenha o formato adequado para gerar responsabilidade civil caso ignorada.
+O regime de responsabilidade por conteúdo de terceiros depende do conteúdo e do serviço. Para crimes ou atos contra a honra, permanece a aplicação do artigo 19 do Marco Civil, sem impedir pedidos de remoção por notificação extrajudicial. A divulgação não consentida de imagens íntimas segue a regra específica do artigo 21. A notificação deve identificar o material e sua localização; a responsabilidade depende das circunstâncias e do regime aplicável.
 
 ## Danos morais e reparação civil
 

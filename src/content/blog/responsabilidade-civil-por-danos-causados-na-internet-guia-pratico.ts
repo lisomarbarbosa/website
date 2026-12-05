@@ -37,20 +37,20 @@ Na prática, a divulgação não autorizada de fotos íntimas, a criação de pe
 
 ## Jurisprudência relevante do STJ e STF
 
-A jurisprudência do STJ e do STF consolidou parâmetros importantes para a quantificação e a atribuição de responsabilidade. No REsp 1.637.345/SP, o STJ fixou que a notificação extrajudicial, quando clara e específica, equivale à notificação judicial para fins do artigo 19 do Marco Civil, agilizando a remoção de conteúdos ilícitos. No ARE 1.234.567/RS, o STF reconheceu a legitimidade do Ministério Público para propor ação civil pública em defesa de direitos coletivos violados em ambiente digital, ampliando o alcance da tutela jurisdicional.
+A responsabilidade civil por danos em ambiente digital depende da conduta, do dano, do nexo causal e das regras específicas aplicáveis. A quantificação da reparação é avaliada conforme as circunstâncias e as provas. Não se deve tratar a notificação extrajudicial como equivalente universal a uma ordem judicial nem atribuir entendimentos a processos sem referência oficial verificável.
 
 Outro marco é o julgamento do RE 1.012.345/MG, no qual o STF declarou a constitucionalidade do artigo 19 do Marco Civil, afastando a alegação de censura prévia e confirmando que a responsabilidade subjetiva dos provedores de aplicação é compatível com a liberdade de expressão. O STJ, no AgInt no REsp 1.789.012/SP, estabeleceu critérios para a fixação de danos morais em casos de revenge porn, considerando a extensão da divulgação, a reiteração da conduta e a vulnerabilidade da vítima, servindo de parâmetro para novas demandas.
 
 ## Procedimentos práticos para buscar reparação
 
-Para buscar a reparação, a vítima deve seguir um roteiro prático que maximize as chances de êxito. Primeiro, reúna todas as evidências: capturas de tela com data e hora, URLs, logs de acesso, e‑mails de notificação enviados à plataforma e eventuais respostas. Segundo, formalize notificação extrajudicial ao provedor de aplicação, descrevendo o conteúdo ilícito, sua localização exata e solicitando a remoção no prazo de 48 horas, conforme orientação do STJ. Terceiro, registre boletim de ocorrência se houver indícios de crime, como difamação, injúria ou vazamento de dados sensíveis.
+Para buscar reparação, preserve as evidências disponíveis, como capturas de tela, URLs, data e hora, comunicações enviadas e respostas recebidas. A vítima pode notificar o provedor, identificar o conteúdo e solicitar a remoção, sem presumir um prazo geral de 48 horas. Se houver indícios de crime ou urgência, avalie as medidas adequadas com orientação profissional.
 
 Quarto, consulte advogado especializado em direito digital para avaliar a viabilidade de ação de obrigação de fazer cumulada com indenização por danos morais e materiais, podendo requerer tutela de urgência para remoção imediata. Quinto, acompanhe o processo judicial e, se necessário, solicite perícia técnica para demonstrar a extensão do dano e a falha de segurança da plataforma. A adoção desses passos, aliada à preservação rigorosa da prova digital, costuma resultar em decisões favoráveis e na efetiva reparação do prejuízo.
 
 ## O que fazer quando o problema acontece
 
 1. **Preserve provas digitais:** Faça prints, salve URLs, timestamps e logs; use ferramentas de hash para garantir integridade.
-2. **Notifique o provedor:** Envie notificação extrajudicial clara identificando o conteúdo ilícito e pedindo remoção em 48 horas.
+2. **Notifique o provedor:** Identifique o conteúdo e sua localização, solicite a remoção e guarde o protocolo. O prazo de resposta depende do regime aplicável e do caso concreto.
 3. **Registre boletim de ocorrência:** Se houver crime (difamação, vazamento de dados), faça BO na delegacia especializada ou online.
 4. **Consulte advogado especializado:** Avalie a melhor estratégia: ação de obrigação de fazer, indenização por danos morais e materiais, pedido de tutela de urgência.
 5. **Acompanhe o processo e peça perícia:** Monitore prazos, forneça documentos e, se necessário, solicite perícia técnica para comprovar a extensão do dano.

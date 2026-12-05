@@ -53,7 +53,7 @@ No âmbito administrativo, a ANPD pode instaurar processo sancionador, aplicar a
 2. **Defina a base legal para cada tratamento:** Associe cada finalidade a uma das hipóteses do art. 7º da LGPD e documente a justificativa.
 3. **Implemente política de privacidade clara:** Publique documento acessível que informe direitos do titular, canais de contato e procedimentos de exercício de direitos.
 4. **Adote medidas de segurança proporcionais:** Aplique criptografia, controle de acesso, backup seguro e testes de vulnerabilidade conforme o risco do tratamento.
-5. **Crie plano de resposta a incidentes:** Estabeleça procedimentos de detecção, contenção, notificação à ANPD e comunicação aos titulares em até 48 horas.
+5. **Crie plano de resposta a incidentes:** Estabeleça procedimentos para detectar e conter incidentes e avaliar a comunicação à ANPD e aos titulares, seguindo os prazos da regulamentação vigente e eventuais normas setoriais.
 6. **Treine continuamente a equipe:** Realize capacitações periódicas sobre LGPD, segurança da informação e boas práticas de manipulação de dados sensíveis.
 
 ## Hábitos de prevenção

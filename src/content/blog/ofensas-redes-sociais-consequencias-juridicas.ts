@@ -35,7 +35,7 @@ Os tribunais brasileiros têm condenado autores de ofensas digitais ao pagamento
 
 ## A plataforma pode ser responsabilizada?
 
-Sim, em determinadas circunstâncias. O **Marco Civil da Internet (Lei nº 12.965/2014)** estabelece, em seu artigo 19, que as plataformas só respondem civilmente pelo conteúdo de terceiros se descumprirem ordem judicial específica de remoção. Contudo, quando a ofensa é **notoriamente ilegal** — racismo, pornografia não consentida, ameaças — os tribunais têm admitido responsabilidade da plataforma a partir da notificação extrajudicial e da recusa em remover o conteúdo.
+**Atualização jurídica.** A tese final do STF reconheceu a inconstitucionalidade parcial do art. 19, mas manteve sua aplicação para crimes ou atos ilícitos contra a honra, sem impedir a remoção após notificação extrajudicial. Essa exceção não deve ser apresentada como regra para qualquer conteúdo de terceiros. Para outras hipóteses, a tese prevê regimes distintos, incluindo o art. 21, diligência qualificada, presunção relativa de culpa em anúncios pagos ou disseminação artificial e responsabilidade por falha sistêmica na circulação massiva dos crimes graves taxativamente listados. A decisão não estabelece responsabilidade objetiva automática; a análise depende do conteúdo, do serviço e das circunstâncias.
 
 A **Lei nº 14.811/2024 (Lei da Proteção de Crianças e Adolescentes nas Redes Sociais)** ampliou obrigações das plataformas em relação a conteúdos prejudiciais a menores de idade, com possibilidade de responsabilização direta independentemente de ordem judicial.
 

@@ -39,7 +39,7 @@ Na prática, o advogado ingressa com ação pedindo a quebra de sigilo dos dados
 
 As vias são **independentes e simultâneas**. Na **esfera penal**, o objetivo é a punição do ofensor (pena de detenção, multa, prestação de serviços à comunidade). Na **esfera cível**, baseada nos **artigos 186, 927 e 932, III, do Código Civil**, o objetivo é a **reparação do dano moral** (indenização em dinheiro) e, muitas vezes, a **remoção do conteúdo** e **direito de resposta**.
 
-O provedor da aplicação pode ser responsabilizado *civilmente* se, após notificação judicial, não remover o conteúdo ofensivo (art. 19 do Marco Civil). A responsabilidade do provedor é **subsidiária** e exige **ordem judicial prévia** — salvo nos casos de nudez/sexo não autorizado (art. 21 do Marco Civil).
+**Atualização jurídica.** A tese final do STF reconheceu a inconstitucionalidade parcial do art. 19, mas manteve sua aplicação para crimes ou atos ilícitos contra a honra, sem impedir a remoção após notificação extrajudicial. Essa exceção não deve ser apresentada como regra para qualquer conteúdo de terceiros. Para outras hipóteses, a tese prevê regimes distintos, incluindo o art. 21, diligência qualificada, presunção relativa de culpa em anúncios pagos ou disseminação artificial e responsabilidade por falha sistêmica na circulação massiva dos crimes graves taxativamente listados. A decisão não estabelece responsabilidade objetiva automática; a análise depende do conteúdo, do serviço e das circunstâncias.
 
 ## O que fazer na prática: roteiro de emergência
 

@@ -25,13 +25,11 @@ A responsabilidade primária por qualquer publicação que viole direitos de ter
 
 ## O papel e a responsabilidade dos provedores de aplicação
 
-O Marco Civil da Internet (Lei nº 12.965/2014) estabeleceu um modelo específico para determinar quando redes sociais e sites respondem civilmente por conteúdos gerados por terceiros. Segundo o artigo 19 dessa lei, o provedor de aplicações só responde por danos decorrentes de conteúdo gerado por usuário se, após ordem judicial específica, não tomar as providências para torná-lo indisponível no prazo assinalado. Essa regra visa garantir a liberdade de expressão e impedir que as plataformas exerçam censura prévia privada sobre as postagens diárias de milhões de pessoas que utilizam os serviços digitais continuamente.
+**Atualização jurídica.** A tese final do STF reconheceu a inconstitucionalidade parcial do art. 19 do Marco Civil e estabeleceu regimes distintos conforme o conteúdo e o serviço. Portanto, não é correto afirmar que toda responsabilização por conteúdo de terceiros dependa de ordem judicial prévia. Para crimes ou atos ilícitos contra a honra, mantém-se a aplicação do art. 19, sem impedir pedidos de remoção por notificação extrajudicial. Para outros crimes ou atos ilícitos, a tese prevê responsabilização solidária nos termos do art. 21, ressalvada a dúvida razoável após diligência qualificada. A responsabilização por circulação massiva dos crimes graves previstos em rol taxativo depende de falha sistêmica; anúncios pagos e disseminação artificial de conteúdo ilícito estão sujeitos a presunção relativa de culpa. Não há responsabilidade objetiva automática, e a conclusão depende das circunstâncias.
 
 Dessa forma, em regra, a plataforma digital não é responsabilizada automaticamente no exato momento em que o usuário faz a postagem ilícita. É necessário que a pessoa prejudicada ingresse com uma ação judicial para obter uma liminar ou decisão definitiva ordenando a remoção do conteúdo. Caso a empresa proprietária da rede social seja devidamente intimada da decisão judicial e opte por descumpri-la, aí sim ela passará a responder solidariamente pelos danos causados, arcando com multas diárias e indenizações fixadas pelo juiz responsável pelo caso.
 
 ## As exceções à exigência de ordem judicial para remoção
-
-Embora o artigo 19 do Marco Civil exija ordem judicial prévia, a própria legislação criou exceções cruciais para situações de extrema gravidade e urgência. A principal delas está prevista no artigo 21 do Marco Civil da Internet, que cuida da divulgação não consentida de imagens, vídeos ou outros materiais contendo cenas de nudez ou de atos sexuais de caráter privado. Nesses casos de pornografia de vingança ou exposição íntima não autorizada, a plataforma passa a responder subsidiariamente se não remover o conteúdo de forma célere após receber uma simples notificação extrajudicial do prejudicado ou de seu representante legal.
 
 Além da exceção do artigo 21, questões envolvendo violações de direitos autorais e propriedade intelectual seguem regimes jurídicos próprios, nos quais a notificação direta aos provedores (mecanismo conhecido como notice and take down) costuma gerar a obrigação de remoção para evitar a responsabilização civil da empresa. O Superior Tribunal de Justiça (STJ) e o Supremo Tribunal Federal (STF) continuam debatendo a constitucionalidade e os limites do artigo 19, especialmente no tocante a crimes de ódio, atos antidemocráticos e violação grave a direitos fundamentais, o que pode evoluir o entendimento nos próximos anos.
 
@@ -39,7 +37,7 @@ Além da exceção do artigo 21, questões envolvendo violações de direitos au
 
 Uma das maiores dificuldades das vítimas de ilícitos cibernéticos é descobrir a verdadeira identidade de administradores de perfis anônimos ou falsos. Para viabilizar a responsabilização desses agentes, os artigos 10, 13 e 15 do Marco Civil da Internet impõem às empresas a obrigação legal de guardar registros de conexão por um ano e registros de acesso a aplicações de internet pelo prazo de seis meses, sob absoluto sigilo. Esses dados abrangem o endereço IP, data, hora, fuso horário e a porta lógica de origem utilizada no momento exato em que o conteúdo foi publicado.
 
-Para ter acesso a esses registros e identificar o infrator, a vítima precisa ajuizar uma ação de produção antecipada de provas ou requerer uma ordem judicial de quebra de sigilo de dados. Uma vez que o provedor de aplicação fornece o endereço IP utilizado na postagem ilícita, o advogado pode requerer a identificação do titular daquela conexão junto à operadora de telecomunicações correspondente. Trata-se de uma cadeia probatória rigorosa que exige agilidade, pois a perda dos prazos legais de guarda de logs pelas empresas pode inviabilizar permanentemente a descoberta do autor da ilicitude.
+O artigo 22 do Marco Civil permite que a parte interessada solicite judicialmente registros para formar conjunto probatório, desde que apresente os elementos exigidos pela lei. O acesso a diferentes tipos de dados pode seguir procedimentos distintos; endereço IP, por si só, não identifica necessariamente o autor. Como existem prazos legais de guarda, busque orientação em tempo hábil, sem presumir que o decurso do prazo torne toda prova impossível.
 
 ## Danos morais e materiais decorrentes de infrações virtuais
 
@@ -53,7 +51,7 @@ Paralelamente, os danos materiais também podem ser cobrados quando a postagem i
 2. **Notificar o provedor de aplicação:** Utilize os canais oficiais de denúncia da própria plataforma para solicitar a remoção ou envie notificação extrajudicial formal nos casos do artigo 21 do MCI.
 3. **Ajuizar medida judicial cabível:** Ingresse com uma ação judicial com pedido de liminar (tutela de urgência) para determinar a imediata retirada do conteúdo sob pena de multa diária.
 4. **Requerer a quebra de sigilo de logs:** Solicite ao juiz que ordene à plataforma a entrega dos registros de acesso (endereço IP, data e hora) para identificar autores de perfis anônimos.
-5. **Pleitear indenização por danos:** Entre com ação de reparação civil por danos morais e materiais contra o autor da postagem ilícita e, em caso de descumprimento de ordem judicial, contra o provedor.
+5. **Avaliar eventual reparação:** Com orientação jurídica, avalie pedido de indenização contra os responsáveis quando houver fundamento e provas. A responsabilidade do provedor depende do regime aplicável, da conduta e das circunstâncias.
 
 ## Hábitos de prevenção
 

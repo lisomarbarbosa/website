@@ -12,7 +12,8 @@
     "preview": "vite preview",
     "sitemap": "node .github/scripts/update-sitemap.js",
     "audit:integrity": "node .github/scripts/auditoria-integridade.mjs",
-    "audit:legal": "node .github/scripts/auditoria-juridica.mjs"
+    "audit:legal": "node .github/scripts/auditoria-juridica.mjs",
+    "test:legal-sources": "node --test .github/scripts/legal-source-verification.test.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",

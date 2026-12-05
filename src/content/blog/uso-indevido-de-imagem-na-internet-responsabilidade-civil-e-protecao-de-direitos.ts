@@ -39,7 +39,7 @@ O dano moral decorrente do uso indevido de imagem é presuntivo, ou seja, dispen
 
 Além do dano moral, pode haver dano material quando a imagem é explorada economicamente sem contrapartida, gerando lucro para o infrator e prejuízo patrimonial para o titular. Nesses casos, a vítima pode pleitear a restituição dos ganhos obtidos indevidamente (lucros cessantes) e a indenização por perdas emergentes, como gastos com advogados, perícias e medidas de mitigação. O artigo 944 do Código Civil estabelece que a indenização mede-se pela extensão do dano, permitindo a cumulação de danos morais e materiais quando comprovados.
 
-A responsabilidade pode ser solidária entre o autor direto da publicação e a plataforma que hospeda o conteúdo, especialmente quando esta, notificada, deixa de remover o material no prazo razoável. O artigo 19 do Marco Civil da Internet prevê a responsabilidade do provedor de aplicações apenas após ordem judicial, mas a jurisprudência do STF (ADI 6.715) tem admitido a responsabilização extrajudicial quando há ciência inequívoca da ilicitude e omissão na remoção. Essa interpretação fortalece a tutela efetiva dos direitos de imagem no ambiente digital.
+**Atualização jurídica.** A tese final do STF reconheceu a inconstitucionalidade parcial do art. 19 do Marco Civil e estabeleceu regimes distintos conforme o conteúdo e o serviço. Portanto, não é correto afirmar que toda responsabilização por conteúdo de terceiros dependa de ordem judicial prévia. Para crimes ou atos ilícitos contra a honra, mantém-se a aplicação do art. 19, sem impedir pedidos de remoção por notificação extrajudicial. Para outros crimes ou atos ilícitos, a tese prevê responsabilização solidária nos termos do art. 21, ressalvada a dúvida razoável após diligência qualificada. A responsabilização por circulação massiva dos crimes graves previstos em rol taxativo depende de falha sistêmica; anúncios pagos e disseminação artificial de conteúdo ilícito estão sujeitos a presunção relativa de culpa. Não há responsabilidade objetiva automática, e a conclusão depende das circunstâncias.
 
 ## Procedimentos extrajudiciais e judiciais para tutela da imagem
 
@@ -51,11 +51,9 @@ Além da remoção, o autor pode pleitear a publicação de retratação ou de n
 
 ## Papel das plataformas e provedores de aplicação
 
-O Marco Civil da Internet estabelece, no artigo 19, que o provedor de aplicações não é responsável civilmente por danos decorrentes de conteúdo gerado por terceiros, salvo se, após ordem judicial, não tomar as providências para tornar o conteúdo indisponível. No entanto, o artigo 21 prevê a possibilidade de notificação extrajudicial fundamentada, o que, na prática, tem sido aceito pelos tribunais como suficiente para gerar o dever de remoção, especialmente quando há violação de direitos de personalidade.
-
 A LGPD reforça a obrigação dos controladores e operadores de dados de atender às solicitações de eliminação de dados pessoais, inclusive imagens, no prazo de 15 dias, conforme artigo 18, § 1º. O não atendimento pode acarretar sanções administrativas pela Autoridade Nacional de Proteção de Dados (ANPD) e responsabilidade civil por danos morais e materiais. A interpretação conjunta das duas leis fortalece a posição do titular frente a plataformas que se recusam a colaborar.
 
-A jurisprudência do STJ e dos Tribunais de Justiça estaduais tem reconhecido a responsabilidade solidária de plataformas que, mesmo cientes da ilicitude, mantêm o conteúdo no ar. No julgamento do REsp 1.845.321, o STJ entendeu que a omissão deliberada na remoção configura ato ilícito próprio do provedor, atraindo a incidência do artigo 927 do Código Civil. Essa orientação incentiva a adoção de mecanismos ágeis de denúncia e remoção, como canais de reporting e ferramentas de moderação automatizada.
+A responsabilidade de uma plataforma deve ser analisada conforme o conteúdo, o serviço, o regime jurídico aplicável e as providências adotadas após a comunicação. Não se deve presumir responsabilidade solidária ou atribuir uma conclusão a um precedente sem referência oficial verificável. A vítima pode usar os canais de denúncia e guardar o protocolo.
 
 ## Boas práticas e medidas preventivas para usuários e empresas
 

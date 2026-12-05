@@ -29,9 +29,9 @@ O ordenamento jurídico brasileiro prevê instrumentos para coibir essas conduta
 
 O artigo 14 do Código de Defesa do Consumidor atribui responsabilidade objetiva ao fornecedor de produtos e serviços por danos causados aos consumidores, independentemente de culpa. No ambiente digital, as plataformas que intermediam transações comerciais são consideradas fornecedoras de serviço, devendo responder por falhas na segurança, na verificação de anunciantes e na remoção de ofertas fraudulentas. A jurisprudência tem aplicado esse entendimento para condenar marketplaces que não adotaram medidas razoáveis de prevenção.
 
-O Marco Civil da Internet, em seu artigo 19, estabelece que o provedor de aplicações somente será responsabilizado por danos decorrentes de conteúdo gerado por terceiros se, após notificação judicial, não remover o material ilícito no prazo razoável. Contudo, o artigo 21 prevê que o provedor deve adotar medidas para coibir a prática de atos ilícitos, o que inclui a implementação de ferramentas de denúncia, verificação de identidade e monitoramento de padrões suspeitos de fraude.
+**Atualização jurídica.** A tese final do STF reconheceu a inconstitucionalidade parcial do art. 19 do Marco Civil e estabeleceu regimes distintos conforme o conteúdo e o serviço. Portanto, não é correto afirmar que toda responsabilização por conteúdo de terceiros dependa de ordem judicial prévia. Para crimes ou atos ilícitos contra a honra, mantém-se a aplicação do art. 19, sem impedir pedidos de remoção por notificação extrajudicial. Para outros crimes ou atos ilícitos, a tese prevê responsabilização solidária nos termos do art. 21, ressalvada a dúvida razoável após diligência qualificada. A responsabilização por circulação massiva dos crimes graves previstos em rol taxativo depende de falha sistêmica; anúncios pagos e disseminação artificial de conteúdo ilícito estão sujeitos a presunção relativa de culpa. Não há responsabilidade objetiva automática, e a conclusão depende das circunstâncias.
 
-Decisões do Superior Tribunal de Justiça, como o REsp 1.827.123, confirmam que a omissão na adoção de mecanismos de segurança configura falha no dever de cuidado, gerando obrigação de indenizar. Tribunais estaduais, a exemplo do Tribunal de Justiça de São Paulo, têm condenado plataformas que mantiveram anúncios falsos mesmo após notificação extrajudicial, reconhecendo a responsabilidade solidária entre o anunciante e o intermediário.
+O dever de segurança e a eventual responsabilidade civil de um serviço digital dependem da atividade exercida, das obrigações aplicáveis e das circunstâncias do incidente. A análise deve considerar as provas, o nexo com o dano e a participação de cada agente, sem presumir responsabilidade solidária de toda plataforma.
 
 ## Dever de cuidado e LGPD: proteção de dados e prevenção de fraudes
 
@@ -43,7 +43,7 @@ A Autoridade Nacional de Proteção de Dados tem aplicado sanções a empresas q
 
 ## Jurisprudência relevante: decisões do STJ e tribunais estaduais
 
-No REsp 1.827.123, o Superior Tribunal de Justiça reconheceu a responsabilidade solidária de um marketplace que não removeu anúncio fraudulento após notificação, fixando indenização por danos materiais e morais. A corte entendeu que a plataforma detinha controle sobre o ambiente de negociação e falhou no dever de vigilância, aplicando o artigo 14 do CDC de forma extensiva.
+Em anúncios fraudulentos, a responsabilidade do marketplace depende da forma como o serviço foi prestado e da relação de consumo. O enquadramento deve considerar a tese do STF sobre marketplaces e o CDC, sem atribuir condenação ou fundamento a um precedente que não tenha sido confirmado em fonte oficial.
 
 O Tribunal de Justiça do Rio de Janeiro, em acórdão de 2022, condenou uma rede social a pagar danos morais a usuário vítima de golpe de phishing realizado por perfil falso que utilizava a marca da plataforma. A decisão fundamentou-se na ausência de mecanismos eficazes de verificação de identidade e na demora na remoção do perfil denunciado, configurando omissão culposa.
 

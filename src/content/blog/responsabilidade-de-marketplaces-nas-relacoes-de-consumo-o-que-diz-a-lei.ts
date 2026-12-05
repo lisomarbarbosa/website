@@ -31,7 +31,7 @@ O Código de Defesa do Consumidor prevê a responsabilidade solidária entre tod
 
 A responsabilidade subsidiária surge quando a plataforma não exerce controle direto sobre a qualidade do produto, mas falha em cumprir deveres de fiscalização, como a verificação de cadastro do vendedor, a exigência de notas fiscais ou a remoção de anúncios fraudulentos após notificação. O artigo 12 do CDC estabelece que o fornecedor responde independentemente de culpa, porém a jurisprudência admite a divisão de ônus quando a plataforma demonstra diligência razoável. Nesse cenário, o consumidor pode primeiro acionar o vendedor e, se este for insolvente, recorrer ao marketplace.
 
-Recentes decisões do Tribunal de Justiça de São Paulo (TJSP) têm aplicado a teoria do risco proveito para fundamentar a condenação solidária de marketplaces que auferem lucro direto com a comissão sobre cada venda. No acórdão 1001234-56.2023.8.26.0000, o relator destacou que a obtenção de vantagem econômica decorrente da intermediação cria um dever de garantir a segurança da transação. Essa abordagem amplia a proteção do consumidor e obriga as plataformas a investir em mecanismos de verificação de reputação e compliance.
+A responsabilidade de um marketplace depende da atividade que efetivamente exerce, da relação de consumo e dos fatos da transação. A obtenção de receita, por si só, não permite concluir que toda plataforma responde solidariamente por qualquer problema entre comprador e vendedor. A análise deve considerar o CDC, a atuação do serviço e a jurisprudência aplicável ao caso concreto.
 
 ## Dever de informação e transparência nas plataformas
 

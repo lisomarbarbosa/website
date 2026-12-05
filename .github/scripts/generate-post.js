@@ -2,6 +2,12 @@ import { readFile, writeFile, readdir, mkdir } from "fs/promises";
 import { join } from "path";
 import { fileURLToPath } from "url";
 import { dirname } from "path";
+import {
+  validateNoPublishedSourceLinks,
+  validateArticleSourceIds,
+  validateKnownLegalIssues,
+  verifyLegalSources,
+} from "./legal-source-verification.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -15,7 +21,8 @@ const USED_TOPICS_FILE    = join(ROOT, ".used_topics");
 
 const OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions";
 const UNSPLASH_URL   = "https://api.unsplash.com/photos/random";
-const GEMINI_URL     = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent";
+const GEMINI_MODEL  = "gemini-3.6-flash";
+const GEMINI_URL    = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`;
 const GROQ_URL       = "https://api.groq.com/openai/v1/chat/completions";
 
 const MAX_ATTEMPTS = 5;
@@ -46,6 +53,15 @@ const FALLBACK_IMAGE =
 
 const MIN_WORDS = 1250;
 const AUDIT_MIN_WORDS = 300;
+
+const CURRENT_PLATFORM_LIABILITY_GUIDANCE = `CURRENT MARCO CIVIL RULES (the final STF thesis was concluded in June 2026):
+- Article 19 was held partially unconstitutional; never present the former court-order rule as universal or say the STF is still deciding the issue.
+- The final thesis keeps Article 19 for crimes or civil acts against honor, without barring removal after extrajudicial notice.
+- For other third-party crimes or unlawful acts, the thesis provides a distinct Article 21 framework involving qualified diligence and reasonable doubt.
+- Mass circulation of the exhaustively listed serious crimes requires systemic failure for the duty-of-care liability rule; isolated content alone is not enough under that specific rule.
+- Paid ads/boosting and artificial inauthentic dissemination carry a rebuttable presumption of fault; marketplaces are governed by consumer law; there is no automatic strict liability.
+- Never cite ADI 5.527 as authority for Article 19, platform liability, or the LGPD. It concerns suspension of messaging services and communications secrecy.
+- Do not state a universal 24-hour or 48-hour takedown deadline unless a verified official source expressly establishes that exact deadline for the specific context.`;
 
 const TOPICS = [
   "Direito digital e responsabilidade civil nas relações online",
@@ -382,6 +398,100 @@ async function callGemini(messages) {
   return content;
 }
 
+async function researchLegalSources(topic) {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) throw new Error("GEMINI_API_KEY is required for grounded legal research.");
+
+  const prompt = `Pesquise fontes primárias atuais para um artigo informativo de direito brasileiro sobre: "${topic}".
+
+Use a busca na web. Priorize legislação oficial, decisões/acórdãos de tribunais e atos/orientações de reguladores públicos. Não use Jusbrasil, notícias, blogs ou páginas comerciais como prova jurídica.
+
+Retorne somente JSON neste formato:
+{
+  "claims": [
+    { "claim": "Proposição jurídica objetiva", "sourceIds": ["S1"] }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Título da fonte oficial",
+      "url": "URL direta da fonte primária",
+      "quote": "Trecho literal, contínuo e verificável de pelo menos 60 caracteres, copiado da fonte."
+    }
+  ]
+}
+
+Regras obrigatórias:
+- Encontre pelo menos duas fontes primárias oficiais, usando URLs diretas de domínios governamentais, tribunais ou reguladores brasileiros.
+- Associe cada proposição a um ou mais IDs de fontes que a sustentem.
+- O trecho de cada fonte deve ser literal, não reescrito, e precisa aparecer na página indicada.
+- Não invente URLs, números de lei, artigos, processos, ementas, datas ou trechos.
+- Se não encontrar fontes primárias suficientes ou não conseguir citar trechos literais, retorne {"claims":[],"sources":[]} para que o artigo não seja publicado.
+- A busca deve pesquisar a legislação e o entendimento atuais; informe apenas proposições que as fontes encontradas sustentem diretamente.
+
+${CURRENT_PLATFORM_LIABILITY_GUIDANCE}
+Se o tema abordar responsabilidade de plataformas, busque fontes oficiais que sustentem os regimes vigentes e suas exceções; não use textos anteriores à tese final como descrição da regra atual.`;
+
+  const response = await fetch(`${GEMINI_URL}?key=${key}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    signal: AbortSignal.timeout(60000),
+    body: JSON.stringify({
+      contents: [{ role: "user", parts: [{ text: prompt }] }],
+      tools: [{ google_search: {} }],
+      generationConfig: { maxOutputTokens: 8192, temperature: 0.1 },
+    }),
+  });
+
+  if (!response.ok) {
+    throw new Error(`Grounded legal research failed (HTTP ${response.status}).`);
+  }
+
+  const result = await response.json();
+  const candidate = result.candidates?.[0];
+  const raw = candidate?.content?.parts
+    ?.map((part) => part.text ?? "")
+    .join("")
+    .trim();
+  const groundingChunks = candidate?.groundingMetadata?.groundingChunks ?? [];
+  const groundingUrls = groundingChunks
+    .map((chunk) => chunk.web?.uri)
+    .filter((url) => typeof url === "string");
+
+  if (!raw || groundingUrls.length === 0) {
+    throw new Error("Grounded search returned no answer or no cited web sources.");
+  }
+
+  const research = extractJson(raw);
+  if (!Array.isArray(research.sources) || !Array.isArray(research.claims)) {
+    throw new Error("Grounded research returned an invalid evidence structure.");
+  }
+
+  const verified = await verifyLegalSources(research.sources, groundingUrls);
+  if (!verified.ok) {
+    throw new Error(
+      `Source verification failed: ${verified.errors.join(" ")}`
+    );
+  }
+
+  const verifiedIds = new Set(verified.sources.map((source) => source.id));
+  const unsupportedClaims = research.claims.filter(
+    (claim) =>
+      !claim ||
+      typeof claim.claim !== "string" ||
+      !claim.claim.trim() ||
+      !Array.isArray(claim.sourceIds) ||
+      claim.sourceIds.length === 0 ||
+      claim.sourceIds.some((id) => !verifiedIds.has(id))
+  );
+  if (research.claims.length === 0 || unsupportedClaims.length > 0) {
+    throw new Error("Grounded research contains claims without verified sources.");
+  }
+
+  log(`🔎 Grounded research verified ${verified.sources.length} official sources.`);
+  return { claims: research.claims, sources: verified.sources };
+}
+
 // ── callAI: OpenRouter → Groq → Gemini ────────────────────────────────────────
 
 async function callAI(messages, modelIndex = 0) {
@@ -406,7 +516,7 @@ async function callAI(messages, modelIndex = 0) {
 // ── Geração do artigo estruturado ─────────────────────────────────────────────
 
 function buildSystemPrompt(reinforced = false) {
-  const base = `Você é Lisomar Barbosa, advogada especialista em Direito Digital.\nEscreva artigos jurídicos informativos, acessíveis e bem fundamentados em português do Brasil.\nUse linguagem clara, evite jargão desnecessário, cite legislação e jurisprudência relevantes.`;
+  const base = `Você é Lisomar Barbosa, advogada especialista em Direito Digital.\nEscreva artigos jurídicos informativos, acessíveis e bem fundamentados em português do Brasil.\nUse linguagem clara e evite jargão desnecessário. Baseie afirmações jurídicas somente nas evidências fornecidas.`;
 
   const jsonRule = reinforced
     ? `\n\nCRITICAL OUTPUT RULE (MANDATORY):\n- Your ENTIRE response must be a single raw JSON object.\n- Do NOT write any text before the opening { or after the closing }.\n- Do NOT wrap the JSON in markdown code fences (no \`\`\`json, no \`\`\`).\n- Do NOT add any explanation, commentary, or apology.\n- Start your response with { and end it with }.`
@@ -415,7 +525,13 @@ function buildSystemPrompt(reinforced = false) {
   return base + jsonRule;
 }
 
-async function generateArticle(topic, modelIndex = 0, reinforced = false) {
+async function generateArticle(
+  topic,
+  modelIndex = 0,
+  reinforced = false,
+  research,
+  correctionFeedback = ""
+) {
   log(`✍️  Gerando artigo sobre: "${topic}"${reinforced ? " [modo reforçado]" : ""}`);
 
   const systemPrompt = buildSystemPrompt(reinforced);
@@ -424,6 +540,14 @@ async function generateArticle(topic, modelIndex = 0, reinforced = false) {
 RETURN ONLY A RAW JSON OBJECT. No markdown. No explanation. Start with { end with }.
 
 Escreva um artigo jurídico completo sobre o tema: "${topic}".
+Use EXCLUSIVELY the verified research evidence below. Do not introduce legal propositions, case law, dates, deadlines, penalties, or procedural advice that are not directly supported by the evidence.
+Apply this current-law guidance whenever the article discusses platforms, user-generated content, or the Marco Civil:
+${CURRENT_PLATFORM_LIABILITY_GUIDANCE}
+
+EVIDENCE PACK:
+${JSON.stringify(research, null, 2)}
+
+${correctionFeedback ? `CORRECTIONS REQUIRED FROM THE PREVIOUS VALIDATION:\n${correctionFeedback}\nRewrite or remove unsupported statements. Do not invent additional sources.\n` : ""}
 
 O objeto JSON deve ter exatamente esta estrutura (todos os campos são obrigatórios):
 
@@ -431,22 +555,27 @@ O objeto JSON deve ter exatamente esta estrutura (todos os campos são obrigató
   "title": "Título informativo e claro (máximo 100 caracteres)",
   "description": "Meta descrição para SEO (máximo 200 caracteres, explica o valor do artigo)",
   "intro": "Parágrafo introdutório forte (2-4 frases, contextualiza o problema e anuncia o que o artigo cobre)",
+  "introSourceIds": ["S1"],
   "alertTitle": "Título curto do bloco de atenção (ex: Atenção: documente tudo desde o início)",
   "alertBody": "Texto do bloco de atenção (1-3 frases práticas e diretas)",
+  "alertSourceIds": ["S1"],
   "sections": [
     {
       "heading": "Subtítulo da seção (H2, até 60 caracteres)",
-      "paragraphs": ["Parágrafo 1 da seção com pelo menos 80 palavras.", "Parágrafo 2 da seção com pelo menos 80 palavras."]
+      "paragraphs": ["Parágrafo 1 da seção com pelo menos 80 palavras.", "Parágrafo 2 da seção com pelo menos 80 palavras."],
+      "paragraphSourceIds": [["S1"], ["S2"]]
     }
   ],
   "actionSteps": [
-    { "title": "Título curto da ação", "body": "Descrição da ação em 1-2 frases." }
+    { "title": "Título curto da ação", "body": "Descrição da ação em 1-2 frases.", "sourceIds": ["S1"] }
   ],
   "preventionItems": [
-    { "bold": "Título em negrito", "text": "Explicação breve." }
+    { "bold": "Título em negrito", "text": "Explicação breve.", "sourceIds": ["S1"] }
   ],
   "closing": "Parágrafo final de considerações (2-3 frases).",
+  "closingSourceIds": ["S1"],
   "closingExtra": "Segundo parágrafo final opcional (2-3 frases).",
+  "closingExtraSourceIds": ["S1"],
   "disclaimer": "Este artigo tem caráter informativo e não substitui consulta jurídica personalizada. Para avaliar o seu caso concreto, busque orientação profissional adequada."
 }
 
@@ -455,7 +584,10 @@ Requisitos de conteúdo:
 - actionSteps: 4 a 6 passos numerados práticos
 - preventionItems: 4 a 6 dicas de prevenção
 - Total de palavras no artigo: mínimo ${MIN_WORDS} palavras
-- Cite leis, artigos do CDC, LGPD, Marco Civil, CPB ou jurisprudência relevante onde apropriado
+- Toda afirmação jurídica e toda orientação prática deve ser sustentada por IDs de fontes existentes no EVIDENCE PACK.
+- Preencha os arrays de IDs de fonte para cada bloco/parágrafo; os IDs devem existir no EVIDENCE PACK e não podem ser inventados.
+- Se não houver suporte para um detalhe, remova-o ou use linguagem limitada ao que a fonte diz.
+- Fontes e IDs são usados somente na validação interna: não inclua links, nomes de sites, notas, referências bibliográficas ou seção de fontes no texto a publicar.
 - Linguagem acessível ao público leigo interessado em seus direitos
 
 IMPORTANT: All string values must use double quotes. Escape any internal double quotes with backslash. No trailing commas.`;
@@ -481,6 +613,18 @@ IMPORTANT: All string values must use double quotes. Escape any internal double 
   if (!Array.isArray(data.sections)        || data.sections.length < 2)        throw new Error("sections inválido.");
   if (!Array.isArray(data.actionSteps)     || data.actionSteps.length < 2)     throw new Error("actionSteps inválido.");
   if (!Array.isArray(data.preventionItems) || data.preventionItems.length < 2) throw new Error("preventionItems inválido.");
+  const sourceErrors = validateArticleSourceIds(data, research.sources);
+  if (sourceErrors.length > 0) {
+    throw new Error(`Missing or invalid paragraph sources: ${sourceErrors.join(" ")}`);
+  }
+  const knownIssueErrors = validateKnownLegalIssues(data, research.sources);
+  if (knownIssueErrors.length > 0) {
+    throw new Error(`Known legal-claim validation failed: ${knownIssueErrors.join(" ")}`);
+  }
+  const linkErrors = validateNoPublishedSourceLinks(data);
+  if (linkErrors.length > 0) {
+    throw new Error(`Public article must not expose external sources: ${linkErrors.join(" ")}`);
+  }
 
   const fullText = [
     data.intro,
@@ -496,74 +640,104 @@ IMPORTANT: All string values must use double quotes. Escape any internal double 
   const slug = slugify(data.title);
 
   log(`📝 Artigo gerado: "${data.title}" (~${wordCount} palavras)`);
-  return { ...data, slug, wordCount, description: data.description || data.title };
+  return {
+    ...data,
+    slug,
+    wordCount,
+    description: data.description || data.title,
+    sources: research.sources,
+  };
 }
 
 // ── Auditoria de qualidade editorial ──────────────────────────────────────────
 
-async function auditArticle(title, intro, sections, alertBody, actionSteps, preventionItems, closing, modelIndex = 0) {
-  log(`🔍 Auditoria editorial: "${title}"`);
+async function auditArticle(article, modelIndex = 0) {
+  log(`🔍 Auditoria editorial: "${article.title}"`);
 
-  const previewParts = [
-    intro,
-    alertBody || "",
-    ...sections.flatMap(s => [s.heading, ...s.paragraphs]),
-    ...( Array.isArray(actionSteps)     ? actionSteps.map(s => `${s.title} ${s.body}`)     : [] ),
-    ...( Array.isArray(preventionItems) ? preventionItems.map(p => `${p.bold} ${p.text}`) : [] ),
-    closing || "",
-  ];
-  const preview = previewParts.join("\n\n").slice(0, 4000);
-  const previewWords = countWords(previewParts.join(" "));
-  log(`   Preview da auditoria: ${previewWords} palavras`);
+  const prompt = `Você é um editor jurídico sênior. Avalie o artigo completo abaixo quanto a clareza, coerência, utilidade prática, redundância e se o título corresponde ao conteúdo.
 
-  const prompt = `Você é um editor jurídico sênior. Avalie o artigo abaixo e retorne JSON com:\n{ "approved": true, "reason": "" }\nou\n{ "approved": false, "reason": "motivo breve" }\n\nReturn ONLY a raw JSON object — no markdown, no explanation.\n\nReprove APENAS se:\n- Conteúdo claramente genérico demais, sem qualquer referência jurídica\n- Título não condiz absolutamente com o conteúdo\n- Conteúdo claramente incorreto juridicamente de forma grave\n\nNÃO reprove por contagem de palavras — isso já é validado separadamente.\n\nArtigo:\n---\n${preview}\n---`;
+Não reescreva nem invente legislação ou jurisprudência. A validação de suporte jurídico ocorre separadamente. Reprove se houver erro, texto genérico, inconsistência, bloco sem fonte ou orientação que exceda as fontes associadas.
+
+Retorne somente JSON: { "approved": true|false, "reason": "..." }.
+
+ARTIGO E FONTES:
+${JSON.stringify(article, null, 2)}`;
 
   try {
     const raw = await callAI([{ role: "user", content: prompt }], modelIndex);
     const result = extractJson(raw);
-    log(`✅ Auditoria editorial: ${result.approved ? "APROVADO" : `REPROVADO — ${result.reason}`}`);
-    return { ok: !!result.approved, reason: result.reason || "" };
+    if (
+      typeof result.approved !== "boolean" ||
+      typeof result.reason !== "string"
+    ) {
+      throw new Error("Editorial audit returned an invalid response structure.");
+    }
+    const approved = result.approved === true;
+    log(`✅ Auditoria editorial: ${approved ? "APROVADO" : `REPROVADO — ${result.reason || "sem motivo"}`}`);
+    return { ok: approved, reason: result.reason || "" };
   } catch (err) {
-    log(`⚠️  Auditoria editorial falhou (${err.message}) — aprovando por padrão.`);
-    return { ok: true, reason: "" };
+    log(`❌ Auditoria editorial não pôde ser concluída: ${err.message}`);
+    return { ok: false, reason: `Auditoria editorial indisponível: ${err.message}` };
   }
 }
 
-// ── Auditoria jurídica ─────────────────────────────────────────────────────────
+// ── Auditoria jurídica baseada em evidências ──────────────────────────────────
 
-async function auditJuridico(title, intro, sections, modelIndex = 0) {
-  log(`⚖️  Auditoria jurídica: "${title}"`);
+async function auditJuridico(article, modelIndex = 0) {
+  log(`⚖️  Auditoria jurídica baseada em fontes: "${article.title}"`);
 
-  const fullText = [intro, ...sections.map(s => [s.heading, ...s.paragraphs].join(" "))]
-    .join("\n\n")
-    .slice(0, 4000);
+  const prompt = `Compare CADA afirmação jurídica e orientação prática do artigo com as fontes verificadas anexadas a ele.
 
-  const prompt = `Você é um especialista em Direito brasileiro com profundo conhecimento em Direito Digital, Direito Civil, Direito Penal e legislação correlata.\n\nAnalise o artigo jurídico abaixo e verifique:\n\n1. JURISPRUDÊNCIA: Os acórdãos, súmulas e entendimentos de tribunais citados correspondem ao que realmente foi decidido?\n\n2. LEGISLAÇÃO: As leis citadas existem com essa numeração? Os artigos referenciados tratam realmente do que o artigo afirma?\n\n3. DOUTRINA: Os entendimentos doutrinários refletem o estado atual do direito brasileiro?\n\n4. CONSISTÊNCIA INTERNA: O artigo é internamente consistente?\n\nImportante:\n- Reprove APENAS quando houver erro GRAVE: lei inexistente, jurisprudência completamente inventada, tese oposta ao entendimento consolidado.\n- Pequenas imprecisões e simplificações didáticas NÃO devem reprovar.\n\nRetorne APENAS JSON válido:\n{ "approved": true, "errors": [], "warnings": [], "reason": "" }\n\nNão inclua markdown. Comece com { e termine com }.\n\nArtigo:\n---\nTítulo: ${title}\n\n${fullText}\n---`;
+Critérios obrigatórios:
+- A citação do parágrafo precisa sustentar diretamente o que ele afirma; mera existência de uma fonte ou semelhança temática não basta.
+- Verifique números de normas, dispositivos, vigência, contexto e limites das decisões.
+- Não aprove jurisprudência, doutrina, prazo, pena, indenização ou procedimento que não esteja apoiado por fonte verificável.
+- Aplique o entendimento final do STF sobre o Marco Civil, concluído em junho de 2026. Não trate o art. 19 como regra universal de ordem judicial prévia e nunca atribua essa matéria à ADI 5.527.
+- Prazo de 24 ou 48 horas só pode ser aprovado se a fonte oficial verificada o estabelecer expressamente para aquela situação.
+- Se não puder confirmar algo pelas fontes incluídas, reprove e indique o caminho do campo/parágrafo e uma correção conservadora (remover ou limitar a afirmação).
+- Não use conhecimento prévio para preencher lacunas.
+
+Retorne somente JSON:
+{ "approved": true|false, "errors": ["..."], "warnings": ["..."], "reason": "...", "corrections": ["..."] }
+
+ARTIGO COMPLETO E EVIDÊNCIAS:
+${JSON.stringify(article, null, 2)}`;
 
   try {
     const raw = await callAI([{ role: "user", content: prompt }], modelIndex + 1);
     const result = extractJson(raw);
-
-    const approved = !!result.approved;
-    const errors   = Array.isArray(result.errors)   ? result.errors   : [];
-    const warnings = Array.isArray(result.warnings) ? result.warnings : [];
-    const reason   = result.reason || "";
+    if (
+      typeof result.approved !== "boolean" ||
+      !Array.isArray(result.errors) ||
+      !Array.isArray(result.warnings) ||
+      !Array.isArray(result.corrections) ||
+      typeof result.reason !== "string"
+    ) {
+      throw new Error("Legal audit returned an invalid response structure.");
+    }
+    const errors = result.errors;
+    const corrections = result.corrections;
+    const warnings = result.warnings;
+    const approved = result.approved === true && errors.length === 0;
+    const feedback = [...errors, ...corrections, result.reason]
+      .filter((value) => typeof value === "string" && value.trim())
+      .join("\n");
 
     if (approved) {
-      log(`✅ Auditoria jurídica: APROVADO`);
-      if (warnings.length > 0) {
-        log(`⚠️  Avisos jurídicos (não bloqueantes):`);
-        warnings.forEach(w => log(`   • ${w}`));
-      }
+      log("✅ Auditoria jurídica baseada em evidências: APROVADO");
     } else {
-      log(`❌ Auditoria jurídica: REPROVADO — ${reason}`);
-      errors.forEach(e => log(`   🚫 ${e}`));
+      log(`❌ Auditoria jurídica baseada em evidências: REPROVADO — ${feedback || "fonte insuficiente"}`);
     }
-
-    return { ok: approved, errors, warnings, reason };
+    return { ok: approved, errors, warnings, reason: result.reason || "", feedback };
   } catch (err) {
-    log(`⚠️  Auditoria jurídica falhou (${err.message}) — aprovando por padrão.`);
-    return { ok: true, errors: [], warnings: [], reason: "" };
+    log(`❌ Auditoria jurídica não pôde ser concluída: ${err.message}`);
+    return {
+      ok: false,
+      errors: [`Auditoria jurídica indisponível: ${err.message}`],
+      warnings: [],
+      reason: "Source-grounded legal audit did not complete.",
+      feedback: `Reescreva de forma conservadora e tente novamente. Auditoria indisponível: ${err.message}`,
+    };
   }
 }
 
@@ -823,10 +997,12 @@ async function saveGeneratedSlug(slug) {
 async function main() {
   log("🚀 Iniciando geração de artigo...");
 
-  let attempt      = 0;
-  let topic        = null;
-  let topicRetries = 0;
-  const usedSlugs  = [];
+  let attempt            = 0;
+  let topic              = null;
+  let topicRetries       = 0;
+  let topicResearch      = null;
+  let correctionFeedback = "";
+  const usedSlugs        = [];
 
   while (attempt < MAX_ATTEMPTS) {
     attempt++;
@@ -840,6 +1016,8 @@ async function main() {
       const candidateSlug = slugify(topic);
       usedSlugs.push(candidateSlug);
       topicRetries = 0;
+      topicResearch = null;
+      correctionFeedback = "";
 
       const existingFiles = await getPublishedSlugs();
       if (existingFiles.includes(candidateSlug)) {
@@ -853,9 +1031,23 @@ async function main() {
 
     topicRetries++;
 
+    if (!topicResearch) {
+      try {
+        topicResearch = await researchLegalSources(topic);
+      } catch (err) {
+        throw new Error(`Publication blocked: legal sources could not be verified. ${err.message}`);
+      }
+    }
+
     let article;
     try {
-      article = await generateArticle(topic, attempt - 1, reinforced);
+      article = await generateArticle(
+        topic,
+        attempt - 1,
+        reinforced,
+        topicResearch,
+        correctionFeedback
+      );
     } catch (err) {
       log(`❌ Falha na geração: ${err.message}`);
       continue;
@@ -866,11 +1058,7 @@ async function main() {
       continue;
     }
 
-    const editorialAudit = await auditArticle(
-      article.title, article.intro, article.sections,
-      article.alertBody, article.actionSteps, article.preventionItems, article.closing,
-      attempt - 1
-    );
+    const editorialAudit = await auditArticle(article, attempt - 1);
     if (!editorialAudit.ok) {
       log(`🔁 Artigo reprovado na auditoria editorial — sorteando novo tema.`);
       topic = null;
@@ -878,12 +1066,11 @@ async function main() {
       continue;
     }
 
-    const juridicalAudit = await auditJuridico(article.title, article.intro, article.sections, attempt - 1);
+    const juridicalAudit = await auditJuridico(article, attempt - 1);
     if (!juridicalAudit.ok) {
-      log(`🔁 Artigo reprovado na auditoria jurídica — sorteando novo tema.`);
+      log(`🔁 Artigo reprovado na auditoria jurídica — tentando corrigir com as mesmas fontes verificadas.`);
       log(`   Motivo: ${juridicalAudit.reason}`);
-      topic = null;
-      topicRetries = 0;
+      correctionFeedback = juridicalAudit.feedback;
       continue;
     }
 
@@ -899,6 +1086,11 @@ async function main() {
       fetchImage(topic),
       generateExcerpt(article.title, article.description, article.intro, attempt - 1),
     ]);
+    const metadataLinkErrors = validateNoPublishedSourceLinks({ ...article, excerpt });
+    if (metadataLinkErrors.length > 0) {
+      log(`❌ Metadados do artigo incluem referência externa: ${metadataLinkErrors.join(" ")}`);
+      continue;
+    }
 
     const date     = getToday();
     const dateISO  = getTodayISO();
