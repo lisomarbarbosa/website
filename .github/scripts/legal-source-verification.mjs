@@ -12,6 +12,11 @@ const OFFICIAL_DOMAINS = [
   "senado.leg.br",
   "stf.jus.br",
   "stj.jus.br",
+  // OAB: orgao oficial da advocacia, fonte primaria de alertas e do ConfirmADV.
+  "oab.org.br",
+  // Apple: fonte oficial do proprio recurso (ex: verificacao de idade por
+  // selfie no iOS). Vale para o que a Apple afirma sobre o proprio produto.
+  "apple.com",
   "tse.jus.br",
   "tst.jus.br",
 ];
@@ -140,6 +145,82 @@ async function fetchOfficialPage(initialUrl, fetchImpl) {
   }
 
   throw new Error(`Too many redirects while verifying ${initialUrl}`);
+}
+
+// Extrai texto legivel de uma pagina HTML. Usado pelo caminho de pesquisa
+// com fontes baixadas: o script baixa a pagina oficial uma vez e guarda o
+// texto, em vez de deixar o modelo inventar URL e trecho.
+export function extractPlainText(html) {
+  return decodeHtmlEntities(String(html ?? ""))
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+// Verifica fontes contra o texto das paginas oficiais JA BAIXADAS pelo
+// script (mapa url normalizada -> texto puro). Nao depende de busca na web
+// nem de o modelo inventar URL: a URL vem da lista de fontes do script, e
+// o trecho precisa aparecer literalmente no texto baixado daquela URL.
+// A trava continua a mesma: pelo menos 2 fontes oficiais verificadas.
+export function verifySourcesAgainstFetchedText(sources, fetchedTexts) {
+  const errors = [];
+  const verified = [];
+  const seenIds = new Set();
+  const seenUrls = new Set();
+
+  if (!Array.isArray(sources) || sources.length < 2) {
+    return { ok: false, errors: ["At least two official sources are required."], sources: [] };
+  }
+  if (!fetchedTexts || typeof fetchedTexts.get !== "function" || fetchedTexts.size < 2) {
+    return { ok: false, errors: ["Menos de duas paginas oficiais baixadas para conferir."], sources: [] };
+  }
+
+  for (const source of sources) {
+    if (!source || typeof source !== "object") {
+      errors.push("Malformed source record.");
+      continue;
+    }
+    const { id, title, url, quote } = source;
+    if (typeof id !== "string" || !/^S\d+$/.test(id) || seenIds.has(id)) {
+      errors.push(`Invalid or duplicate source ID: ${String(id)}`);
+      continue;
+    }
+    seenIds.add(id);
+    if (typeof title !== "string" || !title.trim()) {
+      errors.push(`${id} is missing its title.`);
+      continue;
+    }
+    if (typeof url !== "string" || !isOfficialLegalSourceUrl(url)) {
+      errors.push(`${id} is not from an allowed official legal source.`);
+      continue;
+    }
+    const normalizedUrl = normalizeUrl(url);
+    if (seenUrls.has(normalizedUrl)) {
+      errors.push(`${id} duplicates another source URL.`);
+      continue;
+    }
+    seenUrls.add(normalizedUrl);
+    if (typeof quote !== "string" || quote.trim().length < MIN_QUOTE_LENGTH) {
+      errors.push(`${id} has no sufficiently specific source excerpt.`);
+      continue;
+    }
+    const pageText = fetchedTexts.get(normalizedUrl);
+    if (!pageText) {
+      errors.push(`${id} nao tem texto baixado para conferir: ${url}`);
+      continue;
+    }
+    const normalizedQuote = normalizeLegalEvidence(quote);
+    const normalizedPage = normalizeLegalEvidence(pageText);
+    if (!normalizedQuote || !normalizedPage.includes(normalizedQuote)) {
+      errors.push(`${id} excerpt does not match the downloaded official source text.`);
+      continue;
+    }
+    verified.push({ ...source, url: normalizedUrl, verified: true, verifiedAt: new Date().toISOString().slice(0, 10) });
+  }
+
+  return { ok: errors.length === 0 && verified.length >= 2, errors, sources: verified };
 }
 
 export function validateArticleSourceIds(article, sources) {
@@ -355,7 +436,7 @@ export function validateNoPublishedSourceLinks(article) {
 export async function verifyLegalSources(
   sources,
   groundingUrls,
-  { fetchImpl = fetch } = {}
+  { fetchImpl = fetch, fetchedTexts = null } = {}
 ) {
   const errors = [];
   const verified = [];
@@ -413,6 +494,27 @@ export async function verifyLegalSources(
     if (typeof quote !== "string" || quote.trim().length < MIN_QUOTE_LENGTH) {
       errors.push(`${id} has no sufficiently specific source excerpt.`);
       continue;
+    }
+
+    // Se o script ja baixou essa pagina no caminho de fontes baixadas,
+    // confere o trecho nesse texto e nao baixa a pagina de novo. O texto
+    // baixado vale como prova mesmo se o fetch direto falhar depois.
+    if (fetchedTexts && typeof fetchedTexts.get === "function") {
+      const cachedText = fetchedTexts.get(normalizedUrl);
+      if (cachedText) {
+        const normalizedQuote = normalizeLegalEvidence(quote);
+        const normalizedPage = normalizeLegalEvidence(cachedText);
+        if (!normalizedQuote || !normalizedPage.includes(normalizedQuote)) {
+          throw new Error(`${id} excerpt does not match the downloaded official source.`);
+        }
+        verified.push({
+          ...source,
+          url: normalizedUrl,
+          verified: true,
+          verifiedAt: new Date().toISOString().slice(0, 10),
+        });
+        continue;
+      }
     }
 
     try {

@@ -7,6 +7,8 @@ import {
   validateArticleSourceIds,
   validateKnownLegalIssues,
   verifyLegalSources,
+  verifySourcesAgainstFetchedText,
+  extractPlainText,
 } from "./legal-source-verification.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
@@ -24,6 +26,15 @@ const UNSPLASH_URL   = "https://api.unsplash.com/photos/random";
 const GEMINI_MODEL  = "gemini-3.6-flash";
 const GEMINI_URL    = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`;
 const GROQ_URL       = "https://api.groq.com/openai/v1/chat/completions";
+// Pollinations: quarto provedor, gratuito e SEM chave. Endpoint compativel
+// com OpenAI em https://text.pollinations.ai/openai, modelo "openai"
+// (GPT-OSS 20B). Limite gratis: uma requisicao por vez, com pelo menos 45s
+// entre elas por IP; alem disso devolve 402 com Retry-After. E esforco
+// maximo, sem garantia de disponibilidade: serve como ultimo recurso, nao
+// como provedor principal.
+const POLLINATIONS_URL   = "https://text.pollinations.ai/openai";
+const POLLINATIONS_MODEL = "openai";
+const POLLINATIONS_MIN_GAP_MS = 45000;
 
 const MAX_ATTEMPTS = 8;
 
@@ -163,6 +174,206 @@ const TRENDING_TOPICS = [
   "Deepfake com imagem de familiar pedindo Pix e responsabilidade",
   "Golpe do falso advogado e o que a Justiça nunca pede por WhatsApp",
 ];
+
+// ── Fontes oficiais por tema em alta ──────────────────────────────────────────
+// Por que existe esta lista: nas runs 276 e 277 o Gemini deu 429 e os modelos
+// sem busca na web inventaram URLs e trechos, e a verificacao rejeitou tudo.
+// Agora o script BAIXA primeiro as paginas oficiais do tema e entrega o texto
+// baixado para a IA. O modelo nao precisa inventar URL nem trecho, porque a
+// fonte ja foi baixada pelo script e o trecho e conferido contra esse texto.
+// Regras: pelo menos 2 URLs oficiais por tema; TecMundo e portais de noticia
+// NAO entram aqui, nunca sao fonte verificada, no maximo apoio no texto do
+// artigo. Se uma URL falhar no download ou nao tiver nada do tema, ela e
+// descartada com log e nao conta como fonte. A chave e o texto exato do tema
+// em TRENDING_TOPICS. URLs de leis no Planalto seguem o padrao estavel
+// _atoAAAA-AAAA/AAAA/lei/lNNNNN.htm; se alguma mudar, o download falha e a
+// URL e descartada sem travar a rodada.
+const TRENDING_SOURCES = {
+  "Golpe do falso juiz e da falsa audiência por WhatsApp": [
+    "https://www.stj.jus.br/",
+    "https://www.cnj.jus.br/",
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  ],
+  "Verificação de idade por selfie no iPhone e ECA Digital": [
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
+    "https://support.apple.com/pt-br",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+  ],
+  "ANPD multa ByteDance e dados de adolescentes no TikTok": [
+    "https://www.gov.br/anpd/pt-br",
+    "https://www.gov.br/anpd/pt-br/assuntos/noticias",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+  ],
+  "Biometria facial em escolas públicas do Paraná e LGPD": [
+    "https://www.gov.br/anpd/pt-br",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
+  ],
+  "Vazamento de dados da Estapar e cartões com CVV em base legada": [
+    "https://www.gov.br/anpd/pt-br",
+    "https://www.gov.br/anpd/pt-br/assuntos/noticias",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+  ],
+  "Discord e transmissões ao vivo só para maiores de 18 anos": [
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
+    "https://www.gov.br/anpd/pt-br",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+  ],
+  "Golpe do falso advogado com voz clonada por inteligência artificial": [
+    "https://www.oab.org.br/",
+    "https://www.stj.jus.br/",
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  ],
+  "MED do Pix e prazo de 80 dias para tentar recuperar o dinheiro do golpe": [
+    "https://www.bcb.gov.br/estabilidadefinanceira/pix",
+    "https://www.bcb.gov.br/",
+    "https://www.planalto.gov.br/ccivil_03/leis/l8078.htm",
+  ],
+  "Uso de inteligência artificial em petições e multas por informações inventadas": [
+    "https://www.cnj.jus.br/",
+    "https://www.stj.jus.br/",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+  ],
+  "Como saber se um aviso de vazamento de dados é verdadeiro ou boato": [
+    "https://www.gov.br/anpd/pt-br",
+    "https://www.gov.br/anpd/pt-br/assuntos/noticias",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+  ],
+  "Conta do Instagram hackeada e como recuperar o acesso": [
+    "https://www.gov.br/anpd/pt-br",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+  ],
+  "Golpe da falsa central de atendimento do banco por telefone e WhatsApp": [
+    "https://www.bcb.gov.br/",
+    "https://www.planalto.gov.br/ccivil_03/leis/l8078.htm",
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  ],
+  "Vazamento de dados e o que fazer nas primeiras 24 horas": [
+    "https://www.gov.br/anpd/pt-br",
+    "https://www.gov.br/anpd/pt-br/assuntos/noticias",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+  ],
+  "LGPD para pequenas empresas e os primeiros passos de adequação": [
+    "https://www.gov.br/anpd/pt-br",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "https://www.gov.br/anpd/pt-br/assuntos/noticias",
+  ],
+  "Deepfake com imagem de familiar pedindo Pix e responsabilidade": [
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+  ],
+  "Golpe do falso advogado e o que a Justiça nunca pede por WhatsApp": [
+    "https://www.oab.org.br/",
+    "https://www.stj.jus.br/",
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  ],
+};
+
+// Fontes oficiais de base para temas genericos de TOPICS: as leis que cobrem
+// a maioria dos temas (LGPD, Marco Civil, Codigo de Defesa do Consumidor e
+// Codigo Penal). O caminho de fontes baixadas so vale se o texto baixado
+// tiver palavras do tema; se nao tiver, o caminho e descartado e a pesquisa
+// antiga, pelo Gemini, tenta como antes.
+const GENERIC_SOURCES = [
+  "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+  "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+  "https://www.planalto.gov.br/ccivil_03/leis/l8078.htm",
+  "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  "https://www.gov.br/anpd/pt-br",
+];
+
+// ── Noticias quentes via RSS ───────────────────────────────────────────────────
+// Antes de escolher o tema, o script busca noticias recentes de Direito
+// Digital nos feeds RSS abaixo e transforma o tema mais quente da semana em
+// artigo, com prioridade sobre os temas em alta e os genericos. Cada feed
+// que falhar e descartado com log e nao trava a rodada: se nenhum feed
+// responder, o script segue com TRENDING_TOPICS como antes. O titulo da
+// noticia vira o tema, e a pesquisa usa as fontes genericas oficiais, porque
+// a noticia em si nunca e fonte verificada: a trava de 2 fontes oficiais
+// continua valendo.
+const HOT_NEWS_FEEDS = [
+  { name: "ANPD",     url: "https://www.gov.br/anpd/RSS" },
+  { name: "Migalhas", url: "https://www.migalhas.com.br/rss/rss.xml" },
+  { name: "TecMundo", url: "https://www.tecmundo.com.br/rss" },
+];
+
+const HOT_KEYWORDS = [
+  "anpd", "lgpd", "vazamento", "golpe", "pix", "multa", "stj", "stf",
+  "dados", "hackeada", "hackeado", "roubo", "fraude", " deepfake",
+  "biometria", "tiktok", "instagram", "whatsapp", "sentenca", "decisao",
+  "regulament", "fiscaliz", "cripto", "ransomware", "extorsao",
+];
+
+function decodeRssText(value) {
+  return String(value ?? "")
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function scoreHotNews(title) {
+  const lower = normalizeText(title).toLowerCase();
+  let score = 0;
+  for (const keyword of HOT_KEYWORDS) {
+    if (lower.includes(keyword.trim())) score++;
+  }
+  return score;
+}
+
+async function fetchHotNews() {
+  let best = null;
+  for (const feed of HOT_NEWS_FEEDS) {
+    try {
+      const res = await fetch(feed.url, {
+        signal: AbortSignal.timeout(15000),
+        headers: { "User-Agent": "LisomarLegalSourceVerifier/1.0" },
+      });
+      if (!res.ok) {
+        log(`⚠️  Feed RSS fora do ar (HTTP ${res.status}): ${feed.name}`);
+        continue;
+      }
+      const xml = await res.text();
+      const items = [...xml.matchAll(/<item[\s>][\s\S]*?<\/item>/gi)];
+      if (items.length === 0) {
+        log(`⚠️  Feed RSS sem itens: ${feed.name}`);
+        continue;
+      }
+      log(`📰 Feed RSS lido: ${feed.name} (${items.length} noticias).`);
+      for (const item of items.slice(0, 20)) {
+        const titleMatch = item[0].match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+        const linkMatch = item[0].match(/<link[^>]*>([\s\S]*?)<\/link>/i);
+        const title = titleMatch ? decodeRssText(titleMatch[1]).replace(/<[^>]+>/g, "").trim() : "";
+        if (title.length < 20 || title.length > 200) continue;
+        const score = scoreHotNews(title);
+        if (score === 0) continue;
+        if (!best || score > best.score) {
+          best = { topic: title, url: linkMatch ? decodeRssText(linkMatch[1]) : "", source: feed.name, score };
+        }
+      }
+    } catch (err) {
+      log(`⚠️  Nao foi possivel ler o feed RSS ${feed.name}: ${err.message}`);
+    }
+  }
+  if (best) {
+    log(`🔥 Noticia mais quente da semana (${best.source}, ${best.score} palavras-chave): "${best.topic}"`);
+    return best;
+  }
+  log("ℹ️  Nenhuma noticia quente encontrada nos feeds RSS, usando temas em alta.");
+  return null;
+}
+
+// Tema quente da rodada, buscado uma vez no inicio do main(). E tentado uma
+// unica vez: se a pesquisa dele falhar, o proximo tema vem de TRENDING_TOPICS.
+let hotNewsTopic = null;
+let hotNewsTried = false;
 
 // ── Utilitários ────────────────────────────────────────────────────────────────
 
@@ -351,9 +562,21 @@ async function chooseTopic(usedTopicSlugsSession = [], topicsPool = TOPICS) {
   return chosen;
 }
 
-// Tenta primeiro os temas em alta, depois os temas genericos.
-// Retorna null quando os dois pools estao esgotados.
+// Tenta primeiro a noticia mais quente da semana (RSS), uma unica vez por
+// rodada, depois os temas em alta, depois os temas genericos. Retorna null
+// quando os dois pools estao esgotados.
 async function chooseNextTopic(usedTopicSlugsSession = []) {
+  if (hotNewsTopic && !hotNewsTried) {
+    hotNewsTried = true;
+    const slug = slugify(hotNewsTopic.topic);
+    const alreadyUsed = usedTopicSlugsSession.includes(slug);
+    const alreadyPublished = (await getPublishedSlugs()).includes(slug);
+    if (!alreadyUsed && !alreadyPublished) {
+      log(`🔥 Tema quente da semana (RSS, ${hotNewsTopic.source}): "${hotNewsTopic.topic}"`);
+      return hotNewsTopic.topic;
+    }
+    log(`ℹ️  Noticia quente ja publicada ou ja usada, seguindo para os temas em alta.`);
+  }
   const trending = await chooseTopic(usedTopicSlugsSession, TRENDING_TOPICS);
   if (trending) {
     log(`🔥 Tema em alta escolhido antes dos temas genericos.`);
@@ -452,6 +675,48 @@ async function callGroq(messages, modelIndex = 0) {
   return content;
 }
 
+// ── Pollinations (quarto provedor, ultimo recurso) ─────────────────────────────
+// Gratuito e sem chave. Respeita o limite de 45s entre requisicoes por IP:
+// guarda o horario da ultima chamada e espera o que faltar. Se devolver
+// 402 ou 429, espera o Retry-After do cabecalho, ou 60s, e tenta uma vez.
+let lastPollinationsCallAt = 0;
+
+async function callPollinations(messages) {
+  const key = process.env.POLLINATIONS_API_KEY;
+  const waitMs = POLLINATIONS_MIN_GAP_MS - (Date.now() - lastPollinationsCallAt);
+  if (waitMs > 0) {
+    log(`⏳ Pollinations: aguardando ${Math.ceil(waitMs / 1000)}s para respeitar o limite gratuito de 45s entre requisicoes...`);
+    await sleep(waitMs);
+  }
+  log(`🟢 Pollinations · modelo: ${POLLINATIONS_MODEL} (sem chave, ultimo recurso)`);
+  const headers = { "Content-Type": "application/json" };
+  if (key) headers.Authorization = `Bearer ${key}`;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    lastPollinationsCallAt = Date.now();
+    const res = await fetch(POLLINATIONS_URL, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({ model: POLLINATIONS_MODEL, messages, max_tokens: 8192, temperature: 0.7 }),
+    });
+    if (res.ok) {
+      const data = await res.json();
+      const content = data?.choices?.[0]?.message?.content;
+      if (!content) throw new Error("Resposta vazia do Pollinations.");
+      return content;
+    }
+    const body = await res.text();
+    if ((res.status === 402 || res.status === 429) && attempt === 1) {
+      const retryAfter = Number(res.headers.get("retry-after") || 60);
+      const delayMs = Math.min(Math.max(retryAfter, 1) * 1000, 120000);
+      log(`⏳ Pollinations respondeu HTTP ${res.status} (limite gratuito). Aguardando ${Math.ceil(delayMs / 1000)}s e tentando de novo...`);
+      await sleep(delayMs);
+      continue;
+    }
+    throw new Error(`Pollinations HTTP ${res.status}: ${body.slice(0, 300)}`);
+  }
+  throw new Error("Pollinations: sem resposta apos 2 tentativas.");
+}
+
 // ── Gemini API (fallback 2) ────────────────────────────────────────────────────
 
 async function callGemini(messages) {
@@ -542,7 +807,9 @@ async function validateResearch(raw, groundingUrls, providerLabel) {
   if (research.sources.length < 2) {
     throw new Error(`${providerLabel}: menos de duas fontes primárias oficiais.`);
   }
-  const verified = await verifyLegalSources(research.sources, groundingUrls);
+  const verified = await verifyLegalSources(research.sources, groundingUrls, {
+    fetchedTexts: fetchedSourceTexts.size > 0 ? fetchedSourceTexts : null,
+  });
   if (!verified.ok) {
     throw new Error(
       `${providerLabel}: verificação de fontes falhou: ${verified.errors.join(" ")}`
@@ -565,7 +832,7 @@ async function validateResearch(raw, groundingUrls, providerLabel) {
     throw new Error(`${providerLabel}: menos de duas fontes primárias verificadas.`);
   }
   log(`🔎 ${providerLabel}: pesquisa verificou ${verified.sources.length} fontes oficiais.`);
-  return { claims: research.claims, sources: verified.sources };
+  return { claims: research.claims, sources: verified.sources, researchedBy: providerLabel };
 }
 
 // Pesquisa via Gemini, com busca na web (google_search). Retry com backoff
@@ -667,6 +934,9 @@ async function researchViaOpenRouter(topic, prompt) {
       }
       return await validateResearch(raw, groundingUrls, `OpenRouter (${model})`);
     } catch (err) {
+      // 404: modelo nao existe mais de graca, pula na hora. 429: espera 15s
+      // antes do proximo, para nao queimar as tentativas na hora.
+      if (/429/.test(err.message)) await sleep(15000);
       log(`⚠️  Pesquisa via OpenRouter (${model}) falhou: ${err.message}`);
       errors.push(`${model}: ${err.message}`);
     }
@@ -708,6 +978,7 @@ async function researchViaGroq(topic, prompt) {
       }
       return await validateResearch(raw, groundingUrls, `Groq (${model})`);
     } catch (err) {
+      if (/429/.test(err.message)) await sleep(15000);
       log(`⚠️  Pesquisa via Groq (${model}) falhou: ${err.message}`);
       errors.push(`${model}: ${err.message}`);
     }
@@ -715,21 +986,322 @@ async function researchViaGroq(topic, prompt) {
   throw new Error(`Groq: todos os ${GROQ_MODELS.length} modelos falharam. ${errors.join(" | ")}`);
 }
 
+// ── Pesquisa com fontes baixadas (nao depende do Gemini) ──────────────────────
+// O problema das runs 276 e 277: o Gemini deu 429, e os modelos sem busca na
+// web inventaram URLs e trechos, e a verificacao rejeitou tudo. A causa nao
+// era so a lista de modelos: modelo sem busca nao tem como citar fonte real.
+// Este caminho inverte a ordem: o SCRIPT baixa primeiro as paginas oficiais
+// do tema e entrega o texto baixado para a IA. O modelo so pode afirmar o
+// que esta nesse texto, com trecho literal copiado dele, e a verificacao
+// confere o trecho contra o texto ja baixado, nao contra uma URL inventada.
+// Texto baixado fica em fetchedSourceTexts (url normalizada -> texto puro)
+// para a verificacao usar depois, inclusive no caminho antigo.
+
+// Baixa uma pagina oficial e devolve titulo e texto puro. Falha de download,
+// pagina vazia ou conteudo que nao e HTML devolvem null e a URL e descartada
+// com log, sem travar a rodada.
+async function fetchPageText(url) {
+  try {
+    const res = await fetch(url, {
+      signal: AbortSignal.timeout(15000),
+      headers: { "User-Agent": "LisomarLegalSourceVerifier/1.0" },
+    });
+    if (!res.ok) {
+      log(`⚠️  Fonte oficial fora do ar ou com erro (HTTP ${res.status}): ${url}`);
+      return null;
+    }
+    const contentType = res.headers.get("content-type") ?? "";
+    if (!/text\/html|application\/xhtml\+xml|text\/plain/i.test(contentType)) {
+      log(`⚠️  Fonte oficial nao e HTML legivel: ${url}`);
+      return null;
+    }
+    const html = await res.text();
+    const titleMatch = html.match(/<title[^>]*>([^<]{3,200})<\/title>/i);
+    const title = titleMatch ? normalizeText(titleMatch[1]) : `Fonte oficial: ${new URL(url).hostname}`;
+    const text = extractPlainText(html).slice(0, 9000);
+    if (text.length < 800) {
+      log(`⚠️  Fonte oficial com pouco texto util, descartada: ${url}`);
+      return null;
+    }
+    log(`📥 Fonte oficial baixada (${text.length} caracteres): ${url}`);
+    return { url, title, text };
+  } catch (err) {
+    log(`⚠️  Nao foi possivel baixar a fonte oficial ${url}: ${err.message}`);
+    return null;
+  }
+}
+
+// Baixa as paginas oficiais do tema e guarda o texto em fetchedSourceTexts.
+// Devolve a lista de fontes baixadas com IDs S1, S2... Se menos de 2 paginas
+// forem aproveitadas, o caminho de fontes baixadas nao vale e quem chama
+// tenta a pesquisa antiga.
+const fetchedSourceTexts = new Map();
+
+async function fetchOfficialSources(topic) {
+  const urls = TRENDING_SOURCES[topic] || GENERIC_SOURCES;
+  log(`📥 Baixando fontes oficiais do tema antes de chamar a IA (${urls.length} candidatas).`);
+  const fetched = [];
+  for (const url of urls) {
+    const page = await fetchPageText(url);
+    if (!page) continue;
+    const id = `S${fetched.length + 1}`;
+    fetched.push({ id, title: page.title, url: page.url, text: page.text });
+    try {
+      const normalized = new URL(page.url);
+      normalized.hash = "";
+      fetchedSourceTexts.set(normalized.href, page.text);
+    } catch (_) {}
+    if (fetched.length >= 4) break;
+  }
+  if (fetched.length < 2) {
+    log(`⚠️  So ${fetched.length} fonte(s) oficial(is) baixada(s). O caminho de fontes baixadas nao vale para este tema.`);
+  } else {
+    log(`📥 ${fetched.length} fontes oficiais baixadas e guardadas para a verificacao.`);
+  }
+  return fetched;
+}
+
+function buildResearchPromptFromSources(topic, fetched) {
+  const sourcesText = fetched
+    .map((f) => `[${f.id}] ${f.title}\nURL: ${f.url}\nTEXTO DA FONTE:\n${f.text}`)
+    .join("\n\n---\n\n");
+  return `Voce vai pesquisar para um artigo informativo de direito brasileiro sobre: "${topic}".
+
+Voce NAO tem busca na web. Abaixo esta o TEXTO REAL das fontes oficiais, ja baixado pelo script. Use SOMENTE esse texto. Nao invente URL, lei, artigo, processo, data ou trecho. Nao use nada que nao esteja no texto abaixo.
+
+${sourcesText}
+
+Retorne somente JSON neste formato:
+{
+  "claims": [
+    { "claim": "Proposicao juridica objetiva, sustentada pelo texto acima", "sourceIds": ["S1"] }
+  ],
+  "sources": [
+    { "id": "S1", "quote": "Trecho literal, continuo, de pelo menos 60 caracteres, copiado exatamente do TEXTO DA FONTE S1 acima." }
+  ]
+}
+
+Regras obrigatorias:
+- Cite somente os IDs S1 a S${fetched.length}, com as URLs exatas que estao acima. Nao crie outro ID nem outra URL.
+- O trecho de cada fonte deve ser literal, copiado do texto acima, sem reescrever nenhuma palavra.
+- Cada proposicao precisa estar escrita no texto da fonte indicada. Se o texto nao sustenta a proposicao, nao a escreva.
+- Se o texto acima nao sustenta pelo menos duas fontes com trechos literais, retorne {"claims":[],"sources":[]} para que o artigo nao seja publicado.
+
+${CURRENT_PLATFORM_LIABILITY_GUIDANCE}`;
+}
+
+// Pesquisa a partir do texto baixado, com OpenRouter primeiro, depois Groq,
+// depois Gemini, nessa ordem. O Gemini aqui NAO usa google_search: ele
+// recebe o mesmo texto baixado, como qualquer outra IA. O modelo que
+// pesquisou fica registrado em researchedBy, para a revisao usar outra IA.
+async function researchFromFetchedSources(topic) {
+  const fetched = await fetchOfficialSources(topic);
+  if (fetched.length < 2) {
+    throw new Error("Menos de duas paginas oficiais baixadas para o tema.");
+  }
+  const prompt = buildResearchPromptFromSources(topic, fetched);
+  const fetchedTexts = new Map(
+    fetched.map((f) => {
+      const u = new URL(f.url);
+      u.hash = "";
+      return [u.href, f.text];
+    })
+  );
+
+  const providers = [
+    { name: "OpenRouter", call: async (messages) => {
+      const errors = [];
+      for (let i = 0; i < MODELS.length; i++) {
+        try {
+          const raw = await callOpenRouter(messages, i);
+          return { raw, label: `OpenRouter (${MODELS[i]})` };
+        } catch (err) {
+          // 404: modelo nao existe mais de graca, pula na hora. 429: espera
+          // 15s antes do proximo, para nao queimar as tentativas na hora.
+          if (/429/.test(err.message)) await sleep(15000);
+          log(`⚠️  Pesquisa com fontes baixadas, OpenRouter (${MODELS[i]}) falhou: ${err.message}`);
+          errors.push(err.message);
+        }
+      }
+      throw new Error(`OpenRouter: todos os modelos falharam. ${errors.join(" | ")}`);
+    }},
+    { name: "Groq", call: async (messages) => {
+      const errors = [];
+      for (let i = 0; i < GROQ_MODELS.length; i++) {
+        try {
+          const raw = await callGroq(messages, i);
+          return { raw, label: `Groq (${GROQ_MODELS[i]})` };
+        } catch (err) {
+          if (/429/.test(err.message)) await sleep(15000);
+          log(`⚠️  Pesquisa com fontes baixadas, Groq (${GROQ_MODELS[i]}) falhou: ${err.message}`);
+          errors.push(err.message);
+        }
+      }
+      throw new Error(`Groq: todos os modelos falharam. ${errors.join(" | ")}`);
+    }},
+    { name: "Gemini", call: async (messages) => {
+      const raw = await callGemini(messages);
+      return { raw, label: "Gemini" };
+    }},
+    { name: "Pollinations", call: async (messages) => {
+      const raw = await callPollinations(messages);
+      return { raw, label: "Pollinations" };
+    }},
+  ];
+
+  const errors = [];
+  for (const provider of providers) {
+    try {
+      log(`🔍 Pesquisa com fontes baixadas via ${provider.name} para: "${topic}"`);
+      const { raw, label } = await provider.call([{ role: "user", content: prompt }]);
+      const parsed = extractJson(raw);
+      if (!Array.isArray(parsed.sources) || parsed.sources.length < 2 || !Array.isArray(parsed.claims) || parsed.claims.length === 0) {
+        throw new Error(`${label}: menos de duas fontes com trechos ou nenhuma proposicao sustentada pelo texto baixado.`);
+      }
+      // O titulo e a URL de cada fonte vem do que o script baixou, nao do
+      // modelo: o modelo so escolhe o trecho literal. Assim nao ha como o
+      // modelo inventar uma fonte.
+      const sources = parsed.sources.map((s) => {
+        const found = fetched.find((f) => f.id === s.id);
+        if (!found) throw new Error(`${label}: fonte com ID desconhecido: ${s.id}`);
+        return { id: found.id, title: found.title, url: found.url, quote: s.quote };
+      });
+      const result = verifySourcesAgainstFetchedText(sources, fetchedTexts);
+      if (!result.ok) {
+        throw new Error(`${label}: verificacao contra o texto baixado falhou: ${result.errors.join(" ")}`);
+      }
+      const verifiedIds = new Set(result.sources.map((s) => s.id));
+      const unsupported = parsed.claims.filter(
+        (c) => !c || typeof c.claim !== "string" || !c.claim.trim() ||
+          !Array.isArray(c.sourceIds) || c.sourceIds.length === 0 ||
+          c.sourceIds.some((id) => !verifiedIds.has(id))
+      );
+      if (unsupported.length > 0) {
+        throw new Error(`${label}: pesquisa tem afirmacoes sem fontes verificadas no texto baixado.`);
+      }
+      log(`🔎 Fontes baixadas + ${label}: pesquisa verificou ${result.sources.length} fontes oficiais.`);
+      return { claims: parsed.claims, sources: result.sources, researchedBy: `Fontes baixadas + ${label}` };
+    } catch (err) {
+      log(`⚠️  Pesquisa com fontes baixadas via ${provider.name} falhou: ${err.message}`);
+      errors.push(`${provider.name}: ${err.message}`);
+    }
+  }
+  throw new Error(`Pesquisa com fontes baixadas falhou nos quatro provedores. ${errors.join(" | ")}`);
+}
+
+// ── Revisao por segunda IA, de outro provedor ─────────────────────────────────
+// Depois do rascunho pronto, uma segunda IA, de OUTRO provedor diferente do
+// que pesquisou, revisa o artigo contra as fontes verificadas. Se a primeira
+// IA foi OpenRouter, a revisao e Groq ou Gemini, e assim por diante. O log
+// registra qual IA pesquisou e qual IA revisou. Se a revisao reprovar, o
+// script tenta outro tema e nao publica.
+async function callWithProvider(provider, messages, modelIndex = 0) {
+  if (provider === "groq") return callGroq(messages, modelIndex);
+  if (provider === "gemini") return callGemini(messages);
+  if (provider === "pollinations") return callPollinations(messages);
+  return callOpenRouter(messages, modelIndex);
+}
+
+function pickReviewProvider(researchedBy) {
+  const by = String(researchedBy || "").toLowerCase();
+  if (by.includes("groq")) return "openrouter";
+  if (by.includes("gemini")) return "openrouter";
+  if (by.includes("pollinations")) return "openrouter";
+  return "groq";
+}
+
+async function reviewArticleWithSecondAI(article, research, researchedBy) {
+  const reviewProvider = pickReviewProvider(researchedBy);
+  log(`🔎 Revisao por segunda IA: pesquisou ${researchedBy}, revisa ${reviewProvider}.`);
+  const prompt = `Voce e um revisor juridico independente. Voce NAO escreveu este artigo e NAO participou da pesquisa. Compare CADA afirmacao juridica e orientacao pratica do artigo com as fontes verificadas abaixo, que sao a unica prova aceita.
+
+Criterios obrigatorios:
+- A fonte indicada precisa sustentar diretamente o que o paragrafo afirma; semelhanca de tema nao basta.
+- Verifique numeros de normas, dispositivos, vigencia, contexto e limites.
+- Nao aprove jurisprudencia, prazo, pena, indenizacao ou procedimento que nao esteja apoiado por fonte verificada.
+- Aplique o entendimento final do STF sobre o Marco Civil, concluido em junho de 2026. Nao trate o art. 19 como regra universal de ordem judicial previa e nunca atribua essa materia a ADI 5.527.
+- Prazo de 24 ou 48 horas so pode ser aprovado se a fonte oficial verificada o estabelecer expressamente para aquela situacao.
+- Se nao puder confirmar algo pelas fontes incluidas, reprove e indique o campo ou paragrafo e uma correcao conservadora (remover ou limitar a afirmacao).
+- Nao use conhecimento previo para preencher lacunas.
+
+Retorne somente JSON:
+{ "approved": true|false, "errors": ["..."], "reason": "..." }
+
+ARTIGO COMPLETO E EVIDENCIAS:
+${JSON.stringify({ article, research }, null, 2)}`;
+
+  const attempts = reviewProvider === "groq" ? GROQ_MODELS.length : MODELS.length;
+  let lastErr = null;
+  for (let i = 0; i < Math.min(attempts, 3); i++) {
+    try {
+      const raw = await callWithProvider(reviewProvider, [{ role: "user", content: prompt }], i);
+      const result = extractJson(raw);
+      if (typeof result.approved !== "boolean" || !Array.isArray(result.errors) || typeof result.reason !== "string") {
+        throw new Error("Revisao retornou estrutura invalida.");
+      }
+      const approved = result.approved === true && result.errors.length === 0;
+      if (approved) {
+        log(`✅ Revisao por segunda IA (${reviewProvider}): APROVADO`);
+      } else {
+        log(`❌ Revisao por segunda IA (${reviewProvider}): REPROVADO — ${result.reason || result.errors.join(" ")}`);
+      }
+      return { ok: approved, errors: result.errors, reason: result.reason || "", reviewer: reviewProvider };
+    } catch (err) {
+      lastErr = err;
+      log(`⚠️  Revisao por segunda IA (${reviewProvider}) falhou na tentativa ${i + 1}: ${err.message}`);
+    }
+  }
+  return { ok: false, errors: [`Revisao por segunda IA indisponivel: ${lastErr ? lastErr.message : "sem resposta"}`], reason: "Second-AI review did not complete.", reviewer: reviewProvider };
+}
+
+// Pesquisa via Pollinations, sem chave. Mesma regra dos outros provedores
+// sem busca: as URLs citadas sao checadas por verifyLegalSources, que baixa
+// a pagina oficial e confere o trecho literal. Sem duas fontes verificadas,
+// nao vale. E o ultimo recurso, porque e lento (45s entre chamadas) e sem
+// garantia de disponibilidade.
+async function researchViaPollinations(topic, prompt) {
+  try {
+    const raw = await callPollinations([{ role: "user", content: prompt }]);
+    if (!raw || !raw.trim()) throw new Error("Resposta vazia do modelo.");
+    const parsed = extractJson(raw);
+    if (!Array.isArray(parsed.sources) || parsed.sources.length === 0) {
+      throw new Error("Modelo não retornou fontes primárias.");
+    }
+    const groundingUrls = parsed.sources.map((source) => source?.url).filter((url) => typeof url === "string");
+    if (groundingUrls.length < 2) throw new Error("Menos de duas URLs de fontes primárias.");
+    return await validateResearch(raw, groundingUrls, "Pollinations");
+  } catch (err) {
+    throw new Error(`Pollinations: ${err.message}`);
+  }
+}
+
 async function researchLegalSources(topic) {
-  const prompt = await buildResearchPrompt(topic);
   const errors = [];
 
-  // Ordem do fallback: Gemini primeiro, com o retry que já existe para
-  // 429 e 503. Se o Gemini falhar, tenta OpenRouter, depois Groq. Só
-  // depois de esgotar os três provedores a pesquisa pode falhar, e a
-  // trava de segurança continua valendo: sem fontes oficiais verificadas,
-  // nada é publicado.
+  // Ordem: o Gemini CONTINUA como primeira opcao, com a busca na web
+  // (google_search) e o retry que ja existe para 429 e 503. Ele nao sai de
+  // cena e nao foi para o fim da fila. O que muda e que, se ele falhar, outro
+  // funciona: o caminho de fontes baixadas (OpenRouter, Groq, Gemini e
+  // Pollinations sobre o texto oficial ja baixado), depois OpenRouter e
+  // Groq no caminho antigo, e por ultimo o Pollinations. So depois de
+  // esgotar todos os caminhos a pesquisa pode falhar, e a trava de
+  // seguranca continua valendo: sem pelo menos duas fontes oficiais
+  // verificadas, nada e publicado.
+  const prompt = await buildResearchPrompt(topic);
   try {
     log(`🔍 Pesquisa jurídica via Gemini para: "${topic}"`);
     return await researchViaGemini(topic, prompt);
   } catch (geminiErr) {
-    log(`⚠️  Pesquisa via Gemini falhou: ${geminiErr.message} — tentando OpenRouter.`);
+    log(`⚠️  Pesquisa via Gemini falhou: ${geminiErr.message} — tentando fontes baixadas.`);
     errors.push(`Gemini: ${geminiErr.message}`);
+  }
+
+  try {
+    log(`🔍 Pesquisa com fontes oficiais baixadas para: "${topic}"`);
+    return await researchFromFetchedSources(topic);
+  } catch (fetchedErr) {
+    log(`⚠️  Pesquisa com fontes baixadas falhou: ${fetchedErr.message} — tentando OpenRouter.`);
+    errors.push(`Fontes baixadas: ${fetchedErr.message}`);
   }
 
   try {
@@ -744,32 +1316,48 @@ async function researchLegalSources(topic) {
     log(`🔍 Pesquisa jurídica via Groq para: "${topic}"`);
     return await researchViaGroq(topic, prompt);
   } catch (groqErr) {
-    log(`⚠️  Pesquisa via Groq falhou: ${groqErr.message}`);
+    log(`⚠️  Pesquisa via Groq falhou: ${groqErr.message} — tentando Pollinations.`);
     errors.push(`Groq: ${groqErr.message}`);
   }
 
+  try {
+    log(`🔍 Pesquisa jurídica via Pollinations para: "${topic}"`);
+    return await researchViaPollinations(topic, prompt);
+  } catch (pollinationsErr) {
+    log(`⚠️  Pesquisa via Pollinations falhou: ${pollinationsErr.message}`);
+    errors.push(`Pollinations: ${pollinationsErr.message}`);
+  }
+
   throw new Error(
-    `Publication blocked: legal sources could not be verified. Pesquisa falhou nos três provedores. ${errors.join(" | ")}`
+    `Publication blocked: legal sources could not be verified. Pesquisa falhou em todos os caminhos. ${errors.join(" | ")}`
   );
 }
 
-// ── callAI: OpenRouter → Groq → Gemini ────────────────────────────────────────
-
+// ── callAI: Gemini → OpenRouter → Groq → Pollinations ─────────────────────────
+// O Gemini continua como primeira opcao tambem na geracao. Se ele falhar,
+// tenta OpenRouter, depois Groq, e por ultimo o Pollinations, que e gratuito
+// e sem chave, mas lento (45s entre chamadas) e sem garantia de uptime.
 async function callAI(messages, modelIndex = 0) {
+  try {
+    return await callGemini(messages);
+  } catch (gemErr) {
+    log(`⚠️  Gemini falhou (${gemErr.message}) — tentando OpenRouter...`);
+  }
+
   try {
     return await callOpenRouter(messages, modelIndex);
   } catch (orErr) {
-    log(`⚠️  OpenRouter falhou (${orErr.message}) — tentando Groq como fallback 1...`);
+    log(`⚠️  OpenRouter falhou (${orErr.message}) — tentando Groq...`);
   }
 
   try {
     return await callGroq(messages, modelIndex);
   } catch (groqErr) {
-    log(`⚠️  Groq falhou (${groqErr.message}) — tentando Gemini como fallback 2...`);
+    log(`⚠️  Groq falhou (${groqErr.message}) — tentando Pollinations como ultimo recurso...`);
     try {
-      return await callGemini(messages);
-    } catch (gemErr) {
-      throw new Error(`OpenRouter falhou | Groq falhou | Gemini: ${gemErr.message}`);
+      return await callPollinations(messages);
+    } catch (pollErr) {
+      throw new Error(`Gemini falhou | OpenRouter falhou | Groq falhou | Pollinations: ${pollErr.message}`);
     }
   }
 }
@@ -1266,10 +1854,17 @@ async function main() {
 
   log("🚀 Iniciando geração de artigo...");
 
+  // Busca continua de noticias quentes: antes de escolher o tema, le os
+  // feeds RSS de Direito Digital. Se nenhum feed responder, segue com os
+  // temas em alta, como antes.
+  const hotNews = await fetchHotNews();
+  if (hotNews) hotNewsTopic = hotNews;
+
   let attempt            = 0;
   let topic              = null;
   let topicRetries       = 0;
   let topicResearch      = null;
+  let researchProvider   = "";
   let correctionFeedback = "";
   let consecutive429Failures = 0;
   let duplicateSlugSkips = 0;
@@ -1291,6 +1886,7 @@ async function main() {
       usedSlugs.push(candidateSlug);
       topicRetries = 0;
       topicResearch = null;
+      researchProvider = "";
       correctionFeedback = "";
 
       const existingFiles = await getPublishedSlugs();
@@ -1316,6 +1912,8 @@ async function main() {
     if (!topicResearch) {
       try {
         topicResearch = await researchLegalSources(topic);
+        researchProvider = topicResearch.researchedBy || "";
+        log(`📚 Pesquisa feita por: ${researchProvider || "provedor nao registrado"}`);
         consecutive429Failures = 0;
       } catch (err) {
         // HTTP 429 depois do backoff interno: nao aborta a execucao inteira
@@ -1372,6 +1970,19 @@ async function main() {
       log(`🔁 Artigo reprovado na auditoria jurídica — tentando corrigir com as mesmas fontes verificadas.`);
       log(`   Motivo: ${juridicalAudit.reason}`);
       correctionFeedback = juridicalAudit.feedback;
+      continue;
+    }
+
+    // Revisao por segunda IA, de outro provedor diferente do que pesquisou.
+    // Se reprovar, tenta outro tema e nao publica.
+    const secondReview = await reviewArticleWithSecondAI(article, topicResearch, researchProvider);
+    if (!secondReview.ok) {
+      log(`🔁 Artigo reprovado na revisao por segunda IA (${secondReview.reviewer}) — sorteando novo tema.`);
+      log(`   Motivo: ${secondReview.reason || secondReview.errors.join(" ")}`);
+      topic = null;
+      topicRetries = 0;
+      topicResearch = null;
+      researchProvider = "";
       continue;
     }
 
@@ -1441,6 +2052,8 @@ async function main() {
     }
 
     log(`\n🎉 Artigo publicado com sucesso!`);
+    log(`   Pesquisou: ${researchProvider || "nao registrado"}`);
+    log(`   Revisou:   ${secondReview.reviewer}`);
     log(`   Título:   ${article.title}`);
     log(`   Slug:     ${article.slug}`);
     log(`   Palavras: ${article.wordCount}`);
