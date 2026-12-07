@@ -36,16 +36,31 @@ const RESEARCH_RETRY_DELAYS_MS = [30000, 60000, 120000];
 const MAX_DUPLICATE_SLUG_SKIPS = 10;
 const MAX_CONSECUTIVE_429_FAILURES = 2;
 
-// ── Pool de modelos OpenRouter (slugs free válidos em ago/2026) ────────────────
+// ── Pool de modelos OpenRouter (slugs free atualizados em dez/2026) ──────────
+// A lista de ago/2026 estava desatualizada: na run 276, 5 de 8 modelos
+// devolveram HTTP 404, modelo nao disponivel de graça, e 2 devolveram
+// HTTP 429, limite do pool compartilhado do Google AI Studio.
+// Modelos removidos: nemotron-3-super-120b-a12b:free, kimi-k2.6:free,
+// ling-3.0-flash:free, llama-4-scout:free e mistral-nemo:free.
+// Primeira opcao e openrouter/free, o roteador da OpenRouter, que escolhe
+// sozinho um modelo gratuito disponivel e nao depende de lista fixa.
+// Fontes: openrouter.ai/collections/free-models, verificacao de 04 dez 2026.
+// Limite gratuito: 50 requisicoes por dia e 20 por minuto. Cada artigo faz
+// muitas chamadas, entao a conta pode estourar o limite mesmo com modelos
+// novos. Comprar US$ 10 em creditos na OpenRouter sobe o limite para
+// 1.000 requisicoes por dia. Nada foi comprado aqui, so o aviso.
 const MODELS = [
+  "openrouter/free",
   "nvidia/nemotron-3-ultra-550b-a55b:free",
-  "nvidia/nemotron-3-super-120b-a12b:free",
+  "nvidia/nemotron-3.5-super-vl:free",
+  "nvidia/nemotron-3.5-lightning:free",
   "google/gemma-4-31b-it:free",
   "google/gemma-4-26b-a4b-it:free",
-  "moonshotai/kimi-k2.6:free",
-  "inclusionai/ling-3.0-flash:free",
-  "meta-llama/llama-4-scout:free",
-  "mistralai/mistral-nemo:free",
+  "baidu/ernie-5.5-flash-preview:free",
+  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "particle-ai/particle-1:free",
+  "liquid/lfm-3-1.7b:free",
+  "recursive/flint-v1.1:free",
 ];
 
 // ── Pool de modelos Groq (fallback 1) ─────────────────────────────────────────
@@ -636,7 +651,28 @@ async function researchViaOpenRouter(topic, prompt) {
       }
       return await validateResearch(raw, groundingUrls, `OpenRouter (${model})`);
     } catch (err) {
-      log(`⚠️  Pesquisa via OpenRouter (${model}) falhou: ${err.message}`);
+      // 404 quer dizer modelo morto, nao disponivel de graca: pula para o
+      // proximo sem contar como falha grave e sem esperar, para nao perder
+      // tempo com modelo que nao existe mais.
+      if (err.message.includes("HTTP 404")) {
+        log(`⏭️  Modelo ${model} indisponivel (HTTP 404), pulando para o proximo.`);
+        errors.push(`${model}: modelo indisponivel (HTTP 404)`);
+        continue;
+      }
+      // 429 quer dizer limite do pool compartilhado: espera 15s antes do
+      // proximo modelo, para nao queimar todas as tentativas na hora.
+      if (err.message.includes("HTTP 429")) {
+        log(`⏳ Modelo ${model} com limite atingido (HTTP 429), aguardando 15s antes do proximo modelo...`);
+        await sleep(15000);
+      }
+      // Verificacao de fontes falhou: o modelo citou URL que nao existe ou
+      // trecho que nao bate com a pagina oficial. A trava continua valendo
+      // e o log abaixo mostra qual modelo inventou e qual fonte falhou.
+      if (err.message.includes("verificação de fontes falhou")) {
+        log(`❌ Modelo ${model} citou fonte que nao passou na verificacao: ${err.message}`);
+      } else {
+        log(`⚠️  Pesquisa via OpenRouter (${model}) falhou: ${err.message}`);
+      }
       errors.push(`${model}: ${err.message}`);
     }
   }
