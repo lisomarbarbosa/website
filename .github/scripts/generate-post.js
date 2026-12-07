@@ -21,14 +21,18 @@ const BLOG_DATA_FILE      = join(ROOT, "src/data/blog.ts");
 const GENERATED_SLUG_FILE = join(ROOT, ".generated_slug");
 const USED_TOPICS_FILE    = join(ROOT, ".used_topics");
 
-// Pasta do relatorio de auditoria por artigo. public/ e a pasta de
-// arquivos estaticos do site, entao o relatorio fica acessivel no GitHub
-// em public/auditoria/<slug>.md e no site em /auditoria/<slug>.md.
-// O workflow precisa de uma linha para commitar esta pasta:
-//   git add public/auditoria/
+// Pasta do relatorio de auditoria por artigo. INTERNO, so no GitHub:
+// docs/ nao e servida pelo site, entao o relatorio fica acessivel
+// somente no repositorio, em docs/auditoria/<slug>.md, para o Lisomar
+// consultar e se defender. O ARTIGO PUBLICADO NAO PODE DIZER QUE FOI
+// REVISADO POR IA: nada no artigo, nenhum rodape, selo ou frase sobre
+// revisao por IA, auditoria por IA ou gerado por IA. O leitor recebe so
+// o conhecimento. A mencao a auditoria por IA fica SO dentro deste
+// arquivo interno. O workflow precisa de uma linha para commitar a pasta:
+//   git add docs/auditoria/
 // Veja o arquivo pronto em workspace/github-auto-post-fix/auto-post-com-auditoria.yml
 // e o aviso no corpo do PR.
-const AUDIT_DIR = join(ROOT, "public", "auditoria");
+const AUDIT_DIR = join(ROOT, "docs", "auditoria");
 const ARTICLE_BASE_URL = "https://www.lisomarbarbosa.adv.br/artigos";
 
 const OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions";
@@ -1853,7 +1857,8 @@ async function saveGeneratedSlug(slug) {
 
 // ── Relatorio de auditoria por artigo ───────────────────────────────────────
 // Para cada artigo publicado, e para cada artigo reprovado, o script gera
-// um arquivo public/auditoria/<slug>.md, commitado junto com o artigo.
+// um arquivo docs/auditoria/<slug>.md, INTERNO e so no GitHub,
+// commitado junto com o artigo. Nunca vai para o artigo publicado.
 // Objetivo: dar norte para justificar o artigo se houver pedido de
 // remocao ou alegacao de ilegalidade, com toda a base legal e cientifica
 // linkada. Regra dura: nenhuma afirmacao sem fonte linkada entra no
@@ -2071,7 +2076,7 @@ async function writeAuditReport(data) {
   await mkdir(AUDIT_DIR, { recursive: true });
   const filePath = join(AUDIT_DIR, `${data.slug}.md`);
   await writeFile(filePath, report, "utf8");
-  log(`📋 Relatorio de auditoria salvo: public/auditoria/${data.slug}.md`);
+  log(`📋 Relatorio de auditoria salvo: docs/auditoria/${data.slug}.md`);
   return filePath;
 }
 
