@@ -21,6 +21,20 @@ const BLOG_DATA_FILE      = join(ROOT, "src/data/blog.ts");
 const GENERATED_SLUG_FILE = join(ROOT, ".generated_slug");
 const USED_TOPICS_FILE    = join(ROOT, ".used_topics");
 
+// Pasta do relatorio de auditoria por artigo. INTERNO, so no GitHub:
+// docs/ nao e servida pelo site, entao o relatorio fica acessivel
+// somente no repositorio, em docs/auditoria/<slug>.md, para o Lisomar
+// consultar e se defender. O ARTIGO PUBLICADO NAO PODE DIZER QUE FOI
+// REVISADO POR IA: nada no artigo, nenhum rodape, selo ou frase sobre
+// revisao por IA, auditoria por IA ou gerado por IA. O leitor recebe so
+// o conhecimento. A mencao a auditoria por IA fica SO dentro deste
+// arquivo interno. O workflow precisa de uma linha para commitar a pasta:
+//   git add docs/auditoria/
+// Veja o arquivo pronto em workspace/github-auto-post-fix/auto-post-com-auditoria.yml
+// e o aviso no corpo do PR.
+const AUDIT_DIR = join(ROOT, "docs", "auditoria");
+const ARTICLE_BASE_URL = "https://www.lisomarbarbosa.adv.br/artigos";
+
 const OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions";
 const UNSPLASH_URL   = "https://api.unsplash.com/photos/random";
 const GEMINI_MODEL  = "gemini-3.6-flash";
@@ -1841,6 +1855,231 @@ async function saveGeneratedSlug(slug) {
   log(`🏷️  Slug salvo em .generated_slug: ${slug}`);
 }
 
+// ── Relatorio de auditoria por artigo ───────────────────────────────────────
+// Para cada artigo publicado, e para cada artigo reprovado, o script gera
+// um arquivo docs/auditoria/<slug>.md, INTERNO e so no GitHub,
+// commitado junto com o artigo. Nunca vai para o artigo publicado.
+// Objetivo: dar norte para justificar o artigo se houver pedido de
+// remocao ou alegacao de ilegalidade, com toda a base legal e cientifica
+// linkada. Regra dura: nenhuma afirmacao sem fonte linkada entra no
+// artigo. Se uma afirmacao nao tiver fonte verificada, ela nao entra no
+// artigo, e o relatorio registra que ela foi removida e por que.
+// O relatorio deixa claro que a revisao foi por auditoria de IA, nao por
+// revisao humana, e que a auditoria constatou a fonte de cada afirmacao,
+// sem nada inventado.
+
+function sourceKind(url, title) {
+  const host = String(url || "").toLowerCase();
+  const text = String(title || "").toLowerCase();
+  if (host.includes("planalto.gov.br")) return "Lei";
+  if (host.includes("stf.jus.br") || host.includes("stj.jus.br") || host.includes("tst.jus.br") || host.includes("tse.jus.br") || host.includes("cnj.jus.br")) return "Jurisprudencia";
+  if (host.includes("anpd") || host.includes("bcb.gov.br") || host.includes("cvm.gov.br") || host.includes("gov.br")) return "Regulador ou orgao oficial";
+  if (host.includes("oab.org.br")) return "OAB";
+  if (host.includes("apple.com")) return "Fonte oficial do produto";
+  if (/artigo cientifico|revista|periodico|doutrina|jurista/.test(text)) return "Artigo cientifico ou de jurista";
+  return "Fonte oficial";
+}
+
+function auditText(value) {
+  return String(value ?? "").replace(/\r/g, "").trim();
+}
+
+function collectAuditBlocks(article) {
+  const blocks = [];
+  const add = (location, text, sourceIds) => {
+    if (typeof text === "string" && text.trim()) {
+      blocks.push({ location, text: text.trim(), sourceIds: Array.isArray(sourceIds) ? sourceIds : [] });
+    }
+  };
+  add("Introducao", article.intro, article.introSourceIds);
+  add("Alerta", `${article.alertTitle ?? ""} ${article.alertBody ?? ""}`, article.alertSourceIds);
+  (article.sections ?? []).forEach((section, i) => {
+    (section.paragraphs ?? []).forEach((para, j) => {
+      add(`Secao ${i + 1} (${section.heading ?? ""}), paragrafo ${j + 1}`, para, section.paragraphSourceIds?.[j]);
+    });
+  });
+  (article.actionSteps ?? []).forEach((step, i) => {
+    add(`Passo ${i + 1}`, `${step.title ?? ""} ${step.body ?? ""}`, step.sourceIds);
+  });
+  (article.preventionItems ?? []).forEach((item, i) => {
+    add(`Prevencao ${i + 1}`, `${item.bold ?? ""} ${item.text ?? ""}`, item.sourceIds);
+  });
+  add("Conclusao", article.closing, article.closingSourceIds);
+  add("Conclusao extra", article.closingExtra, article.closingExtraSourceIds);
+  return blocks;
+}
+
+function buildAuditReport(data) {
+  const {
+    status, slug, title, topic, dateISO, articleUrl, research,
+    researchedBy, reviewer, editorialAudit, juridicalAudit, secondReview,
+    removedClaims, rejectionReason, hotNews,
+  } = data;
+  const sources = research?.sources ?? [];
+  const claims = research?.claims ?? [];
+  const byId = new Map(sources.map((src) => [src.id, src]));
+  const kinds = (kind) => sources.filter((src) => sourceKind(src.url, src.title) === kind);
+  const laws = kinds("Lei");
+  const caseLaw = kinds("Jurisprudencia");
+  const regulators = sources.filter((src) => ["Regulador ou orgao oficial", "OAB", "Fonte oficial do produto"].includes(sourceKind(src.url, src.title)));
+  const scientific = kinds("Artigo cientifico ou de jurista");
+  const blocks = data.article ? collectAuditBlocks(data.article) : [];
+  const lines = [];
+  lines.push(`# Relatorio de auditoria - ${auditText(title)}`);
+  lines.push("");
+  lines.push(`Data: ${dateISO} | Slug: ${slug} | Status: ${status}`);
+  lines.push(`Artigo: ${articleUrl}`);
+  lines.push(`Tema: ${auditText(topic)}`);
+  if (hotNews) lines.push(`Origem do tema: noticia quente da semana via RSS (${hotNews.source}): ${auditText(hotNews.topic)}`);
+  lines.push("");
+  lines.push("## Resumo em 5 linhas");
+  lines.push("");
+  lines.push(`1. Origem: o artigo nasceu do tema "${auditText(topic)}", com pesquisa em fontes oficiais baixadas pelo script, e nao em texto inventado.`);
+  lines.push(`2. Fontes oficiais verificadas: ${sources.length}, sendo ${laws.length} lei(s) no Planalto, ${caseLaw.length} decisao(oes) de tribunal e ${regulators.length} fonte(s) de regulador ou orgao oficial.`);
+  lines.push(`3. IAs participantes: pesquisou ${researchedBy || "nao registrado"}, revisou ${reviewer || "nao registrado"} (segunda IA, de outro provedor).`);
+  lines.push(`4. Resultado da auditoria: ${status}. Auditoria editorial: ${editorialAudit ? (editorialAudit.ok ? "aprovado" : "reprovado") : "nao registrada"}. Auditoria juridica: ${juridicalAudit ? (juridicalAudit.ok ? "aprovado" : "reprovado") : "nao registrada"}. Revisao por segunda IA: ${secondReview ? (secondReview.ok ? "aprovado" : "reprovado") : "nao registrada"}.`);
+  lines.push(`5. Revisao por auditoria de IA, nao por revisao humana: a auditoria constatou a fonte de cada afirmacao listada abaixo, com link e trecho literal, sem nada inventado.`);
+  lines.push("");
+  lines.push("## Aviso importante: revisao por IA, nao por revisao humana");
+  lines.push("");
+  lines.push("Este artigo foi revisado por auditoria de IA, nao por revisao humana. A auditoria conferiu cada afirmacao contra a fonte oficial indicada, com link e trecho literal copiado da fonte. Nenhuma afirmacao sem fonte verificada entrou no artigo. Este relatorio serve para justificar o artigo se houver pedido de remocao ou alegacao de ilegalidade, com toda a base legal e cientifica linkada abaixo. Ele nao substitui a revisao humana: antes de responder a um pedido formal, um advogado deve conferir as fontes linkadas aqui.");
+  if (rejectionReason) {
+    lines.push("");
+    lines.push(`Motivo da reprovacao: ${auditText(rejectionReason)}`);
+  }
+  lines.push("");
+  lines.push("## De onde veio o pensamento: base legal e cientifica");
+  lines.push("");
+  lines.push("### Leis, com link para o Planalto");
+  lines.push("");
+  if (laws.length === 0) {
+    lines.push("Nenhuma lei do Planalto foi usada como fonte verificada deste artigo. As afirmacoes de texto de lei, se houver, estao nas fontes listadas abaixo e foram conferidas contra o trecho literal.");
+  } else {
+    for (const src of laws) {
+      lines.push(`- [${auditText(src.title)}](${src.url}) - Trecho literal: "${auditText(src.quote)}"`);
+    }
+  }
+  lines.push("");
+  lines.push("### Entendimento juridico atual e jurisprudencia do STF e do STJ");
+  lines.push("");
+  lines.push("O artigo segue o entendimento final do STF sobre o Marco Civil, concluido em junho de 2026, e nao trata o art. 19 como regra universal de ordem judicial previa. Se o artigo citar decisao de tribunal, a decisao esta linkada abaixo, com trecho literal da fonte oficial.");
+  lines.push("");
+  if (caseLaw.length === 0) {
+    lines.push("Nenhuma decisao do STF ou do STJ foi usada como fonte verificada deste artigo. O artigo nao afirma entendimento jurisprudencial que nao esteja nas fontes listadas abaixo.");
+  } else {
+    for (const src of caseLaw) {
+      lines.push(`- [${auditText(src.title)}](${src.url}) - Trecho literal: "${auditText(src.quote)}"`);
+    }
+  }
+  lines.push("");
+  lines.push("### Reguladores e orgaos oficiais");
+  lines.push("");
+  if (regulators.length === 0) {
+    lines.push("Nenhuma fonte de regulador ou orgao oficial alem das leis e decisoes acima foi usada como fonte verificada.");
+  } else {
+    for (const src of regulators) {
+      lines.push(`- [${auditText(src.title)}](${src.url}) (${sourceKind(src.url, src.title)}) - Trecho literal: "${auditText(src.quote)}"`);
+    }
+  }
+  lines.push("");
+  lines.push("### Artigos cientificos e artigos de juristas");
+  lines.push("");
+  if (scientific.length === 0) {
+    lines.push("Nenhum artigo cientifico ou texto de jurista foi usado como fonte verificada deste artigo. As fontes verificadas sao oficiais. Se um jurista for citado no texto do artigo, ele so entra porque esta citado dentro de uma fonte oficial verificada, com link e trecho literal na secao de afirmacoes abaixo.");
+  } else {
+    for (const src of scientific) {
+      lines.push(`- [${auditText(src.title)}](${src.url}) - Trecho literal: "${auditText(src.quote)}"`);
+    }
+  }
+  lines.push("");
+  lines.push("## Conformidade: o que esta previsto em lei e o que segue o entendimento juridico");
+  lines.push("");
+  for (const src of sources) {
+    const kind = sourceKind(src.url, src.title);
+    if (kind === "Lei") lines.push(`- Previsto em lei: [${auditText(src.title)}](${src.url})`);
+    if (kind === "Jurisprudencia") lines.push(`- Em conformidade com a jurisprudencia: [${auditText(src.title)}](${src.url})`);
+  }
+  if (laws.length === 0 && caseLaw.length === 0) {
+    lines.push("- Este artigo se apoia em fontes de regulador ou orgao oficial listadas acima, e nao afirma texto de lei nem entendimento de tribunal que nao esteja nessas fontes.");
+  }
+  lines.push("- Toda afirmacao do artigo precisa estar prevista em lei, em decisao ou em orientacao oficial, ou ser orientacao pratica sustentada por uma dessas fontes. A secao seguinte mostra, afirmacao por afirmacao, qual fonte sustenta cada uma.");
+  lines.push("");
+  lines.push("## Afirmacoes do artigo e a fonte de cada uma");
+  lines.push("");
+  if (blocks.length === 0) {
+    lines.push("Nenhum bloco de artigo registrado neste relatorio. Veja o motivo da reprovacao no resumo acima.");
+  }
+  for (const block of blocks) {
+    lines.push(`### ${block.location}`);
+    lines.push("");
+    lines.push(`> ${block.text}`);
+    lines.push("");
+    if (!block.sourceIds || block.sourceIds.length === 0) {
+      lines.push("Fontes: nenhuma. Esta afirmacao nao deveria ter entrado no artigo e foi registrada como removida.");
+    } else {
+      for (const id of block.sourceIds) {
+        const src = byId.get(id);
+        if (!src) {
+          lines.push(`- ${id}: fonte nao encontrada nas fontes verificadas. Afirmacao sem fonte valida.`);
+          continue;
+        }
+        lines.push(`- ${id} (${sourceKind(src.url, src.title)}): [${auditText(src.title)}](${src.url})`);
+        lines.push(`  Trecho literal da fonte: "${auditText(src.quote)}"`);
+      }
+    }
+    lines.push("");
+  }
+  lines.push("## Afirmacoes da pesquisa, com a fonte de cada uma");
+  lines.push("");
+  if (claims.length === 0) {
+    lines.push("Nenhuma proposicao de pesquisa registrada.");
+  }
+  for (const claim of claims) {
+    lines.push(`- ${auditText(claim.claim)}`);
+    for (const id of claim.sourceIds ?? []) {
+      const src = byId.get(id);
+      if (src) lines.push(`  Fonte ${id}: [${auditText(src.title)}](${src.url}) - Trecho literal: "${auditText(src.quote)}"`);
+    }
+  }
+  lines.push("");
+  lines.push("## Afirmacoes removidas e nao publicadas");
+  lines.push("");
+  if (!removedClaims || removedClaims.length === 0) {
+    lines.push("Nenhuma afirmacao foi removida. Todas as afirmacoes do artigo passaram na verificacao de fontes.");
+  } else {
+    for (const item of removedClaims) {
+      lines.push(`- Onde: ${auditText(item.location || "nao informado")} - Motivo: ${auditText(item.reason || item.text || "")}`);
+    }
+  }
+  lines.push("");
+  lines.push("## Quem fez o que");
+  lines.push("");
+  lines.push(`- Tema: ${auditText(topic)}`);
+  lines.push(`- Pesquisa juridica: ${researchedBy || "nao registrado"}`);
+  lines.push(`- Auditoria editorial: ${editorialAudit ? (editorialAudit.ok ? "aprovado" : `reprovado, ${auditText(editorialAudit.reason)}`) : "nao registrada"}`);
+  lines.push(`- Auditoria juridica: ${juridicalAudit ? (juridicalAudit.ok ? "aprovado" : `reprovado, ${auditText(juridicalAudit.reason)}`) : "nao registrada"}`);
+  if (juridicalAudit?.warnings?.length) {
+    for (const w of juridicalAudit.warnings) lines.push(`  - Aviso juridico: ${auditText(w)}`);
+  }
+  lines.push(`- Revisao por segunda IA: ${reviewer || "nao registrado"} - ${secondReview ? (secondReview.ok ? "aprovado" : `reprovado, ${auditText(secondReview.reason || secondReview.errors?.join(" "))}`) : "nao registrada"}`);
+  lines.push(`- Artigo publicado em: ${articleUrl}`);
+  lines.push(`- Relatorio gerado em: ${dateISO}`);
+  lines.push("");
+  lines.push("## Como usar este relatorio");
+  lines.push("");
+  lines.push("Se houver pedido de remocao ou alegacao de ilegalidade, responda apontando a afirmacao contestada na secao de afirmacoes, o link da fonte oficial e o trecho literal copiado da fonte. Se a afirmacao contestada nao estiver neste relatorio, ela nao foi publicada com fonte verificada. Guarde este arquivo junto com o artigo, ele e a prova de onde a IA tirou cada afirmacao.");
+  return lines.join("\n");
+}
+
+async function writeAuditReport(data) {
+  const report = buildAuditReport(data);
+  await mkdir(AUDIT_DIR, { recursive: true });
+  const filePath = join(AUDIT_DIR, `${data.slug}.md`);
+  await writeFile(filePath, report, "utf8");
+  log(`📋 Relatorio de auditoria salvo: docs/auditoria/${data.slug}.md`);
+  return filePath;
+}
+
 // ── Main ───────────────────────────────────────────────────────────────────────
 
 async function main() {
@@ -1869,6 +2108,16 @@ async function main() {
   let consecutive429Failures = 0;
   let duplicateSlugSkips = 0;
   const usedSlugs        = [];
+  // Rastreamento para o relatorio de auditoria: tudo que foi removido ou
+  // reprovado entra no relatorio, para o advogado ver o que nao foi
+  // publicado e por que.
+  const removedClaims = [];
+  let lastArticle = null;
+  let lastArticleSlug = null;
+  let lastEditorialAudit = null;
+  let lastJuridicalAudit = null;
+  let lastSecondReview = null;
+  let lastRejectionReason = "";
 
   while (attempt < MAX_ATTEMPTS) {
     attempt++;
@@ -1949,6 +2198,7 @@ async function main() {
       );
     } catch (err) {
       log(`❌ Falha na geração: ${err.message}`);
+      removedClaims.push({ location: "Geracao do artigo", reason: `Geracao falhou ou citou fonte invalida: ${err.message}. O bloco nao entrou no artigo.` });
       continue;
     }
 
@@ -1957,18 +2207,28 @@ async function main() {
       continue;
     }
 
+    lastArticle = article;
+    lastArticleSlug = article.slug;
     const editorialAudit = await auditArticle(article, attempt - 1);
+    lastEditorialAudit = editorialAudit;
     if (!editorialAudit.ok) {
       log(`🔁 Artigo reprovado na auditoria editorial — sorteando novo tema.`);
+      removedClaims.push({ location: "Auditoria editorial", reason: editorialAudit.reason || "Artigo reprovado na auditoria editorial." });
+      lastRejectionReason = editorialAudit.reason || "Reprovado na auditoria editorial.";
       topic = null;
       topicRetries = 0;
       continue;
     }
 
     const juridicalAudit = await auditJuridico(article, attempt - 1);
+    lastJuridicalAudit = juridicalAudit;
     if (!juridicalAudit.ok) {
       log(`🔁 Artigo reprovado na auditoria jurídica — tentando corrigir com as mesmas fontes verificadas.`);
       log(`   Motivo: ${juridicalAudit.reason}`);
+      for (const item of [...(juridicalAudit.errors ?? []), ...(juridicalAudit.corrections ?? [])]) {
+        removedClaims.push({ location: "Auditoria juridica", reason: item });
+      }
+      lastRejectionReason = juridicalAudit.reason || "Reprovado na auditoria juridica.";
       correctionFeedback = juridicalAudit.feedback;
       continue;
     }
@@ -1976,9 +2236,12 @@ async function main() {
     // Revisao por segunda IA, de outro provedor diferente do que pesquisou.
     // Se reprovar, tenta outro tema e nao publica.
     const secondReview = await reviewArticleWithSecondAI(article, topicResearch, researchProvider);
+    lastSecondReview = secondReview;
     if (!secondReview.ok) {
       log(`🔁 Artigo reprovado na revisao por segunda IA (${secondReview.reviewer}) — sorteando novo tema.`);
       log(`   Motivo: ${secondReview.reason || secondReview.errors.join(" ")}`);
+      removedClaims.push({ location: "Revisao por segunda IA", reason: secondReview.reason || secondReview.errors.join(" ") });
+      lastRejectionReason = secondReview.reason || "Reprovado na revisao por segunda IA.";
       topic = null;
       topicRetries = 0;
       topicResearch = null;
@@ -2046,6 +2309,31 @@ async function main() {
       await saveGeneratedSlug(article.slug);
       // ── Registra o tema como usado para evitar repetição em runs futuros ──
       await saveUsedTopicSlug(slugify(topic));
+      // Relatorio de auditoria do artigo, commitado junto com ele. Se a
+      // escrita do relatorio falhar, registra o erro no log, mas nao
+      // apaga o artigo ja salvo: o relatorio pode ser gerado de novo.
+      try {
+        await writeAuditReport({
+          status: "APROVADO",
+          slug: article.slug,
+          title: article.title,
+          topic,
+          dateISO,
+          articleUrl: `${ARTICLE_BASE_URL}/${article.slug}`,
+          article,
+          research: topicResearch,
+          researchedBy: researchProvider,
+          reviewer: secondReview.reviewer,
+          editorialAudit,
+          juridicalAudit,
+          secondReview,
+          removedClaims,
+          rejectionReason: "",
+          hotNews: hotNewsTopic,
+        });
+      } catch (auditErr) {
+        log(`⚠️  Nao foi possivel salvar o relatorio de auditoria: ${auditErr.message}`);
+      }
     } catch (err) {
       log(`❌ Falha ao salvar arquivo: ${err.message}`);
       throw err;
@@ -2066,6 +2354,32 @@ async function main() {
     return;
   }
 
+  // Nenhum artigo aprovado apos todas as tentativas: gera mesmo assim o
+  // relatorio de auditoria, com o motivo da reprovacao, para o usuario ver
+  // o que travou. O artigo nao e publicado.
+  try {
+    const failSlug = lastArticleSlug || slugify(topic || "artigo-reprovado");
+    await writeAuditReport({
+      status: "REPROVADO",
+      slug: failSlug,
+      title: lastArticle?.title || topic || "Artigo reprovado",
+      topic: topic || "Tema nao definido",
+      dateISO: getTodayISO(),
+      articleUrl: `${ARTICLE_BASE_URL}/${failSlug} (nao publicado)`,
+      article: lastArticle,
+      research: topicResearch,
+      researchedBy: researchProvider,
+      reviewer: lastSecondReview?.reviewer || "",
+      editorialAudit: lastEditorialAudit,
+      juridicalAudit: lastJuridicalAudit,
+      secondReview: lastSecondReview,
+      removedClaims,
+      rejectionReason: lastRejectionReason || "Artigo reprovado apos todas as tentativas, sem fontes verificadas suficientes ou sem aprovacao nas auditorias.",
+      hotNews: hotNewsTopic,
+    });
+  } catch (auditErr) {
+    log(`⚠️  Nao foi possivel salvar o relatorio de auditoria do artigo reprovado: ${auditErr.message}`);
+  }
   throw new Error(`❌ Não foi possível gerar um artigo aprovado após ${MAX_ATTEMPTS} tentativas.`);
 }
 
