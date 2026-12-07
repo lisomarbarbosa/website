@@ -462,11 +462,8 @@ async function callGemini(messages) {
   return content;
 }
 
-async function researchLegalSources(topic) {
-  const key = process.env.GEMINI_API_KEY;
-  if (!key) throw new Error("GEMINI_API_KEY is required for grounded legal research.");
-
-  const prompt = `Pesquise fontes primárias atuais para um artigo informativo de direito brasileiro sobre: "${topic}".
+async function buildResearchPrompt(topic) {
+  return `Pesquise fontes primárias atuais para um artigo informativo de direito brasileiro sobre: "${topic}".
 
 Use a busca na web. Priorize legislação oficial, decisões/acórdãos de tribunais e atos/orientações de reguladores públicos. Não use Jusbrasil, notícias, blogs ou páginas comerciais como prova jurídica.
 
@@ -495,10 +492,58 @@ Regras obrigatórias:
 
 ${CURRENT_PLATFORM_LIABILITY_GUIDANCE}
 Se o tema abordar responsabilidade de plataformas, busque fontes oficiais que sustentem os regimes vigentes e suas exceções; não use textos anteriores à tese final como descrição da regra atual.`;
+}
 
-  // Retry com backoff exponencial so para HTTP 429 (limite de requisicoes
-  // do Gemini). Outros erros continuam falhando na hora, e a trava de
-  // seguranca continua valendo: sem fontes verificadas, nada e publicado.
+// Validação comum a todos os provedores de pesquisa. A trava de segurança
+// é a mesma em todos os caminhos: verifyLegalSources baixa cada página
+// oficial e confere se o trecho citado aparece literalmente nela. Se não
+// houver pelo menos duas fontes primárias verificadas, ou se alguma
+// afirmação não tiver fonte verificada, a pesquisa é rejeitada e nada é
+// publicado com ela.
+async function validateResearch(raw, groundingUrls, providerLabel) {
+  if (!raw) {
+    throw new Error(`${providerLabel}: pesquisa sem resposta ou sem fontes citadas.`);
+  }
+  const research = extractJson(raw);
+  if (!Array.isArray(research.sources) || !Array.isArray(research.claims)) {
+    throw new Error(`${providerLabel}: pesquisa retornou uma estrutura de evidências inválida.`);
+  }
+  if (research.sources.length < 2) {
+    throw new Error(`${providerLabel}: menos de duas fontes primárias oficiais.`);
+  }
+  const verified = await verifyLegalSources(research.sources, groundingUrls);
+  if (!verified.ok) {
+    throw new Error(
+      `${providerLabel}: verificação de fontes falhou: ${verified.errors.join(" ")}`
+    );
+  }
+  const verifiedIds = new Set(verified.sources.map((source) => source.id));
+  const unsupportedClaims = research.claims.filter(
+    (claim) =>
+      !claim ||
+      typeof claim.claim !== "string" ||
+      !claim.claim.trim() ||
+      !Array.isArray(claim.sourceIds) ||
+      claim.sourceIds.length === 0 ||
+      claim.sourceIds.some((id) => !verifiedIds.has(id))
+  );
+  if (research.claims.length === 0 || unsupportedClaims.length > 0) {
+    throw new Error(`${providerLabel}: pesquisa tem afirmações sem fontes verificadas.`);
+  }
+  if (verified.sources.length < 2) {
+    throw new Error(`${providerLabel}: menos de duas fontes primárias verificadas.`);
+  }
+  log(`🔎 ${providerLabel}: pesquisa verificou ${verified.sources.length} fontes oficiais.`);
+  return { claims: research.claims, sources: verified.sources };
+}
+
+// Pesquisa via Gemini, com busca na web (google_search). Retry com backoff
+// só para HTTP 429 e 503 (limite ou indisponibilidade). Outros erros
+// continuam falhando na hora.
+async function researchViaGemini(topic, prompt) {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) throw new Error("GEMINI_API_KEY is required for grounded legal research.");
+
   let response = null;
   let lastResearchError = null;
   for (let researchAttempt = 1; researchAttempt <= RESEARCH_MAX_RETRIES; researchAttempt++) {
@@ -522,12 +567,13 @@ Se o tema abordar responsabilidade de plataformas, busque fontes oficiais que su
     }
 
     lastResearchError = new Error(`Grounded legal research failed (HTTP ${response.status}).`);
-    if (response.status !== 429 || researchAttempt >= RESEARCH_MAX_RETRIES) {
+    const retryable = response.status === 429 || response.status === 503;
+    if (!retryable || researchAttempt >= RESEARCH_MAX_RETRIES) {
       throw lastResearchError;
     }
 
     const delayMs = RESEARCH_RETRY_DELAYS_MS[researchAttempt - 1] || 120000;
-    log(`⏳ Gemini respondeu HTTP 429 (limite de requisicoes). Tentativa ${researchAttempt}/${RESEARCH_MAX_RETRIES}. Aguardando ${delayMs / 1000}s antes de tentar de novo...`);
+    log(`⏳ Gemini respondeu HTTP ${response.status} (limite de requisicoes). Tentativa ${researchAttempt}/${RESEARCH_MAX_RETRIES}. Aguardando ${delayMs / 1000}s antes de tentar de novo...`);
     await sleep(delayMs);
     response = null;
   }
@@ -551,34 +597,129 @@ Se o tema abordar responsabilidade de plataformas, busque fontes oficiais que su
     throw new Error("Grounded search returned no answer or no cited web sources.");
   }
 
-  const research = extractJson(raw);
-  if (!Array.isArray(research.sources) || !Array.isArray(research.claims)) {
-    throw new Error("Grounded research returned an invalid evidence structure.");
+  return validateResearch(raw, groundingUrls, "Gemini");
+}
+
+// Pesquisa via OpenRouter, um modelo por vez, na ordem da lista MODELS.
+// O OpenRouter não devolve grounding de busca na web como o Gemini, então
+// as URLs citadas pelo modelo são usadas como lista de grounding, e a
+// verificação continua igual: verifyLegalSources baixa cada página oficial
+// e confere o trecho literal. Fonte inventada, com URL que não existe ou
+// trecho que não está na página, é rejeitada aqui, como no Gemini.
+async function researchViaOpenRouter(topic, prompt) {
+  const errors = [];
+  for (let modelIndex = 0; modelIndex < MODELS.length; modelIndex++) {
+    const model = MODELS[modelIndex];
+    log(`🔍 Pesquisa via OpenRouter, modelo ${modelIndex + 1}/${MODELS.length}: ${model}`);
+    try {
+      const raw = await callOpenRouter(
+        [{ role: "user", content: prompt }],
+        modelIndex
+      );
+      if (!raw || !raw.trim()) {
+        throw new Error("Resposta vazia do modelo.");
+      }
+      let parsed;
+      try {
+        parsed = extractJson(raw);
+      } catch (parseErr) {
+        throw new Error(`JSON inválido do modelo: ${parseErr.message}`);
+      }
+      if (!Array.isArray(parsed.sources) || parsed.sources.length === 0) {
+        throw new Error("Modelo não retornou fontes primárias.");
+      }
+      const groundingUrls = parsed.sources
+        .map((source) => source?.url)
+        .filter((url) => typeof url === "string");
+      if (groundingUrls.length < 2) {
+        throw new Error("Menos de duas URLs de fontes primárias.");
+      }
+      return await validateResearch(raw, groundingUrls, `OpenRouter (${model})`);
+    } catch (err) {
+      log(`⚠️  Pesquisa via OpenRouter (${model}) falhou: ${err.message}`);
+      errors.push(`${model}: ${err.message}`);
+    }
+  }
+  throw new Error(`OpenRouter: todos os ${MODELS.length} modelos falharam. ${errors.join(" | ")}`);
+}
+
+// Pesquisa via Groq, um modelo por vez, na ordem da lista GROQ_MODELS.
+// Mesma regra do OpenRouter: sem grounding de busca na web, as URLs
+// citadas são checadas por verifyLegalSources, que baixa a página oficial
+// e confere o trecho literal. Sem duas fontes verificadas, não vale.
+async function researchViaGroq(topic, prompt) {
+  const errors = [];
+  for (let modelIndex = 0; modelIndex < GROQ_MODELS.length; modelIndex++) {
+    const model = GROQ_MODELS[modelIndex];
+    log(`🔍 Pesquisa via Groq, modelo ${modelIndex + 1}/${GROQ_MODELS.length}: ${model}`);
+    try {
+      const raw = await callGroq(
+        [{ role: "user", content: prompt }],
+        modelIndex
+      );
+      if (!raw || !raw.trim()) {
+        throw new Error("Resposta vazia do modelo.");
+      }
+      let parsed;
+      try {
+        parsed = extractJson(raw);
+      } catch (parseErr) {
+        throw new Error(`JSON inválido do modelo: ${parseErr.message}`);
+      }
+      if (!Array.isArray(parsed.sources) || parsed.sources.length === 0) {
+        throw new Error("Modelo não retornou fontes primárias.");
+      }
+      const groundingUrls = parsed.sources
+        .map((source) => source?.url)
+        .filter((url) => typeof url === "string");
+      if (groundingUrls.length < 2) {
+        throw new Error("Menos de duas URLs de fontes primárias.");
+      }
+      return await validateResearch(raw, groundingUrls, `Groq (${model})`);
+    } catch (err) {
+      log(`⚠️  Pesquisa via Groq (${model}) falhou: ${err.message}`);
+      errors.push(`${model}: ${err.message}`);
+    }
+  }
+  throw new Error(`Groq: todos os ${GROQ_MODELS.length} modelos falharam. ${errors.join(" | ")}`);
+}
+
+async function researchLegalSources(topic) {
+  const prompt = await buildResearchPrompt(topic);
+  const errors = [];
+
+  // Ordem do fallback: Gemini primeiro, com o retry que já existe para
+  // 429 e 503. Se o Gemini falhar, tenta OpenRouter, depois Groq. Só
+  // depois de esgotar os três provedores a pesquisa pode falhar, e a
+  // trava de segurança continua valendo: sem fontes oficiais verificadas,
+  // nada é publicado.
+  try {
+    log(`🔍 Pesquisa jurídica via Gemini para: "${topic}"`);
+    return await researchViaGemini(topic, prompt);
+  } catch (geminiErr) {
+    log(`⚠️  Pesquisa via Gemini falhou: ${geminiErr.message} — tentando OpenRouter.`);
+    errors.push(`Gemini: ${geminiErr.message}`);
   }
 
-  const verified = await verifyLegalSources(research.sources, groundingUrls);
-  if (!verified.ok) {
-    throw new Error(
-      `Source verification failed: ${verified.errors.join(" ")}`
-    );
+  try {
+    log(`🔍 Pesquisa jurídica via OpenRouter para: "${topic}"`);
+    return await researchViaOpenRouter(topic, prompt);
+  } catch (openRouterErr) {
+    log(`⚠️  Pesquisa via OpenRouter falhou: ${openRouterErr.message} — tentando Groq.`);
+    errors.push(`OpenRouter: ${openRouterErr.message}`);
   }
 
-  const verifiedIds = new Set(verified.sources.map((source) => source.id));
-  const unsupportedClaims = research.claims.filter(
-    (claim) =>
-      !claim ||
-      typeof claim.claim !== "string" ||
-      !claim.claim.trim() ||
-      !Array.isArray(claim.sourceIds) ||
-      claim.sourceIds.length === 0 ||
-      claim.sourceIds.some((id) => !verifiedIds.has(id))
+  try {
+    log(`🔍 Pesquisa jurídica via Groq para: "${topic}"`);
+    return await researchViaGroq(topic, prompt);
+  } catch (groqErr) {
+    log(`⚠️  Pesquisa via Groq falhou: ${groqErr.message}`);
+    errors.push(`Groq: ${groqErr.message}`);
+  }
+
+  throw new Error(
+    `Publication blocked: legal sources could not be verified. Pesquisa falhou nos três provedores. ${errors.join(" | ")}`
   );
-  if (research.claims.length === 0 || unsupportedClaims.length > 0) {
-    throw new Error("Grounded research contains claims without verified sources.");
-  }
-
-  log(`🔎 Grounded research verified ${verified.sources.length} official sources.`);
-  return { claims: research.claims, sources: verified.sources };
 }
 
 // ── callAI: OpenRouter → Groq → Gemini ────────────────────────────────────────
