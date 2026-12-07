@@ -25,7 +25,16 @@ const GEMINI_MODEL  = "gemini-3.6-flash";
 const GEMINI_URL    = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`;
 const GROQ_URL       = "https://api.groq.com/openai/v1/chat/completions";
 
-const MAX_ATTEMPTS = 5;
+const MAX_ATTEMPTS = 8;
+
+// Retry da pesquisa juridica quando o Gemini responde HTTP 429
+// (limite de requisicoes). Espera 30s, depois 60s, depois 120s.
+// Depois da ultima tentativa, a trava de seguranca continua valendo:
+// sem fontes verificadas, nada e publicado.
+const RESEARCH_MAX_RETRIES = 3;
+const RESEARCH_RETRY_DELAYS_MS = [30000, 60000, 120000];
+const MAX_DUPLICATE_SLUG_SKIPS = 10;
+const MAX_CONSECUTIVE_429_FAILURES = 2;
 
 // ── Pool de modelos OpenRouter (slugs free válidos em ago/2026) ────────────────
 const MODELS = [
@@ -111,10 +120,44 @@ const TOPICS = [
   "Contratos de software e licenças de uso",
 ];
 
+// ── Temas em alta, dezembro de 2026 ──────────────────────────────────────────
+// Tentados ANTES dos temas genericos de TOPICS. Cada angulo foi conferido
+// em noticias de dez 2026 e nenhum slug coincide com os 45 temas de TOPICS
+// nem com os 177 artigos ja publicados em src/content/blog.
+// Fontes: STJ 30 nov 2026 (falso juiz e falsa audiencia), Apple iOS 27.2
+// (verificacao de idade por selfie e ECA Digital), ANPD e ByteDance
+// nov 2026 (TikTok e dados de adolescentes), ANPD e Parana 03 dez 2026
+// (biometria facial em escolas), Estapar 01 dez 2026 (vazamento com CVV),
+// Justica e Discord 03 dez 2026 (lives so para maiores de 18 anos),
+// OAB e Jornal Nacional 28 nov 2026 (falso advogado com voz clonada),
+// Pix e MED (prazo de 80 dias), IA em peticoes (2026).
+const TRENDING_TOPICS = [
+  "Golpe do falso juiz e da falsa audiência por WhatsApp",
+  "Verificação de idade por selfie no iPhone e ECA Digital",
+  "ANPD multa ByteDance e dados de adolescentes no TikTok",
+  "Biometria facial em escolas públicas do Paraná e LGPD",
+  "Vazamento de dados da Estapar e cartões com CVV em base legada",
+  "Discord e transmissões ao vivo só para maiores de 18 anos",
+  "Golpe do falso advogado com voz clonada por inteligência artificial",
+  "MED do Pix e prazo de 80 dias para tentar recuperar o dinheiro do golpe",
+  "Uso de inteligência artificial em petições e multas por informações inventadas",
+  "Como saber se um aviso de vazamento de dados é verdadeiro ou boato",
+  "Conta do Instagram hackeada e como recuperar o acesso",
+  "Golpe da falsa central de atendimento do banco por telefone e WhatsApp",
+  "Vazamento de dados e o que fazer nas primeiras 24 horas",
+  "LGPD para pequenas empresas e os primeiros passos de adequação",
+  "Deepfake com imagem de familiar pedindo Pix e responsabilidade",
+  "Golpe do falso advogado e o que a Justiça nunca pede por WhatsApp",
+];
+
 // ── Utilitários ────────────────────────────────────────────────────────────────
 
 function log(message) {
   console.log(message);
+}
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
 function normalizeText(text) {
@@ -230,7 +273,7 @@ function shuffleArray(arr) {
 //     cobrindo casos onde o título gerado expande o tema (ex: tema
 //     "calúnia e injúria..." → post "calúnia-e-injuria-...-guia-pratico").
 //
-async function chooseTopic(usedTopicSlugsSession = []) {
+async function chooseTopic(usedTopicSlugsSession = [], topicsPool = TOPICS) {
   if (process.env.CUSTOM_TOPIC && process.env.CUSTOM_TOPIC.trim()) {
     return process.env.CUSTOM_TOPIC.trim();
   }
@@ -239,7 +282,7 @@ async function chooseTopic(usedTopicSlugsSession = []) {
   const persistedTopicSlugs = await loadUsedTopicSlugs();     // .used_topics (cross-run)
   const allUsedTopicSlugs   = [...new Set([...persistedTopicSlugs, ...usedTopicSlugsSession])];
 
-  const available = TOPICS.filter(t => {
+  const available = topicsPool.filter(t => {
     const topicSlug = slugify(t);
 
     // 1. O tema foi explicitamente marcado como usado (cross-run ou sessão atual)
@@ -260,12 +303,33 @@ async function chooseTopic(usedTopicSlugsSession = []) {
     return true;
   });
 
-  const pool = available.length > 0 ? available : TOPICS;
-  const shuffled = shuffleArray(pool);
-  log(`🎲 Pool de temas disponíveis: ${pool.length} (${TOPICS.length - pool.length} filtrados)`);
+  // Correcao dez 2026: o codigo antigo voltava para a lista inteira quando
+  // nenhum tema estava disponivel (available.length === 0). Com 177 artigos
+  // publicados, todos os 45 temas genericos ja estavam cobertos, entao o
+  // script sorteava tema repetido, gastava as 5 tentativas com slug ja
+  // existente e falhava. Agora, pool esgotado retorna null em vez de
+  // fingir que ha temas novos, e quem chama decide o que fazer.
+  if (available.length === 0) {
+    log(`🎲 Pool esgotado: todos os ${topicsPool.length} temas ja foram publicados (${topicsPool.length} filtrados).`);
+    return null;
+  }
+  const shuffled = shuffleArray(available);
+  log(`🎲 Pool de temas disponíveis: ${available.length} (${topicsPool.length - available.length} filtrados)`);
   const chosen = shuffled[0];
   log(`🎯 Tema sorteado: ${chosen}`);
   return chosen;
+}
+
+// Tenta primeiro os temas em alta, depois os temas genericos.
+// Retorna null quando os dois pools estao esgotados.
+async function chooseNextTopic(usedTopicSlugsSession = []) {
+  const trending = await chooseTopic(usedTopicSlugsSession, TRENDING_TOPICS);
+  if (trending) {
+    log(`🔥 Tema em alta escolhido antes dos temas genericos.`);
+    return trending;
+  }
+  log(`ℹ️  Nenhum tema em alta disponivel, tentando os temas genericos.`);
+  return chooseTopic(usedTopicSlugsSession, TOPICS);
 }
 
 // ── Extração de JSON ───────────────────────────────────────────────────────────
@@ -432,19 +496,44 @@ Regras obrigatórias:
 ${CURRENT_PLATFORM_LIABILITY_GUIDANCE}
 Se o tema abordar responsabilidade de plataformas, busque fontes oficiais que sustentem os regimes vigentes e suas exceções; não use textos anteriores à tese final como descrição da regra atual.`;
 
-  const response = await fetch(`${GEMINI_URL}?key=${key}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    signal: AbortSignal.timeout(60000),
-    body: JSON.stringify({
-      contents: [{ role: "user", parts: [{ text: prompt }] }],
-      tools: [{ google_search: {} }],
-      generationConfig: { maxOutputTokens: 8192, temperature: 0.1 },
-    }),
-  });
+  // Retry com backoff exponencial so para HTTP 429 (limite de requisicoes
+  // do Gemini). Outros erros continuam falhando na hora, e a trava de
+  // seguranca continua valendo: sem fontes verificadas, nada e publicado.
+  let response = null;
+  let lastResearchError = null;
+  for (let researchAttempt = 1; researchAttempt <= RESEARCH_MAX_RETRIES; researchAttempt++) {
+    try {
+      response = await fetch(`${GEMINI_URL}?key=${key}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        signal: AbortSignal.timeout(60000),
+        body: JSON.stringify({
+          contents: [{ role: "user", parts: [{ text: prompt }] }],
+          tools: [{ google_search: {} }],
+          generationConfig: { maxOutputTokens: 8192, temperature: 0.1 },
+        }),
+      });
+    } catch (fetchErr) {
+      throw new Error(`Grounded legal research failed (${fetchErr.message}).`);
+    }
 
-  if (!response.ok) {
-    throw new Error(`Grounded legal research failed (HTTP ${response.status}).`);
+    if (response.ok) {
+      break;
+    }
+
+    lastResearchError = new Error(`Grounded legal research failed (HTTP ${response.status}).`);
+    if (response.status !== 429 || researchAttempt >= RESEARCH_MAX_RETRIES) {
+      throw lastResearchError;
+    }
+
+    const delayMs = RESEARCH_RETRY_DELAYS_MS[researchAttempt - 1] || 120000;
+    log(`⏳ Gemini respondeu HTTP 429 (limite de requisicoes). Tentativa ${researchAttempt}/${RESEARCH_MAX_RETRIES}. Aguardando ${delayMs / 1000}s antes de tentar de novo...`);
+    await sleep(delayMs);
+    response = null;
+  }
+
+  if (!response || !response.ok) {
+    throw lastResearchError || new Error("Grounded legal research failed (sem resposta do Gemini).");
   }
 
   const result = await response.json();
@@ -1002,6 +1091,8 @@ async function main() {
   let topicRetries       = 0;
   let topicResearch      = null;
   let correctionFeedback = "";
+  let consecutive429Failures = 0;
+  let duplicateSlugSkips = 0;
   const usedSlugs        = [];
 
   while (attempt < MAX_ATTEMPTS) {
@@ -1012,7 +1103,10 @@ async function main() {
     const reinforced   = topic !== null && topicRetries > 0 && !needNewTopic;
 
     if (needNewTopic) {
-      topic = await chooseTopic(usedSlugs);
+      topic = await chooseNextTopic(usedSlugs);
+      if (!topic) {
+        throw new Error("Pool de temas esgotado: todos os temas em alta e os 45 temas genericos ja foram publicados. Adicione temas novos em TRENDING_TOPICS ou TOPICS antes de rodar novamente.");
+      }
       const candidateSlug = slugify(topic);
       usedSlugs.push(candidateSlug);
       topicRetries = 0;
@@ -1021,8 +1115,16 @@ async function main() {
 
       const existingFiles = await getPublishedSlugs();
       if (existingFiles.includes(candidateSlug)) {
-        log(`⏩ Slug "${candidateSlug}" já existe — pulando.`);
+        // Slug repetido nao deve gastar uma das tentativas de geracao:
+        // volta o contador e tenta outro tema, com limite para nao rodar
+        // para sempre se o pool estiver esgotado.
+        duplicateSlugSkips++;
+        log(`⏩ Slug "${candidateSlug}" já existe, pulando (pulo ${duplicateSlugSkips}/${MAX_DUPLICATE_SLUG_SKIPS}, sem gastar tentativa).`);
         topic = null;
+        attempt--;
+        if (duplicateSlugSkips > MAX_DUPLICATE_SLUG_SKIPS) {
+          throw new Error("Muitos slugs repetidos seguidos. O pool de temas parece esgotado. Adicione temas novos em TRENDING_TOPICS ou TOPICS.");
+        }
         continue;
       }
     } else {
@@ -1034,7 +1136,26 @@ async function main() {
     if (!topicResearch) {
       try {
         topicResearch = await researchLegalSources(topic);
+        consecutive429Failures = 0;
       } catch (err) {
+        // HTTP 429 depois do backoff interno: nao aborta a execucao inteira
+        // na primeira falha. Tenta outro tema enquanto houver tentativa.
+        // Se dois temas seguidos falharem por 429, a cota provavelmente
+        // esgotou de verdade, entao para com mensagem clara em vez de
+        // queimar a cota tentando sem parar. Outros erros continuam
+        // bloqueando a publicacao, como antes: sem fontes verificadas,
+        // nada e publicado.
+        if (err.message.includes("429")) {
+          consecutive429Failures++;
+          log(`⚠️  Pesquisa juridica do tema "${topic}" falhou por HTTP 429 mesmo apos o retry (${consecutive429Failures}/${MAX_CONSECUTIVE_429_FAILURES} falhas seguidas). Tentando outro tema.`);
+          topic = null;
+          topicRetries = 0;
+          topicResearch = null;
+          if (consecutive429Failures >= MAX_CONSECUTIVE_429_FAILURES) {
+            throw new Error(`Publication blocked: legal sources could not be verified. Grounded legal research failed (HTTP 429) em ${consecutive429Failures} temas seguidos. A cota do Gemini provavelmente esgotou. Aguarde a cota resetar e rode novamente.`);
+          }
+          continue;
+        }
         throw new Error(`Publication blocked: legal sources could not be verified. ${err.message}`);
       }
     }
