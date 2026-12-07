@@ -36,16 +36,22 @@ const RESEARCH_RETRY_DELAYS_MS = [30000, 60000, 120000];
 const MAX_DUPLICATE_SLUG_SKIPS = 10;
 const MAX_CONSECUTIVE_429_FAILURES = 2;
 
-// ── Pool de modelos OpenRouter (slugs free válidos em ago/2026) ────────────────
+// ── Pool de modelos OpenRouter (slugs free validos em dez/2026) ────────────────
+// A lista de ago/2026 tinha 5 modelos que nao existem mais de graca (404 na
+// run 276). O roteador openrouter/free fica em primeiro: ele escolhe sozinho
+// um modelo gratuito disponivel, sem depender da lista fixa.
 const MODELS = [
+  "openrouter/free",
   "nvidia/nemotron-3-ultra-550b-a55b:free",
-  "nvidia/nemotron-3-super-120b-a12b:free",
+  "nvidia/nemotron-3.5-super-vl:free",
+  "nvidia/nemotron-3.5-lightning:free",
   "google/gemma-4-31b-it:free",
   "google/gemma-4-26b-a4b-it:free",
-  "moonshotai/kimi-k2.6:free",
-  "inclusionai/ling-3.0-flash:free",
-  "meta-llama/llama-4-scout:free",
-  "mistralai/mistral-nemo:free",
+  "baidu/ernie-5.5-flash-preview:free",
+  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "particle-ai/particle-1:free",
+  "liquid/lfm-3-1.7b:free",
+  "recursive/flint-v1.1:free",
 ];
 
 // ── Pool de modelos Groq (fallback 1) ─────────────────────────────────────────
@@ -199,6 +205,23 @@ function getToday() {
 
 function getTodayISO() {
   return new Date().toISOString().slice(0, 10);
+}
+
+// ── Um artigo por dia ────────────────────────────────────────────────────────
+// Meta: pelo menos 1 artigo por dia, com ate 3 tentativas por dia. Se ja
+// existe um artigo com a data de hoje em src/data/blog.ts, nao ha nada para
+// fazer: sai com sucesso ANTES de qualquer chamada de IA, para nao gastar
+// cota do Gemini, da OpenRouter ou do Groq a toa. A data usada aqui e a
+// mesma que o artigo recebe ao ser salvo (getTodayISO, UTC), e a mesma que
+// o workflow confere em src/data/blog.ts.
+async function hasArticlePublishedToday() {
+  try {
+    const content = await readFile(BLOG_DATA_FILE, "utf8");
+    const todayISO = getTodayISO();
+    return content.includes(`date: '${todayISO}'`) || content.includes(`date: "${todayISO}"`);
+  } catch (_) {
+    return false;
+  }
 }
 
 // FIX 2: escapa também quebras de linha (\n e \r) para evitar strings
@@ -1225,6 +1248,14 @@ async function saveGeneratedSlug(slug) {
 // ── Main ───────────────────────────────────────────────────────────────────────
 
 async function main() {
+  // Se o artigo de hoje ja foi publicado por uma tentativa anterior, para
+  // aqui com sucesso e sem gastar cota de IA. As outras tentativas do dia
+  // (08h, 14h e 20h UTC) fazem a mesma checagem e tambem param.
+  if (await hasArticlePublishedToday()) {
+    log(`✅ Já existe um artigo publicado hoje (${getTodayISO()}). Nada para fazer, saindo sem gastar cota de IA.`);
+    return;
+  }
+
   log("🚀 Iniciando geração de artigo...");
 
   let attempt            = 0;
