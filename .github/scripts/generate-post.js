@@ -26,6 +26,15 @@ const UNSPLASH_URL   = "https://api.unsplash.com/photos/random";
 const GEMINI_MODEL  = "gemini-3.6-flash";
 const GEMINI_URL    = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`;
 const GROQ_URL       = "https://api.groq.com/openai/v1/chat/completions";
+// Pollinations: quarto provedor, gratuito e SEM chave. Endpoint compativel
+// com OpenAI em https://text.pollinations.ai/openai, modelo "openai"
+// (GPT-OSS 20B). Limite gratis: uma requisicao por vez, com pelo menos 45s
+// entre elas por IP; alem disso devolve 402 com Retry-After. E esforco
+// maximo, sem garantia de disponibilidade: serve como ultimo recurso, nao
+// como provedor principal.
+const POLLINATIONS_URL   = "https://text.pollinations.ai/openai";
+const POLLINATIONS_MODEL = "openai";
+const POLLINATIONS_MIN_GAP_MS = 45000;
 
 const MAX_ATTEMPTS = 8;
 
@@ -275,6 +284,97 @@ const GENERIC_SOURCES = [
   "https://www.gov.br/anpd/pt-br",
 ];
 
+// ── Noticias quentes via RSS ───────────────────────────────────────────────────
+// Antes de escolher o tema, o script busca noticias recentes de Direito
+// Digital nos feeds RSS abaixo e transforma o tema mais quente da semana em
+// artigo, com prioridade sobre os temas em alta e os genericos. Cada feed
+// que falhar e descartado com log e nao trava a rodada: se nenhum feed
+// responder, o script segue com TRENDING_TOPICS como antes. O titulo da
+// noticia vira o tema, e a pesquisa usa as fontes genericas oficiais, porque
+// a noticia em si nunca e fonte verificada: a trava de 2 fontes oficiais
+// continua valendo.
+const HOT_NEWS_FEEDS = [
+  { name: "ANPD",     url: "https://www.gov.br/anpd/RSS" },
+  { name: "Migalhas", url: "https://www.migalhas.com.br/rss/rss.xml" },
+  { name: "TecMundo", url: "https://www.tecmundo.com.br/rss" },
+];
+
+const HOT_KEYWORDS = [
+  "anpd", "lgpd", "vazamento", "golpe", "pix", "multa", "stj", "stf",
+  "dados", "hackeada", "hackeado", "roubo", "fraude", " deepfake",
+  "biometria", "tiktok", "instagram", "whatsapp", "sentenca", "decisao",
+  "regulament", "fiscaliz", "cripto", "ransomware", "extorsao",
+];
+
+function decodeRssText(value) {
+  return String(value ?? "")
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function scoreHotNews(title) {
+  const lower = normalizeText(title).toLowerCase();
+  let score = 0;
+  for (const keyword of HOT_KEYWORDS) {
+    if (lower.includes(keyword.trim())) score++;
+  }
+  return score;
+}
+
+async function fetchHotNews() {
+  let best = null;
+  for (const feed of HOT_NEWS_FEEDS) {
+    try {
+      const res = await fetch(feed.url, {
+        signal: AbortSignal.timeout(15000),
+        headers: { "User-Agent": "LisomarLegalSourceVerifier/1.0" },
+      });
+      if (!res.ok) {
+        log(`⚠️  Feed RSS fora do ar (HTTP ${res.status}): ${feed.name}`);
+        continue;
+      }
+      const xml = await res.text();
+      const items = [...xml.matchAll(/<item[\s>][\s\S]*?<\/item>/gi)];
+      if (items.length === 0) {
+        log(`⚠️  Feed RSS sem itens: ${feed.name}`);
+        continue;
+      }
+      log(`📰 Feed RSS lido: ${feed.name} (${items.length} noticias).`);
+      for (const item of items.slice(0, 20)) {
+        const titleMatch = item[0].match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+        const linkMatch = item[0].match(/<link[^>]*>([\s\S]*?)<\/link>/i);
+        const title = titleMatch ? decodeRssText(titleMatch[1]).replace(/<[^>]+>/g, "").trim() : "";
+        if (title.length < 20 || title.length > 200) continue;
+        const score = scoreHotNews(title);
+        if (score === 0) continue;
+        if (!best || score > best.score) {
+          best = { topic: title, url: linkMatch ? decodeRssText(linkMatch[1]) : "", source: feed.name, score };
+        }
+      }
+    } catch (err) {
+      log(`⚠️  Nao foi possivel ler o feed RSS ${feed.name}: ${err.message}`);
+    }
+  }
+  if (best) {
+    log(`🔥 Noticia mais quente da semana (${best.source}, ${best.score} palavras-chave): "${best.topic}"`);
+    return best;
+  }
+  log("ℹ️  Nenhuma noticia quente encontrada nos feeds RSS, usando temas em alta.");
+  return null;
+}
+
+// Tema quente da rodada, buscado uma vez no inicio do main(). E tentado uma
+// unica vez: se a pesquisa dele falhar, o proximo tema vem de TRENDING_TOPICS.
+let hotNewsTopic = null;
+let hotNewsTried = false;
+
 // ── Utilitários ────────────────────────────────────────────────────────────────
 
 function log(message) {
@@ -462,9 +562,21 @@ async function chooseTopic(usedTopicSlugsSession = [], topicsPool = TOPICS) {
   return chosen;
 }
 
-// Tenta primeiro os temas em alta, depois os temas genericos.
-// Retorna null quando os dois pools estao esgotados.
+// Tenta primeiro a noticia mais quente da semana (RSS), uma unica vez por
+// rodada, depois os temas em alta, depois os temas genericos. Retorna null
+// quando os dois pools estao esgotados.
 async function chooseNextTopic(usedTopicSlugsSession = []) {
+  if (hotNewsTopic && !hotNewsTried) {
+    hotNewsTried = true;
+    const slug = slugify(hotNewsTopic.topic);
+    const alreadyUsed = usedTopicSlugsSession.includes(slug);
+    const alreadyPublished = (await getPublishedSlugs()).includes(slug);
+    if (!alreadyUsed && !alreadyPublished) {
+      log(`🔥 Tema quente da semana (RSS, ${hotNewsTopic.source}): "${hotNewsTopic.topic}"`);
+      return hotNewsTopic.topic;
+    }
+    log(`ℹ️  Noticia quente ja publicada ou ja usada, seguindo para os temas em alta.`);
+  }
   const trending = await chooseTopic(usedTopicSlugsSession, TRENDING_TOPICS);
   if (trending) {
     log(`🔥 Tema em alta escolhido antes dos temas genericos.`);
@@ -561,6 +673,48 @@ async function callGroq(messages, modelIndex = 0) {
   const content = data?.choices?.[0]?.message?.content;
   if (!content) throw new Error("Resposta vazia do Groq.");
   return content;
+}
+
+// ── Pollinations (quarto provedor, ultimo recurso) ─────────────────────────────
+// Gratuito e sem chave. Respeita o limite de 45s entre requisicoes por IP:
+// guarda o horario da ultima chamada e espera o que faltar. Se devolver
+// 402 ou 429, espera o Retry-After do cabecalho, ou 60s, e tenta uma vez.
+let lastPollinationsCallAt = 0;
+
+async function callPollinations(messages) {
+  const key = process.env.POLLINATIONS_API_KEY;
+  const waitMs = POLLINATIONS_MIN_GAP_MS - (Date.now() - lastPollinationsCallAt);
+  if (waitMs > 0) {
+    log(`⏳ Pollinations: aguardando ${Math.ceil(waitMs / 1000)}s para respeitar o limite gratuito de 45s entre requisicoes...`);
+    await sleep(waitMs);
+  }
+  log(`🟢 Pollinations · modelo: ${POLLINATIONS_MODEL} (sem chave, ultimo recurso)`);
+  const headers = { "Content-Type": "application/json" };
+  if (key) headers.Authorization = `Bearer ${key}`;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    lastPollinationsCallAt = Date.now();
+    const res = await fetch(POLLINATIONS_URL, {
+      method: "POST",
+      headers,
+      body: JSON.stringify({ model: POLLINATIONS_MODEL, messages, max_tokens: 8192, temperature: 0.7 }),
+    });
+    if (res.ok) {
+      const data = await res.json();
+      const content = data?.choices?.[0]?.message?.content;
+      if (!content) throw new Error("Resposta vazia do Pollinations.");
+      return content;
+    }
+    const body = await res.text();
+    if ((res.status === 402 || res.status === 429) && attempt === 1) {
+      const retryAfter = Number(res.headers.get("retry-after") || 60);
+      const delayMs = Math.min(Math.max(retryAfter, 1) * 1000, 120000);
+      log(`⏳ Pollinations respondeu HTTP ${res.status} (limite gratuito). Aguardando ${Math.ceil(delayMs / 1000)}s e tentando de novo...`);
+      await sleep(delayMs);
+      continue;
+    }
+    throw new Error(`Pollinations HTTP ${res.status}: ${body.slice(0, 300)}`);
+  }
+  throw new Error("Pollinations: sem resposta apos 2 tentativas.");
 }
 
 // ── Gemini API (fallback 2) ────────────────────────────────────────────────────
@@ -989,6 +1143,10 @@ async function researchFromFetchedSources(topic) {
       const raw = await callGemini(messages);
       return { raw, label: "Gemini" };
     }},
+    { name: "Pollinations", call: async (messages) => {
+      const raw = await callPollinations(messages);
+      return { raw, label: "Pollinations" };
+    }},
   ];
 
   const errors = [];
@@ -1028,7 +1186,7 @@ async function researchFromFetchedSources(topic) {
       errors.push(`${provider.name}: ${err.message}`);
     }
   }
-  throw new Error(`Pesquisa com fontes baixadas falhou nos tres provedores. ${errors.join(" | ")}`);
+  throw new Error(`Pesquisa com fontes baixadas falhou nos quatro provedores. ${errors.join(" | ")}`);
 }
 
 // ── Revisao por segunda IA, de outro provedor ─────────────────────────────────
@@ -1040,6 +1198,7 @@ async function researchFromFetchedSources(topic) {
 async function callWithProvider(provider, messages, modelIndex = 0) {
   if (provider === "groq") return callGroq(messages, modelIndex);
   if (provider === "gemini") return callGemini(messages);
+  if (provider === "pollinations") return callPollinations(messages);
   return callOpenRouter(messages, modelIndex);
 }
 
@@ -1047,6 +1206,7 @@ function pickReviewProvider(researchedBy) {
   const by = String(researchedBy || "").toLowerCase();
   if (by.includes("groq")) return "openrouter";
   if (by.includes("gemini")) return "openrouter";
+  if (by.includes("pollinations")) return "openrouter";
   return "groq";
 }
 
@@ -1094,32 +1254,54 @@ ${JSON.stringify({ article, research }, null, 2)}`;
   return { ok: false, errors: [`Revisao por segunda IA indisponivel: ${lastErr ? lastErr.message : "sem resposta"}`], reason: "Second-AI review did not complete.", reviewer: reviewProvider };
 }
 
+// Pesquisa via Pollinations, sem chave. Mesma regra dos outros provedores
+// sem busca: as URLs citadas sao checadas por verifyLegalSources, que baixa
+// a pagina oficial e confere o trecho literal. Sem duas fontes verificadas,
+// nao vale. E o ultimo recurso, porque e lento (45s entre chamadas) e sem
+// garantia de disponibilidade.
+async function researchViaPollinations(topic, prompt) {
+  try {
+    const raw = await callPollinations([{ role: "user", content: prompt }]);
+    if (!raw || !raw.trim()) throw new Error("Resposta vazia do modelo.");
+    const parsed = extractJson(raw);
+    if (!Array.isArray(parsed.sources) || parsed.sources.length === 0) {
+      throw new Error("Modelo não retornou fontes primárias.");
+    }
+    const groundingUrls = parsed.sources.map((source) => source?.url).filter((url) => typeof url === "string");
+    if (groundingUrls.length < 2) throw new Error("Menos de duas URLs de fontes primárias.");
+    return await validateResearch(raw, groundingUrls, "Pollinations");
+  } catch (err) {
+    throw new Error(`Pollinations: ${err.message}`);
+  }
+}
+
 async function researchLegalSources(topic) {
   const errors = [];
 
-  // Ordem nova: primeiro o caminho de fontes baixadas, que nao depende da
-  // busca do Gemini nem de o modelo inventar URL e trecho. O script baixa
-  // as paginas oficiais do tema e entrega o texto para a IA, na ordem
-  // OpenRouter, Groq e Gemini. Se esse caminho falhar, tenta os caminhos
-  // antigos, na ordem Gemini com google_search, OpenRouter e Groq. So
-  // depois de esgotar todos os caminhos a pesquisa pode falhar, e a trava
-  // de seguranca continua valendo: sem pelo menos duas fontes oficiais
+  // Ordem: o Gemini CONTINUA como primeira opcao, com a busca na web
+  // (google_search) e o retry que ja existe para 429 e 503. Ele nao sai de
+  // cena e nao foi para o fim da fila. O que muda e que, se ele falhar, outro
+  // funciona: o caminho de fontes baixadas (OpenRouter, Groq, Gemini e
+  // Pollinations sobre o texto oficial ja baixado), depois OpenRouter e
+  // Groq no caminho antigo, e por ultimo o Pollinations. So depois de
+  // esgotar todos os caminhos a pesquisa pode falhar, e a trava de
+  // seguranca continua valendo: sem pelo menos duas fontes oficiais
   // verificadas, nada e publicado.
-  try {
-    log(`🔍 Pesquisa com fontes oficiais baixadas para: "${topic}"`);
-    return await researchFromFetchedSources(topic);
-  } catch (fetchedErr) {
-    log(`⚠️  Pesquisa com fontes baixadas falhou: ${fetchedErr.message} — tentando Gemini com busca.`);
-    errors.push(`Fontes baixadas: ${fetchedErr.message}`);
-  }
-
   const prompt = await buildResearchPrompt(topic);
   try {
     log(`🔍 Pesquisa jurídica via Gemini para: "${topic}"`);
     return await researchViaGemini(topic, prompt);
   } catch (geminiErr) {
-    log(`⚠️  Pesquisa via Gemini falhou: ${geminiErr.message} — tentando OpenRouter.`);
+    log(`⚠️  Pesquisa via Gemini falhou: ${geminiErr.message} — tentando fontes baixadas.`);
     errors.push(`Gemini: ${geminiErr.message}`);
+  }
+
+  try {
+    log(`🔍 Pesquisa com fontes oficiais baixadas para: "${topic}"`);
+    return await researchFromFetchedSources(topic);
+  } catch (fetchedErr) {
+    log(`⚠️  Pesquisa com fontes baixadas falhou: ${fetchedErr.message} — tentando OpenRouter.`);
+    errors.push(`Fontes baixadas: ${fetchedErr.message}`);
   }
 
   try {
@@ -1134,8 +1316,16 @@ async function researchLegalSources(topic) {
     log(`🔍 Pesquisa jurídica via Groq para: "${topic}"`);
     return await researchViaGroq(topic, prompt);
   } catch (groqErr) {
-    log(`⚠️  Pesquisa via Groq falhou: ${groqErr.message}`);
+    log(`⚠️  Pesquisa via Groq falhou: ${groqErr.message} — tentando Pollinations.`);
     errors.push(`Groq: ${groqErr.message}`);
+  }
+
+  try {
+    log(`🔍 Pesquisa jurídica via Pollinations para: "${topic}"`);
+    return await researchViaPollinations(topic, prompt);
+  } catch (pollinationsErr) {
+    log(`⚠️  Pesquisa via Pollinations falhou: ${pollinationsErr.message}`);
+    errors.push(`Pollinations: ${pollinationsErr.message}`);
   }
 
   throw new Error(
@@ -1143,23 +1333,31 @@ async function researchLegalSources(topic) {
   );
 }
 
-// ── callAI: OpenRouter → Groq → Gemini ────────────────────────────────────────
-
+// ── callAI: Gemini → OpenRouter → Groq → Pollinations ─────────────────────────
+// O Gemini continua como primeira opcao tambem na geracao. Se ele falhar,
+// tenta OpenRouter, depois Groq, e por ultimo o Pollinations, que e gratuito
+// e sem chave, mas lento (45s entre chamadas) e sem garantia de uptime.
 async function callAI(messages, modelIndex = 0) {
+  try {
+    return await callGemini(messages);
+  } catch (gemErr) {
+    log(`⚠️  Gemini falhou (${gemErr.message}) — tentando OpenRouter...`);
+  }
+
   try {
     return await callOpenRouter(messages, modelIndex);
   } catch (orErr) {
-    log(`⚠️  OpenRouter falhou (${orErr.message}) — tentando Groq como fallback 1...`);
+    log(`⚠️  OpenRouter falhou (${orErr.message}) — tentando Groq...`);
   }
 
   try {
     return await callGroq(messages, modelIndex);
   } catch (groqErr) {
-    log(`⚠️  Groq falhou (${groqErr.message}) — tentando Gemini como fallback 2...`);
+    log(`⚠️  Groq falhou (${groqErr.message}) — tentando Pollinations como ultimo recurso...`);
     try {
-      return await callGemini(messages);
-    } catch (gemErr) {
-      throw new Error(`OpenRouter falhou | Groq falhou | Gemini: ${gemErr.message}`);
+      return await callPollinations(messages);
+    } catch (pollErr) {
+      throw new Error(`Gemini falhou | OpenRouter falhou | Groq falhou | Pollinations: ${pollErr.message}`);
     }
   }
 }
@@ -1655,6 +1853,12 @@ async function main() {
   }
 
   log("🚀 Iniciando geração de artigo...");
+
+  // Busca continua de noticias quentes: antes de escolher o tema, le os
+  // feeds RSS de Direito Digital. Se nenhum feed responder, segue com os
+  // temas em alta, como antes.
+  const hotNews = await fetchHotNews();
+  if (hotNews) hotNewsTopic = hotNews;
 
   let attempt            = 0;
   let topic              = null;
