@@ -55,10 +55,18 @@ const MODELS = [
 ];
 
 // ── Pool de modelos Groq (fallback 1) ─────────────────────────────────────────
+// Run 277: os 3 modelos Llama falharam (404 no Maverick e no 8b, 400 no
+// 70b, modelo desativado). Desde 16 ago 2026 a Groq tirou os modelos Llama
+// do plano gratuito e de desenvolvedor, so ficam para enterprise. Os
+// substitutos gratuitos oficiais sao os GPT-OSS e o Qwen3. O qwen/qwen3-32b
+// tambem saiu do plano gratuito em 17 jul 2026, e o qwen/qwen3.6-27b foi
+// substituido pelo qwen/qwen3.8-27b em 14 set 2026, por isso a lista traz
+// os dois Qwen: se o 32b der 404, o loop tenta o 3.8-27b em seguida.
 const GROQ_MODELS = [
-  "meta-llama/llama-4-maverick-17b-128e-instruct",
-  "llama-3.1-8b-instant",
-  "llama-3.1-70b-versatile",
+  "openai/gpt-oss-120b",
+  "openai/gpt-oss-20b",
+  "qwen/qwen3-32b",
+  "qwen/qwen3.8-27b",
 ];
 
 const SAME_TOPIC_RETRIES = 3;
