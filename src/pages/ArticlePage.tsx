@@ -162,6 +162,35 @@ const articleComponents: Components = {
     ),
 };
 
+const sourcesComponents: Components = {
+  p: ({ children }) => (
+    <p className="text-xs leading-relaxed text-foreground/40 mb-2">
+      {children}
+    </p>
+  ),
+
+  a: ({ href, children }) => (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="text-foreground/45 underline decoration-foreground/20 underline-offset-2 hover:text-foreground/60"
+    >
+      {children}
+    </a>
+  ),
+
+  ul: ({ children }) => <ul className="space-y-1.5 pl-0">{children}</ul>,
+
+  ol: ({ children }) => <ol className="space-y-1.5 pl-0">{children}</ol>,
+
+  li: ({ children }) => (
+    <li className="text-xs leading-relaxed text-foreground/45">
+      {children}
+    </li>
+  ),
+};
+
 const ArticlePage = () => {
   const { slug } = useParams<{ slug: string }>();
   const post = blogPosts.find((p) => p.slug === slug);
@@ -219,6 +248,15 @@ const ArticlePage = () => {
       </div>
     );
   }
+
+  const sourcesMarker = "\n## Fontes\n";
+  const sourcesIndex = content.indexOf(sourcesMarker);
+  const mainContent =
+    sourcesIndex >= 0 ? content.slice(0, sourcesIndex) : content;
+  const sourcesContent =
+    sourcesIndex >= 0
+      ? content.slice(sourcesIndex + sourcesMarker.length)
+      : null;
 
   const articleUrl = `https://www.lisomarbarbosa.adv.br/artigos/${post.slug}`;
 
@@ -339,9 +377,28 @@ const ArticlePage = () => {
                     remarkPlugins={[remarkGfm]}
                     components={articleComponents}
                   >
-                    {content}
+                    {mainContent}
                   </ReactMarkdown>
                 </div>
+
+                {sourcesContent !== null && (
+                  <section
+                    className="mt-12 border-t border-border/40 pt-5"
+                    aria-label="Fontes"
+                  >
+                    <h2 className="text-xs font-medium uppercase tracking-wide text-foreground/35 mb-3">
+                      Fontes
+                    </h2>
+                    <div className="max-w-none">
+                      <ReactMarkdown
+                        remarkPlugins={[remarkGfm]}
+                        components={sourcesComponents}
+                      >
+                        {sourcesContent}
+                      </ReactMarkdown>
+                    </div>
+                  </section>
+                )}
 
                 <div className="mt-16">
                   <Card className="p-8 rounded-2xl border-primary/20 bg-gradient-to-br from-primary/10 via-background to-background text-center">
