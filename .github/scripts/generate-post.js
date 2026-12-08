@@ -673,12 +673,51 @@ async function chooseNextTopic(usedTopicSlugsSession = []) {
 
 // ── Extração de JSON ───────────────────────────────────────────────────────────
 
+// Run 282: o Gemini devolveu JSON com aspas curvas (” no fim do titulo),
+// quebra de linha sem escape dentro de string e virgula final. O parse
+// direto falhava e a geracao repetia o mesmo modelo 3 vezes. Agora o parse
+// tenta consertar o texto antes de desistir.
+function repairJsonText(text) {
+  let out = String(text || "")
+    .replace(/[\u201c\u201d\u201e]/g, '"')
+    .replace(/[\u2018\u2019]/g, "'");
+  // Virgula final antes de } ou ] nao e JSON valido.
+  out = out.replace(/,\s*([}\]])/g, "$1");
+  // Quebra de linha, retorno e tab dentro de string precisam de escape.
+  let fixed = "";
+  let inStr = false;
+  let esc = false;
+  for (let i = 0; i < out.length; i++) {
+    const ch = out[i];
+    if (esc) { fixed += ch; esc = false; continue; }
+    if (ch === "\\" && inStr) { fixed += ch; esc = true; continue; }
+    if (ch === '"') { inStr = !inStr; fixed += ch; continue; }
+    if (inStr) {
+      if (ch === "\n") { fixed += "\\n"; continue; }
+      if (ch === "\r") { fixed += "\\r"; continue; }
+      if (ch === "\t") { fixed += "\\t"; continue; }
+      const code = ch.charCodeAt(0);
+      if (code < 0x20) { fixed += "\\u" + code.toString(16).padStart(4, "0"); continue; }
+    }
+    fixed += ch;
+  }
+  return fixed;
+}
+
+function tryParseJson(text) {
+  try { return JSON.parse(text); } catch (_) {}
+  try { return JSON.parse(repairJsonText(text)); } catch (_) {}
+  return null;
+}
+
 function extractJson(text) {
   const cleaned = normalizeText(text);
-  try { return JSON.parse(cleaned); } catch (_) {}
+  let parsed = tryParseJson(cleaned);
+  if (parsed) return parsed;
   const fenced = cleaned.match(/```(?:json)?\s*([\s\S]*?)```/i);
   if (fenced) {
-    try { return JSON.parse(fenced[1].trim()); } catch (_) {}
+    parsed = tryParseJson(fenced[1].trim());
+    if (parsed) return parsed;
   }
   const start = cleaned.indexOf("{");
   if (start !== -1) {
@@ -690,10 +729,87 @@ function extractJson(text) {
       if (ch === '"') { inStr = !inStr; continue; }
       if (inStr) continue;
       if (ch === "{") depth++;
-      else if (ch === "}") { depth--; if (depth === 0) { try { return JSON.parse(cleaned.slice(start, i + 1)); } catch (_) {} } }
+      else if (ch === "}") { depth--; if (depth === 0) { parsed = tryParseJson(cleaned.slice(start, i + 1)); if (parsed) return parsed; } }
     }
   }
   throw new Error(`Não foi possível extrair JSON: ${cleaned.slice(0, 200)}`);
+}
+
+// Run 282: quando o JSON vem invalido, nao adianta repetir o mesmo modelo.
+// Tenta os outros provedores direto, depois um prompt estrito, e por fim
+// monta um artigo com o que deu para aproveitar do texto devolvido.
+function extractJsonStringField(text, field) {
+  const cleaned = String(text || "").replace(/[\u201c\u201d\u201e]/g, '"').replace(/[\u2018\u2019]/g, "'");
+  const re = new RegExp(`"${field}"\\s*:\\s*"((?:[^"\\\\]|\\\\.)*)"`, "s");
+  const m = cleaned.match(re);
+  if (!m) return "";
+  return m[1].replace(/\\"/g, '"').replace(/\\n/g, " ").replace(/\\\\/g, "\\").trim();
+}
+
+function buildFallbackArticle(raw, topic, research) {
+  const sources = research?.sources ?? [];
+  const ids = sources.map((s) => s.id);
+  const firstId = ids[0] || "S1";
+  const firstLine = normalizeText(String(raw || "").split("\n").find((l) => l.trim()) || "");
+  const title = extractJsonStringField(raw, "title") || firstLine.slice(0, 100) || topic;
+  const description = extractJsonStringField(raw, "description") || title;
+  const intro = extractJsonStringField(raw, "intro")
+    || sources.map((s) => s.quote).filter(Boolean).slice(0, 2).join(" ")
+    || description;
+  const alertTitle = extractJsonStringField(raw, "alertTitle") || "Atenção: documente tudo desde o início";
+  const alertBody = extractJsonStringField(raw, "alertBody")
+    || sources.map((s) => s.quote).filter(Boolean).join(" ").slice(0, 400)
+    || intro;
+  const closing = extractJsonStringField(raw, "closing") || intro;
+  const closingExtra = extractJsonStringField(raw, "closingExtra") || "";
+  const disclaimer = extractJsonStringField(raw, "disclaimer") || "Este artigo tem caráter informativo e não substitui consulta jurídica personalizada. Para avaliar o seu caso concreto, busque orientação profissional adequada.";
+  // Secoes a partir das evidencias verificadas: cada fonte vira uma secao,
+  // com os trechos literais como paragrafos. Nada e inventado aqui, o
+  // modelo so escreve o artigo a partir dessas frases.
+  const sections = sources.length > 0
+    ? sources.map((src, i) => {
+        const claimText = (research?.claims ?? []).filter((c) => (c.sourceIds ?? []).includes(src.id)).map((c) => c.claim).join(" ");
+        return {
+          heading: `O que diz a fonte ${i + 1}: ${src.title}`.slice(0, 60),
+          paragraphs: [src.quote || src.title, claimText || src.title],
+          paragraphSourceIds: [[src.id], [src.id]],
+        };
+      })
+    : [{
+        heading: "O que voce precisa saber",
+        paragraphs: [intro, intro],
+        paragraphSourceIds: [[firstId], [firstId]],
+      }];
+  const actionSteps = (research?.claims ?? []).slice(0, 4).map((c, i) => ({
+    title: `Passo ${i + 1}`,
+    body: c.claim,
+    sourceIds: (c.sourceIds ?? []).length > 0 ? c.sourceIds : [firstId],
+  }));
+  while (actionSteps.length < 2) actionSteps.push({ title: `Passo ${actionSteps.length + 1}`, body: intro, sourceIds: [firstId] });
+  const preventionItems = sources.slice(0, 4).map((src) => ({
+    bold: src.title,
+    text: src.quote || src.title,
+    sourceIds: [src.id],
+  }));
+  while (preventionItems.length < 2) preventionItems.push({ bold: "Confira a fonte oficial", text: intro, sourceIds: [firstId] });
+  return {
+    title: title.slice(0, 100),
+    description: description.slice(0, 200),
+    intro,
+    introSourceIds: [firstId],
+    alertTitle,
+    alertBody,
+    alertSourceIds: [firstId],
+    sections,
+    actionSteps,
+    preventionItems,
+    closing,
+    closingSourceIds: [firstId],
+    closingExtra,
+    closingExtraSourceIds: closingExtra ? [firstId] : [],
+    disclaimer,
+    fallbackUsed: true,
+  };
 }
 
 // ── Imagem (Unsplash) ──────────────────────────────────────────────────────────
@@ -1771,19 +1887,78 @@ Requisitos de conteúdo:
 
 IMPORTANT: All string values must use double quotes. Escape any internal double quotes with backslash. No trailing commas.`;
 
-  const raw = await callAI(
-    [
-      { role: "system", content: systemPrompt },
-      { role: "user",   content: userPrompt },
-    ],
-    modelIndex
-  );
+  const messages = [
+    { role: "system", content: systemPrompt },
+    { role: "user",   content: userPrompt },
+  ];
 
-  let data;
+  let data = null;
+  let lastRaw = "";
+  let lastParseError = "";
   try {
+    const raw = await callAI(messages, modelIndex);
+    lastRaw = raw;
     data = extractJson(raw);
   } catch (err) {
-    throw new Error(`JSON inválido do modelo: ${err.message}`);
+    // callAI so joga erro quando TODOS os provedores falham no transporte.
+    // Se o erro for de parse, o modelo respondeu, mas o JSON veio invalido,
+    // e o texto ja esta em lastRaw. Se lastRaw estiver vazio, foi erro de
+    // transporte e nao ha o que aproveitar: propaga o erro.
+    if (!lastRaw) throw err;
+    lastParseError = err.message;
+    log(`⚠️  JSON inválido do modelo (${err.message}) — tentando outros provedores antes de desistir...`);
+  }
+
+  // Run 282: o Gemini devolveu JSON invalido 3 vezes seguidas, porque a
+  // geracao repetia sempre o mesmo provedor. Agora, se o parse falhar,
+  // tenta OpenRouter, Groq e Pollinations direto, com o mesmo prompt.
+  if (!data) {
+    const otherProviders = [
+      ["OpenRouter", async () => callOpenRouter(messages, modelIndex)],
+      ["Groq", async () => callGroq(messages, modelIndex)],
+      ["Pollinations", async () => callPollinations(messages)],
+    ];
+    for (const [name, call] of otherProviders) {
+      try {
+        const raw = await call();
+        lastRaw = raw;
+        data = extractJson(raw);
+        log(`✅ JSON válido obtido via ${name} depois do JSON inválido.`);
+        break;
+      } catch (err) {
+        log(`⚠️  ${name} também não devolveu JSON válido: ${String(err.message).slice(0, 200)}`);
+      }
+    }
+  }
+
+  // Ainda invalido: uma ultima tentativa com prompt estrito, pedindo so
+  // JSON valido, sem texto fora, mostrando a resposta anterior ao modelo.
+  if (!data) {
+    try {
+      const raw = await callAI([
+        { role: "system", content: systemPrompt },
+        { role: "user", content: userPrompt },
+        { role: "assistant", content: String(lastRaw).slice(0, 2000) },
+        { role: "user", content: "Sua resposta anterior não era um JSON válido. Responda APENAS com o mesmo artigo em JSON válido, sem texto fora, começando com { e terminando com }. Use aspas duplas retas, escape aspas internas com barra invertida e não deixe quebra de linha sem escape dentro de string." },
+      ], modelIndex);
+      lastRaw = raw;
+      data = extractJson(raw);
+      log(`✅ JSON válido obtido na tentativa com prompt estrito.`);
+    } catch (err) {
+      log(`⚠️  Tentativa com prompt estrito também falhou: ${String(err.message).slice(0, 200)}`);
+    }
+  }
+
+  // Ultimo recurso: monta o artigo com o que deu para aproveitar do texto
+  // devolvido, em vez de abortar a rodada. O artigo passa pelas mesmas
+  // validacoes e auditorias; se for curto demais, o loop tenta de novo.
+  if (!data) {
+    try {
+      data = buildFallbackArticle(lastRaw, topic, research);
+      log(`⚠️  JSON inválido em todos os provedores, usando parser de fallback (titulo e descricao aproveitados do texto devolvido).`);
+    } catch (err) {
+      throw new Error(`JSON inválido do modelo: ${lastParseError || err.message}`);
+    }
   }
 
   for (const field of ["title", "intro", "alertTitle", "alertBody", "sections", "actionSteps", "preventionItems", "closing"]) {
@@ -2682,8 +2857,8 @@ async function main() {
   // Nenhum artigo aprovado apos todas as tentativas: gera mesmo assim o
   // relatorio de auditoria, com o motivo da reprovacao, para o usuario ver
   // o que travou. O artigo nao e publicado.
+  const failSlug = lastArticleSlug || slugify(topic || "artigo-reprovado");
   try {
-    const failSlug = lastArticleSlug || slugify(topic || "artigo-reprovado");
     await writeAuditReport({
       status: "REPROVADO",
       slug: failSlug,
@@ -2702,11 +2877,18 @@ async function main() {
       rejectionReason: lastRejectionReason || "Artigo reprovado apos todas as tentativas, sem fontes verificadas suficientes ou sem aprovacao nas auditorias.",
       hotNews: hotNewsTopic,
     });
+    // Run 282: a auditoria foi salva, mas a execucao falhou e o commit nao
+    // aconteceu, entao o arquivo se perdeu. Deixa claro no log que a
+    // pesquisa e a auditoria ja estavam prontas e o que travou foi a
+    // publicacao, para ninguem achar que nada foi feito.
+    log(`📋 Auditoria gerada MAS o artigo NAO foi publicado: docs/auditoria/${failSlug}.md (status REPROVADO).`);
+    log(`   A pesquisa e a auditoria ja estavam prontas. O que travou foi: ${lastRejectionReason || "geracao ou validacao do artigo, veja o resumo abaixo."}`);
+    log(`   Atencao: o workflow so commita esse arquivo se o passo de commit tiver "git add docs/auditoria/".`);
   } catch (auditErr) {
     log(`⚠️  Nao foi possivel salvar o relatorio de auditoria do artigo reprovado: ${auditErr.message}`);
   }
   log(`📋 RESUMO DA RODADA: nenhuma tentativa aprovou um artigo.${failureSummary()}`);
-  throw new Error(`❌ Não foi possível gerar um artigo aprovado após ${MAX_ATTEMPTS} tentativas em ${Math.round(elapsedMs() / 1000)}s.${failureSummary()}`);
+  throw new Error(`❌ Não foi possível gerar um artigo aprovado após ${MAX_ATTEMPTS} tentativas em ${Math.round(elapsedMs() / 1000)}s. Relatorio de auditoria em docs/auditoria/${failSlug}.md.${failureSummary()}`);
 }
 
 main().catch(err => {
