@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'golpe-da-falsa-central-de-atendimento-do-banco-por-telefone-e-whatsapp',
+    title: 'Golpe da Falsa Central de Atendimento do Banco por Telefone e WhatsApp',
+    excerpt: 'O telefone toca, a voz diz que é do banco e a conta está em risco. Entenda como funciona o golpe da falsa central de atendimento, o que o banco nunca pede, como pedir a devolução pelo MED e quais são os seus direitos.',
+    date: '2026-12-08',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'assinaturas-eletronicas-e-validade-dos-negocios-juridicos-no-brasil',
     title: 'Assinaturas Eletrônicas e Validade dos Negócios Jurídicos no Brasil',
     excerpt: 'Entenda as diferenças entre assinatura simples, avançada e qualificada e garanta a validade jurídica dos seus contratos digitais segundo a Lei 14.063/2020.',
