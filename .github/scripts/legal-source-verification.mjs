@@ -1,3 +1,5 @@
+import { inflateSync } from "node:zlib";
+
 const OFFICIAL_DOMAINS = [
   "anatel.gov.br",
   "bcb.gov.br",
@@ -35,6 +37,15 @@ const KNOWN_URL_FIXES = {
 const KNOWN_DEAD_URLS = [
   "https://www.gov.br/anpd/pt-br/assuntos/guias-orientativos/guia_criancas_adolescentes.pdf",
   "https://www.planalto.gov.br/ccivil_03/leis/lei-1848.htm",
+  // Run 283: URLs inventadas pelos modelos no tema ANPD e ByteDance,
+  // todas com HTTP 404 (ou 502 no DOU). Nao existem, entao sao
+  // descartadas com log, sem tentar baixar de novo.
+  "https://www.gov.br/anpd/pt-br/assuntos/processos-administrativos-sancionadores/processo-administrativo-sancionador-n-00053-000452-2023-12/despacho-decisorio-n-16-2024-cgf-anpd.pdf",
+  "https://www.gov.br/anpd/pt-br/assuntos/legislacao/resolucoes/resolucao-cd-anpd-n-18-2024.pdf",
+  "https://www.gov.br/anpd/pt-br/assuntos/processos-administrativos-sancionadores/despacho-decisorio-n-16-2024-processo-administrativo-n-00053.004985-2023-12.pdf",
+  "https://www.in.gov.br/en/web/dou/-/despacho-decisorio-n-16-2024-576127843",
+  "https://www.gov.br/anpd/pt-br/assuntos/comunicados/2023/comunicado-tiktok-multa",
+  "https://www.gov.br/anpd/pt-br/arquivos/auto-de-infracao-2023-00123.pdf",
 ];
 export function fixKnownSourceUrl(value) {
   try {
@@ -211,6 +222,19 @@ async function fetchOfficialPage(initialUrl, fetchImpl) {
     }
 
     const contentType = response.headers.get("content-type") ?? "";
+    // Run 283: o Despacho Decisorio 27/2026 da ANPD e um PDF. Extrai o
+    // texto dele para conferir o trecho, em vez de rejeitar o PDF.
+    if (/application\/pdf/i.test(contentType) || /\.pdf(\?|#|$)/i.test(currentUrl.pathname)) {
+      const buffer = Buffer.from(await response.arrayBuffer());
+      if (buffer.length > MAX_RESPONSE_BYTES) {
+        throw new Error("Official source exceeded the 5 MiB verification limit.");
+      }
+      const text = extractPdfText(buffer);
+      if (text.length < MIN_QUOTE_LENGTH) {
+        throw new Error(`Official source PDF has no extractable text: ${currentUrl.href}`);
+      }
+      return { finalUrl: currentUrl.href, html: text };
+    }
     if (!/text\/html|application\/xhtml\+xml|text\/plain/i.test(contentType)) {
       throw new Error(`Official source is not readable HTML/text: ${currentUrl.href}`);
     }
@@ -222,6 +246,33 @@ async function fetchOfficialPage(initialUrl, fetchImpl) {
   }
 
   throw new Error(`Too many redirects while verifying ${initialUrl}`);
+}
+
+// Run 283: extrai texto legivel de um PDF, para o Despacho Decisorio
+// 27/2026 da ANPD. Mesma logica do extrator em generate-post.js: le os
+// streams do arquivo, descomprime os que usam FlateDecode e junta os
+// trechos de texto entre parenteses.
+function extractPdfText(buffer) {
+  const raw = Buffer.from(buffer).toString("latin1");
+  const parts = [];
+  const streamRe = /stream\r?\n([\s\S]*?)\r?\nendstream/g;
+  let m;
+  while ((m = streamRe.exec(raw)) !== null) {
+    let chunk = m[1];
+    try {
+      chunk = inflateSync(Buffer.from(chunk, "latin1")).toString("latin1");
+    } catch (_) {
+      // Stream sem compressao Flate: usa o conteudo como esta.
+    }
+    const strRe = /\((?:\\.|[^()\\])*\)/g;
+    let s;
+    while ((s = strRe.exec(chunk)) !== null) {
+      parts.push(
+        s[0].slice(1, -1).replace(/\\([()\\])/g, "$1").replace(/\\n/g, " ").replace(/\\r/g, " ")
+      );
+    }
+  }
+  return parts.join(" ").replace(/\s+/g, " ").trim();
 }
 
 // Extrai texto legivel de uma pagina HTML. Usado pelo caminho de pesquisa
