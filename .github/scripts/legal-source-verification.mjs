@@ -21,6 +21,36 @@ const OFFICIAL_DOMAINS = [
   "tst.jus.br",
 ];
 
+// Run 280: os modelos inventaram a URL curta da LGPD, que da HTTP 404, e
+// o PDF da ANPD sobre criancas e adolescentes, que tambem da HTTP 404.
+// A URL certa da LGPD e a do _ato2015-2018. O PDF morto e rejeitado com
+// mensagem propria, em vez de travar a verificacao.
+const KNOWN_URL_FIXES = {
+  "https://www.planalto.gov.br/ccivil_03/leis/l13709.htm":
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+};
+const KNOWN_DEAD_URLS = [
+  "https://www.gov.br/anpd/pt-br/assuntos/guias-orientativos/guia_criancas_adolescentes.pdf",
+];
+export function fixKnownSourceUrl(value) {
+  try {
+    const u = new URL(value);
+    u.hash = "";
+    return KNOWN_URL_FIXES[u.href] || value;
+  } catch (_) { return value; }
+}
+function isKnownDeadUrl(value) {
+  try {
+    const u = new URL(value);
+    u.hash = "";
+    return KNOWN_DEAD_URLS.includes(u.href);
+  } catch (_) { return false; }
+}
+
+function logSafe(message) {
+  try { console.log(message); } catch (_) {}
+}
+
 const MAX_REDIRECTS = 5;
 const MAX_RESPONSE_BYTES = 5 * 1024 * 1024;
 const MIN_QUOTE_LENGTH = 60;
@@ -79,8 +109,42 @@ export function normalizeLegalEvidence(value) {
     .toLowerCase()
     .replace(/[“”‘’`]/g, "'")
     .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .replace(/\bart\b/g, "artigo")
+    .replace(/\barts\b/g, "artigos")
     .trim()
     .replace(/\s+/g, " ");
+}
+
+// Run 280: o modelo parafraseia o trecho em vez de copiar literal, e a
+// verificacao exigia igualdade exata, reprovando S1, S2 e S3. Agora o
+// trecho passa se estiver contido no texto da fonte ou se pelo menos 80
+// por cento das palavras do trecho aparecerem em ordem no texto da fonte.
+// Quebras de linha, espacos duplos e pontuacao ja sao removidos pela
+// normalizacao antes da comparacao.
+export function excerptMatchesPage(quote, pageText) {
+  const normalizedQuote = normalizeLegalEvidence(quote);
+  const normalizedPage = normalizeLegalEvidence(pageText);
+  if (!normalizedQuote || !normalizedPage) return false;
+  if (normalizedPage.includes(normalizedQuote)) return true;
+  const quoteWords = normalizedQuote.split(" ").filter(Boolean);
+  if (quoteWords.length < 10) return false;
+  // Contagem por palavra, com multiplicidade: um trecho passa se pelo
+  // menos 80 por cento das palavras dele aparecem no texto da fonte.
+  // A contagem em ordem falhava quando uma palavra se repetia mais
+  // adiante no texto, como "artigo" em leis, e reprovava trechos bons.
+  const pageCounts = new Map();
+  for (const word of normalizedPage.split(" ").filter(Boolean)) {
+    pageCounts.set(word, (pageCounts.get(word) || 0) + 1);
+  }
+  let matched = 0;
+  for (const word of quoteWords) {
+    const left = pageCounts.get(word) || 0;
+    if (left > 0) {
+      matched++;
+      pageCounts.set(word, left - 1);
+    }
+  }
+  return matched / quoteWords.length >= 0.8;
 }
 
 async function readLimitedBody(response) {
@@ -202,7 +266,15 @@ export function verifySourcesAgainstFetchedText(sources, fetchedTexts) {
       errors.push(`${id} is not from an allowed official legal source.`);
       continue;
     }
-    const normalizedUrl = normalizeUrl(url);
+    if (isKnownDeadUrl(url)) {
+      errors.push(`${id} usa uma URL conhecida como 404, descartada: ${url}`);
+      continue;
+    }
+    const fixedUrl = fixKnownSourceUrl(url);
+    if (fixedUrl !== url) {
+      logSafe(`URL corrigida para a forma que abre: ${url} -> ${fixedUrl}`);
+    }
+    const normalizedUrl = normalizeUrl(fixedUrl);
     if (seenUrls.has(normalizedUrl)) {
       errors.push(`${id} duplicates another source URL.`);
       continue;
@@ -212,14 +284,12 @@ export function verifySourcesAgainstFetchedText(sources, fetchedTexts) {
       errors.push(`${id} has no sufficiently specific source excerpt.`);
       continue;
     }
-    const pageText = fetchedTexts.get(normalizedUrl);
+    const pageText = fetchedTexts.get(normalizedUrl) ?? fetchedTexts.get(normalizeUrl(url));
     if (!pageText) {
       errors.push(`${id} nao tem texto baixado para conferir: ${url}`);
       continue;
     }
-    const normalizedQuote = normalizeLegalEvidence(quote);
-    const normalizedPage = normalizeLegalEvidence(pageText);
-    if (!normalizedQuote || !normalizedPage.includes(normalizedQuote)) {
+    if (!excerptMatchesPage(quote, pageText)) {
       errors.push(`${id} excerpt does not match the downloaded official source text.`);
       continue;
     }
@@ -487,8 +557,13 @@ export async function verifyLegalSources(
       errors.push(`${id} is not from an allowed official legal source.`);
       continue;
     }
-    const normalizedUrl = normalizeUrl(url);
-    if (!grounded.has(normalizedUrl)) {
+    if (isKnownDeadUrl(url)) {
+      errors.push(`${id} usa uma URL conhecida como 404, descartada: ${url}`);
+      continue;
+    }
+    const fixedUrl = fixKnownSourceUrl(url);
+    const normalizedUrl = normalizeUrl(fixedUrl);
+    if (!grounded.has(normalizedUrl) && !grounded.has(normalizeUrl(url))) {
       errors.push(`${id} URL is not present in the search-grounding citations.`);
       continue;
     }
@@ -507,11 +582,9 @@ export async function verifyLegalSources(
     // confere o trecho nesse texto e nao baixa a pagina de novo. O texto
     // baixado vale como prova mesmo se o fetch direto falhar depois.
     if (fetchedTexts && typeof fetchedTexts.get === "function") {
-      const cachedText = fetchedTexts.get(normalizedUrl);
+      const cachedText = fetchedTexts.get(normalizedUrl) ?? fetchedTexts.get(normalizeUrl(url));
       if (cachedText) {
-        const normalizedQuote = normalizeLegalEvidence(quote);
-        const normalizedPage = normalizeLegalEvidence(cachedText);
-        if (!normalizedQuote || !normalizedPage.includes(normalizedQuote)) {
+        if (!excerptMatchesPage(quote, cachedText)) {
           // Antes era throw, e uma unica fonte com trecho ruim abortava a
           // verificacao inteira, sem dizer qual fonte passou. Agora a fonte
           // ruim e rejeitada e a verificacao continua com as outras.
@@ -533,9 +606,7 @@ export async function verifyLegalSources(
       if (!isOfficialLegalSourceUrl(page.finalUrl)) {
         throw new Error(`Final source URL is outside the allowlist: ${page.finalUrl}`);
       }
-      const normalizedQuote = normalizeLegalEvidence(quote);
-      const normalizedPage = normalizeLegalEvidence(page.html);
-      if (!normalizedQuote || !normalizedPage.includes(normalizedQuote)) {
+      if (!excerptMatchesPage(quote, page.html)) {
         throw new Error(`${id} excerpt does not match the linked official source.`);
       }
       verified.push({

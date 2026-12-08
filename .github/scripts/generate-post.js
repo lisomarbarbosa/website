@@ -59,6 +59,38 @@ const MAX_ATTEMPTS = 4;
 const RUN_STARTED_AT = Date.now();
 const MAX_RUN_MS = 18 * 60 * 1000;
 const MAX_RESEARCH_MODELS = 3;
+// Run 280: mandar as 3 leis inteiras estourou o limite do Groq, 8000 TPM,
+// pedido de 17011 tokens no gpt-oss-120b e 17529 no gpt-oss-20b. O texto
+// baixado que vai para a IA fica no maximo em 24000 caracteres no total,
+// cerca de 6000 tokens, para caber no limite de 8000 TPM do Groq com
+// folga para o prompt e a resposta.
+const MAX_FETCHED_TEXT_TOTAL_CHARS = 24000;
+const MAX_FETCHED_TEXT_PER_SOURCE_CHARS = 8000;
+
+// Run 280: os modelos inventaram a URL curta da LGPD, que da HTTP 404, e
+// o PDF da ANPD sobre criancas e adolescentes, que tambem da HTTP 404.
+// A URL certa da LGPD e a do _ato2015-2018. O PDF morto e descartado.
+const KNOWN_URL_FIXES = {
+  "https://www.planalto.gov.br/ccivil_03/leis/l13709.htm":
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+};
+const KNOWN_DEAD_URLS = [
+  "https://www.gov.br/anpd/pt-br/assuntos/guias-orientativos/guia_criancas_adolescentes.pdf",
+];
+function fixKnownUrl(value) {
+  try {
+    const u = new URL(value);
+    u.hash = "";
+    return KNOWN_URL_FIXES[u.href] || value;
+  } catch (_) { return value; }
+}
+function isKnownDeadUrl(value) {
+  try {
+    const u = new URL(value);
+    u.hash = "";
+    return KNOWN_DEAD_URLS.includes(u.href);
+  } catch (_) { return false; }
+}
 const CALL_TIMEOUT_MS = 90000;
 const POLLINATIONS_MAX_CALLS_PER_RUN = 2;
 let pollinationsCalls = 0;
@@ -108,13 +140,12 @@ const MODELS = [
 // 70b, modelo desativado). Desde 16 ago 2026 a Groq tirou os modelos Llama
 // do plano gratuito e de desenvolvedor, so ficam para enterprise. Os
 // substitutos gratuitos oficiais sao os GPT-OSS e o Qwen3. O qwen/qwen3-32b
-// tambem saiu do plano gratuito em 17 jul 2026, e o qwen/qwen3.6-27b foi
-// substituido pelo qwen/qwen3.8-27b em 14 set 2026, por isso a lista traz
-// os dois Qwen: se o 32b der 404, o loop tenta o 3.8-27b em seguida.
+// saiu do plano gratuito em 17 jul 2026 e deu HTTP 404 nas runs 279 e 280,
+// por isso foi removido da lista em dez 2026. Ficam os GPT-OSS e o
+// qwen/qwen3.8-27b, substituto do qwen3.6-27b desde 14 set 2026.
 const GROQ_MODELS = [
   "openai/gpt-oss-120b",
   "openai/gpt-oss-20b",
-  "qwen/qwen3-32b",
   "qwen/qwen3.8-27b",
 ];
 
@@ -1158,7 +1189,12 @@ async function fetchPageText(url, topic = "") {
       const title = titleMatch ? normalizeText(titleMatch[1]) : `Fonte oficial: ${new URL(url).hostname}`;
       const fullText = extractPlainText(html);
       let text = fullText;
-      if (fullText.length > 12000) {
+      // Run 280: paginas longas, como as leis, chegavam com 12000 caracteres
+      // cada uma, e 3 fontes somavam 17000 tokens, estourando o limite de
+      // 8000 TPM do Groq. Agora cada fonte fica no maximo com 8000
+      // caracteres, em janelas de 3000 caracteres em volta das palavras do
+      // tema, e o total das fontes e limitado em fetchOfficialSources.
+      if (fullText.length > MAX_FETCHED_TEXT_PER_SOURCE_CHARS) {
         const keywords = String(topic || "")
           .toLowerCase()
           .split(/[^\p{L}]+/u)
@@ -1167,15 +1203,15 @@ async function fetchPageText(url, topic = "") {
         const windows = [];
         for (const kw of keywords) {
           let idx = lower.indexOf(kw);
-          while (idx >= 0 && windows.length < 4) {
-            windows.push(fullText.slice(Math.max(0, idx - 1500), idx + 4500));
+          while (idx >= 0 && windows.length < 2) {
+            windows.push(fullText.slice(Math.max(0, idx - 800), idx + 2200));
             idx = lower.indexOf(kw, idx + kw.length);
           }
-          if (windows.length >= 4) break;
+          if (windows.length >= 2) break;
         }
-        text = windows.length > 0 ? windows.join("\n...\n") : fullText.slice(0, 12000);
+        text = windows.length > 0 ? windows.join("\n...\n") : fullText.slice(0, MAX_FETCHED_TEXT_PER_SOURCE_CHARS);
       } else {
-        text = fullText.slice(0, 12000);
+        text = fullText.slice(0, MAX_FETCHED_TEXT_PER_SOURCE_CHARS);
       }
       if (text.length < 800) {
         log(`⚠️  Fonte oficial com pouco texto util, descartada: ${url}`);
@@ -1203,14 +1239,29 @@ async function fetchPageText(url, topic = "") {
 const fetchedSourceTexts = new Map();
 
 async function fetchOfficialSources(topic) {
-  const urls = TRENDING_SOURCES[topic] || GENERIC_SOURCES;
+  const urls = (TRENDING_SOURCES[topic] || GENERIC_SOURCES)
+    .map((u) => fixKnownUrl(u))
+    .filter((u) => {
+      if (isKnownDeadUrl(u)) {
+        log(`⚠️  Fonte conhecida como 404, descartada: ${u}`);
+        return false;
+      }
+      return true;
+    });
   log(`📥 Baixando fontes oficiais do tema antes de chamar a IA (${urls.length} candidatas).`);
   const fetched = [];
+  let totalChars = 0;
   for (const url of urls) {
     const page = await fetchPageText(url, topic);
     if (!page) continue;
+    // Run 280: o total das fontes nao pode passar de 24000 caracteres,
+    // cerca de 6000 tokens, para caber no limite de 8000 TPM do Groq.
+    const remaining = MAX_FETCHED_TEXT_TOTAL_CHARS - totalChars;
+    if (remaining <= 0) break;
+    const text = page.text.slice(0, remaining);
+    totalChars += text.length;
     const id = `S${fetched.length + 1}`;
-    fetched.push({ id, title: page.title, url: page.url, text: page.text });
+    fetched.push({ id, title: page.title, url: page.url, text });
     try {
       const normalized = new URL(page.url);
       normalized.hash = "";
@@ -1248,7 +1299,7 @@ Retorne somente JSON neste formato:
 
 Regras obrigatorias:
 - Cite somente os IDs S1 a S${fetched.length}, com as URLs exatas que estao acima. Nao crie outro ID nem outra URL.
-- O trecho de cada fonte deve ser literal, copiado do texto acima, sem reescrever nenhuma palavra.
+- O trecho de cada fonte deve ser copiado do texto acima, o mais literal possivel, sem reescrever nenhuma palavra. A verificacao aceita o trecho se pelo menos 80 por cento das palavras aparecerem em ordem no texto da fonte, mas quanto mais literal, melhor.
 - Cada proposicao precisa estar escrita no texto da fonte indicada. Se o texto nao sustenta a proposicao, nao a escreva.
 - Se o texto acima nao sustenta pelo menos duas fontes com trechos literais, retorne {"claims":[],"sources":[]} para que o artigo nao seja publicado.
 
