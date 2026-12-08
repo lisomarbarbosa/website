@@ -97,7 +97,6 @@ const MODELS = [
   "nvidia/nemotron-3.5-lightning:free",
   "google/gemma-4-31b-it:free",
   "google/gemma-4-26b-a4b-it:free",
-  "baidu/ernie-5.5-flash-preview:free",
   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
   "particle-ai/particle-1:free",
   "liquid/lfm-3-1.7b:free",
@@ -228,75 +227,83 @@ const TRENDING_TOPICS = [
 // _atoAAAA-AAAA/AAAA/lei/lNNNNN.htm; se alguma mudar, o download falha e a
 // URL e descartada sem travar a rodada.
 const TRENDING_SOURCES = {
+  // Correcao do log da run 279: as URLs antigas eram paginas iniciais
+  // (oab.org.br, stj.jus.br, gov.br/anpd), sem texto do tema. Agora cada
+  // tema usa paginas especificas, conferidas na web em 07 dez 2026.
+  // STJ 30 nov 2026: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-STJ-alerta-para-golpe-com-falso-atendimento-judicial-pelo-WhatsApp.aspx
+  // OAB ConfirmADV: https://www.oab.org.br/noticia/63100/golpe-do-falso-advogado-plataforma-confirmadv-recebe-quase-10-mil-solicitacoes-em-tres-semanas
+  // CNJ nota tecnica: https://www.cnj.jus.br/cnj-aprova-nota-tecnica-favoravel-a-projeto-que-combate-golpe-do-falso-advogado/
+  // Apple selfie: https://support.apple.com/en-us/149095
+  // Se uma URL falhar no download, ela e descartada com log e nao trava a rodada.
   "Golpe do falso juiz e da falsa audiência por WhatsApp": [
-    "https://www.stj.jus.br/",
-    "https://www.cnj.jus.br/",
+    "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-STJ-alerta-para-golpe-com-falso-atendimento-judicial-pelo-WhatsApp.aspx",
+    "https://www.cnj.jus.br/cnj-aprova-nota-tecnica-favoravel-a-projeto-que-combate-golpe-do-falso-advogado/",
     "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
   ],
   "Verificação de idade por selfie no iPhone e ECA Digital": [
+    "https://support.apple.com/en-us/149095",
     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
-    "https://support.apple.com/pt-br",
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
   ],
   "ANPD multa ByteDance e dados de adolescentes no TikTok": [
-    "https://www.gov.br/anpd/pt-br",
     "https://www.gov.br/anpd/pt-br/assuntos/noticias",
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
   ],
   "Biometria facial em escolas públicas do Paraná e LGPD": [
-    "https://www.gov.br/anpd/pt-br",
+    "https://www.gov.br/anpd/pt-br/assuntos/noticias",
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
   ],
   "Vazamento de dados da Estapar e cartões com CVV em base legada": [
-    "https://www.gov.br/anpd/pt-br",
     "https://www.gov.br/anpd/pt-br/assuntos/noticias",
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l8078.htm",
   ],
   "Discord e transmissões ao vivo só para maiores de 18 anos": [
     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
-    "https://www.gov.br/anpd/pt-br",
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
   ],
   "Golpe do falso advogado com voz clonada por inteligência artificial": [
-    "https://www.oab.org.br/",
-    "https://www.stj.jus.br/",
+    "https://www.oab.org.br/noticia/63100/golpe-do-falso-advogado-plataforma-confirmadv-recebe-quase-10-mil-solicitacoes-em-tres-semanas",
+    "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-STJ-alerta-para-golpe-com-falso-atendimento-judicial-pelo-WhatsApp.aspx",
     "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
   ],
   "MED do Pix e prazo de 80 dias para tentar recuperar o dinheiro do golpe": [
     "https://www.bcb.gov.br/estabilidadefinanceira/pix",
-    "https://www.bcb.gov.br/",
     "https://www.planalto.gov.br/ccivil_03/leis/l8078.htm",
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
   ],
   "Uso de inteligência artificial em petições e multas por informações inventadas": [
-    "https://www.cnj.jus.br/",
-    "https://www.stj.jus.br/",
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
   ],
   "Como saber se um aviso de vazamento de dados é verdadeiro ou boato": [
-    "https://www.gov.br/anpd/pt-br",
     "https://www.gov.br/anpd/pt-br/assuntos/noticias",
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
   ],
   "Conta do Instagram hackeada e como recuperar o acesso": [
-    "https://www.gov.br/anpd/pt-br",
+    "https://www.gov.br/anpd/pt-br/assuntos/noticias",
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
     "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
   ],
   "Golpe da falsa central de atendimento do banco por telefone e WhatsApp": [
-    "https://www.bcb.gov.br/",
+    "https://www.bcb.gov.br/estabilidadefinanceira/pix",
     "https://www.planalto.gov.br/ccivil_03/leis/l8078.htm",
     "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
   ],
   "Vazamento de dados e o que fazer nas primeiras 24 horas": [
-    "https://www.gov.br/anpd/pt-br",
     "https://www.gov.br/anpd/pt-br/assuntos/noticias",
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
   ],
   "LGPD para pequenas empresas e os primeiros passos de adequação": [
-    "https://www.gov.br/anpd/pt-br",
-    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
     "https://www.gov.br/anpd/pt-br/assuntos/noticias",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l8078.htm",
   ],
   "Deepfake com imagem de familiar pedindo Pix e responsabilidade": [
     "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
@@ -304,8 +311,8 @@ const TRENDING_SOURCES = {
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
   ],
   "Golpe do falso advogado e o que a Justiça nunca pede por WhatsApp": [
-    "https://www.oab.org.br/",
-    "https://www.stj.jus.br/",
+    "https://www.oab.org.br/noticia/63100/golpe-do-falso-advogado-plataforma-confirmadv-recebe-quase-10-mil-solicitacoes-em-tres-semanas",
+    "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-STJ-alerta-para-golpe-com-falso-atendimento-judicial-pelo-WhatsApp.aspx",
     "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
   ],
 };
@@ -684,12 +691,32 @@ async function callOpenRouter(messages, modelIndex = 0) {
       "HTTP-Referer": "https://lisomarbarbosa.adv.br",
       "X-Title": "Blog Lisomar Barbosa ADV",
     },
-    body: JSON.stringify({ model, messages, max_tokens: 8192, temperature: 0.7 }),
+    body: JSON.stringify({ model, messages, max_tokens: 8192, temperature: 0.7, tool_choice: "none" }),
   });
   if (!res.ok) { const body = await res.text(); throw new Error(`OpenRouter HTTP ${res.status}: ${body}`); }
   const data = await res.json();
   const content = data?.choices?.[0]?.message?.content;
-  if (!content) throw new Error("Resposta vazia do modelo.");
+  if (!content || !String(content).trim()) {
+    // Run 279: openrouter/free e nano-omni devolveram resposta vazia.
+    // Tenta uma vez de novo antes de pular para o proximo modelo.
+    log(`⚠️  OpenRouter (${model}): resposta vazia, tentando de novo uma vez...`);
+    await sleep(3000);
+    const res2 = await fetch(OPENROUTER_URL, {
+      signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Authorization": `Bearer ${key}`,
+        "HTTP-Referer": "https://lisomarbarbosa.adv.br",
+        "X-Title": "Blog Lisomar Barbosa ADV",
+      },
+      body: JSON.stringify({ model, messages, max_tokens: 8192, temperature: 0.7, tool_choice: "none" }),
+    });
+    if (!res2.ok) { const body = await res2.text(); throw new Error(`OpenRouter HTTP ${res2.status}: ${body}`); }
+    const content2 = (await res2.json())?.choices?.[0]?.message?.content;
+    if (!content2 || !String(content2).trim()) throw new Error("Resposta vazia do modelo.");
+    return content2;
+  }
   return content;
 }
 
@@ -700,6 +727,14 @@ async function callGroq(messages, modelIndex = 0) {
   if (!key) throw new Error("GROQ_API_KEY não configurada.");
   const model = GROQ_MODELS[modelIndex % GROQ_MODELS.length];
   log(`⚡ Groq API · modelo: ${model} (fallback 1)`);
+  // Run 279: o gpt-oss-20b tentou chamar uma ferramenta browser.search que
+  // nao existe e o Groq devolveu HTTP 400 "Tool choice is none, but model
+  // called a tool". O modelo nao pode chamar ferramenta nenhuma: resposta
+  // so em texto, com tool_choice none e instrucao no sistema.
+  const groqMessages = [
+    { role: "system", content: "Responda somente com texto. Nao chame nenhuma ferramenta, nao use busca na web, nao invente funcao." },
+    ...messages.filter((m) => m.role !== "system"),
+  ];
   const res = await fetch(GROQ_URL, {
     signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
     method: "POST",
@@ -707,12 +742,28 @@ async function callGroq(messages, modelIndex = 0) {
       "Content-Type": "application/json",
       Authorization: `Bearer ${key}`,
     },
-    body: JSON.stringify({ model, messages, max_tokens: 8000, temperature: 0.7 }),
+    body: JSON.stringify({ model, messages: groqMessages, max_tokens: 8000, temperature: 0.7, tool_choice: "none" }),
   });
   if (!res.ok) { const body = await res.text(); throw new Error(`Groq HTTP ${res.status}: ${body}`); }
   const data = await res.json();
   const content = data?.choices?.[0]?.message?.content;
-  if (!content) throw new Error("Resposta vazia do Groq.");
+  if (!content || !String(content).trim()) {
+    log(`⚠️  Groq (${model}): resposta vazia, tentando de novo uma vez...`);
+    await sleep(3000);
+    const res2 = await fetch(GROQ_URL, {
+      signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Authorization": `Bearer ${key}`,
+      },
+      body: JSON.stringify({ model, messages: groqMessages, max_tokens: 8000, temperature: 0.7, tool_choice: "none" }),
+    });
+    if (!res2.ok) { const body = await res2.text(); throw new Error(`Groq HTTP ${res2.status}: ${body}`); }
+    const content2 = (await res2.json())?.choices?.[0]?.message?.content;
+    if (!content2 || !String(content2).trim()) throw new Error("Resposta vazia do Groq.");
+    return content2;
+  }
   return content;
 }
 
@@ -857,29 +908,38 @@ async function validateResearch(raw, groundingUrls, providerLabel) {
   const verified = await verifyLegalSources(research.sources, groundingUrls, {
     fetchedTexts: fetchedSourceTexts.size > 0 ? fetchedSourceTexts : null,
   });
-  if (!verified.ok) {
+  // Run 279: o modelo citou uma URL do CNJ com HTTP 404 e a verificacao
+  // abortava a pesquisa inteira, mesmo com outras fontes boas. Agora a
+  // URL com problema e registrada com o endereco exato no log, descartada,
+  // e a pesquisa continua com as fontes verificadas. A trava continua: sem
+  // pelo menos 2 fontes verificadas e sem nenhuma afirmacao sustentada por
+  // elas, nada e publicado.
+  if (verified.errors.length > 0) {
+    log(`⚠️  ${providerLabel}: fontes citadas com problema, descartadas, pesquisa continua com as verificadas: ${verified.errors.join(" ")}`);
+  }
+  if (verified.sources.length < 2) {
     throw new Error(
       `${providerLabel}: verificação de fontes falhou: ${verified.errors.join(" ")}`
     );
   }
   const verifiedIds = new Set(verified.sources.map((source) => source.id));
-  const unsupportedClaims = research.claims.filter(
+  const supportedClaims = research.claims.filter(
     (claim) =>
-      !claim ||
-      typeof claim.claim !== "string" ||
-      !claim.claim.trim() ||
-      !Array.isArray(claim.sourceIds) ||
-      claim.sourceIds.length === 0 ||
-      claim.sourceIds.some((id) => !verifiedIds.has(id))
+      claim &&
+      typeof claim.claim === "string" &&
+      claim.claim.trim() &&
+      Array.isArray(claim.sourceIds) &&
+      claim.sourceIds.length > 0 &&
+      claim.sourceIds.every((id) => verifiedIds.has(id))
   );
-  if (research.claims.length === 0 || unsupportedClaims.length > 0) {
+  if (supportedClaims.length === 0) {
     throw new Error(`${providerLabel}: pesquisa tem afirmações sem fontes verificadas.`);
   }
-  if (verified.sources.length < 2) {
-    throw new Error(`${providerLabel}: menos de duas fontes primárias verificadas.`);
+  if (supportedClaims.length < research.claims.length) {
+    log(`⚠️  ${providerLabel}: ${research.claims.length - supportedClaims.length} afirmacao(oes) sem fonte verificada removida(s) da pesquisa.`);
   }
   log(`🔎 ${providerLabel}: pesquisa verificou ${verified.sources.length} fontes oficiais.`);
-  return { claims: research.claims, sources: verified.sources, researchedBy: providerLabel };
+  return { claims: supportedClaims, sources: verified.sources, researchedBy: providerLabel };
 }
 
 // Pesquisa via Gemini, com busca na web (google_search). Retry com backoff
@@ -1059,35 +1119,81 @@ async function researchViaGroq(topic, prompt) {
 // Baixa uma pagina oficial e devolve titulo e texto puro. Falha de download,
 // pagina vazia ou conteudo que nao e HTML devolvem null e a URL e descartada
 // com log, sem travar a rodada.
-async function fetchPageText(url) {
-  try {
-    const res = await fetch(url, {
-      signal: AbortSignal.timeout(15000),
-      headers: { "User-Agent": "LisomarLegalSourceVerifier/1.0" },
-    });
-    if (!res.ok) {
-      log(`⚠️  Fonte oficial fora do ar ou com erro (HTTP ${res.status}): ${url}`);
-      return null;
+async function fetchPageText(url, topic = "") {
+  // Run 279: o Planalto deu fetch failed e o STJ foi descartado por pouco
+  // texto util. Sites oficiais bloqueiam fetch sem cabecalho de navegador,
+  // entao agora vai User-Agent e Accept de navegador, com uma segunda
+  // tentativa se falhar. Paginas longas, como o Codigo Penal, tem o artigo
+  // util longe do comeco: se o texto passar de 12000 caracteres, o script
+  // recorta janelas em volta das palavras do tema, em vez de ficar so com
+  // o comeco da pagina.
+  const headers = {
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+    Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8",
+  };
+  let lastErr = null;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const res = await fetch(url, {
+        signal: AbortSignal.timeout(20000),
+        headers,
+      });
+      if (!res.ok) {
+        if (res.status >= 500 && attempt === 1) {
+          log(`⚠️  Fonte oficial com HTTP ${res.status}, tentando de novo: ${url}`);
+          await sleep(2000);
+          continue;
+        }
+        log(`⚠️  Fonte oficial fora do ar ou com erro (HTTP ${res.status}): ${url}`);
+        return null;
+      }
+      const contentType = res.headers.get("content-type") ?? "";
+      if (!/text\/html|application\/xhtml\+xml|text\/plain/i.test(contentType)) {
+        log(`⚠️  Fonte oficial nao e HTML legivel: ${url}`);
+        return null;
+      }
+      const html = await res.text();
+      const titleMatch = html.match(/<title[^>]*>([^<]{3,200})<\/title>/i);
+      const title = titleMatch ? normalizeText(titleMatch[1]) : `Fonte oficial: ${new URL(url).hostname}`;
+      const fullText = extractPlainText(html);
+      let text = fullText;
+      if (fullText.length > 12000) {
+        const keywords = String(topic || "")
+          .toLowerCase()
+          .split(/[^\p{L}]+/u)
+          .filter((w) => w.length > 3);
+        const lower = fullText.toLowerCase();
+        const windows = [];
+        for (const kw of keywords) {
+          let idx = lower.indexOf(kw);
+          while (idx >= 0 && windows.length < 4) {
+            windows.push(fullText.slice(Math.max(0, idx - 1500), idx + 4500));
+            idx = lower.indexOf(kw, idx + kw.length);
+          }
+          if (windows.length >= 4) break;
+        }
+        text = windows.length > 0 ? windows.join("\n...\n") : fullText.slice(0, 12000);
+      } else {
+        text = fullText.slice(0, 12000);
+      }
+      if (text.length < 800) {
+        log(`⚠️  Fonte oficial com pouco texto util, descartada: ${url}`);
+        return null;
+      }
+      log(`📥 Fonte oficial baixada (${text.length} caracteres): ${url}`);
+      return { url, title, text };
+    } catch (err) {
+      lastErr = err;
+      if (attempt === 1) {
+        log(`⚠️  Falha ao baixar ${url}, tentando de novo: ${err.message}`);
+        await sleep(2000);
+        continue;
+      }
     }
-    const contentType = res.headers.get("content-type") ?? "";
-    if (!/text\/html|application\/xhtml\+xml|text\/plain/i.test(contentType)) {
-      log(`⚠️  Fonte oficial nao e HTML legivel: ${url}`);
-      return null;
-    }
-    const html = await res.text();
-    const titleMatch = html.match(/<title[^>]*>([^<]{3,200})<\/title>/i);
-    const title = titleMatch ? normalizeText(titleMatch[1]) : `Fonte oficial: ${new URL(url).hostname}`;
-    const text = extractPlainText(html).slice(0, 9000);
-    if (text.length < 800) {
-      log(`⚠️  Fonte oficial com pouco texto util, descartada: ${url}`);
-      return null;
-    }
-    log(`📥 Fonte oficial baixada (${text.length} caracteres): ${url}`);
-    return { url, title, text };
-  } catch (err) {
-    log(`⚠️  Nao foi possivel baixar a fonte oficial ${url}: ${err.message}`);
-    return null;
   }
+  log(`⚠️  Nao foi possivel baixar a fonte oficial ${url}: ${lastErr ? lastErr.message : "fetch failed"}`);
+  return null;
 }
 
 // Baixa as paginas oficiais do tema e guarda o texto em fetchedSourceTexts.
@@ -1101,7 +1207,7 @@ async function fetchOfficialSources(topic) {
   log(`📥 Baixando fontes oficiais do tema antes de chamar a IA (${urls.length} candidatas).`);
   const fetched = [];
   for (const url of urls) {
-    const page = await fetchPageText(url);
+    const page = await fetchPageText(url, topic);
     if (!page) continue;
     const id = `S${fetched.length + 1}`;
     fetched.push({ id, title: page.title, url: page.url, text: page.text });

@@ -113,11 +113,17 @@ async function fetchOfficialPage(initialUrl, fetchImpl) {
       throw new Error(`Source redirected outside the official-source allowlist: ${currentUrl.href}`);
     }
 
+    // Run 279: Planalto e STJ bloqueiam fetch sem cabecalho de navegador.
+    // Vai User-Agent e Accept de navegador, como no fetch de fontes do script.
     const response = await fetchImpl(currentUrl, {
       method: "GET",
       redirect: "manual",
-      signal: AbortSignal.timeout(10000),
-      headers: { "User-Agent": "LisomarLegalSourceVerifier/1.0" },
+      signal: AbortSignal.timeout(15000),
+      headers: {
+        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+        Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8",
+      },
     });
 
     if ([301, 302, 303, 307, 308].includes(response.status)) {
@@ -220,7 +226,8 @@ export function verifySourcesAgainstFetchedText(sources, fetchedTexts) {
     verified.push({ ...source, url: normalizedUrl, verified: true, verifiedAt: new Date().toISOString().slice(0, 10) });
   }
 
-  return { ok: errors.length === 0 && verified.length >= 2, errors, sources: verified };
+  // Run 279: uma fonte com URL 404, como a do CNJ, abortava a pesquisa inteira. Agora a fonte ruim e descartada e o resto continua: basta ter pelo menos 2 fontes verificadas.
+  return { ok: verified.length >= 2, errors, sources: verified };
 }
 
 export function validateArticleSourceIds(article, sources) {
@@ -542,5 +549,6 @@ export async function verifyLegalSources(
     }
   }
 
-  return { ok: errors.length === 0 && verified.length >= 2, errors, sources: verified };
+  // Run 279: uma fonte com URL 404, como a do CNJ, abortava a pesquisa inteira. Agora a fonte ruim e descartada e o resto continua: basta ter pelo menos 2 fontes verificadas.
+  return { ok: verified.length >= 2, errors, sources: verified };
 }
