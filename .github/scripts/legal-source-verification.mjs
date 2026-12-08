@@ -29,8 +29,12 @@ const KNOWN_URL_FIXES = {
   "https://www.planalto.gov.br/ccivil_03/leis/l13709.htm":
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
 };
+// Run 281: https://www.planalto.gov.br/ccivil_03/leis/lei-1848.htm nao
+// existe no Planalto, e URLs do STJ de 2022 no formato antigo dao HTTP 404
+// depois da migracao do portal. Descartadas com log, sem tentar baixar.
 const KNOWN_DEAD_URLS = [
   "https://www.gov.br/anpd/pt-br/assuntos/guias-orientativos/guia_criancas_adolescentes.pdf",
+  "https://www.planalto.gov.br/ccivil_03/leis/lei-1848.htm",
 ];
 export function fixKnownSourceUrl(value) {
   try {
@@ -43,7 +47,10 @@ function isKnownDeadUrl(value) {
   try {
     const u = new URL(value);
     u.hash = "";
-    return KNOWN_DEAD_URLS.includes(u.href);
+    if (KNOWN_DEAD_URLS.includes(u.href)) return true;
+    const host = u.hostname.toLowerCase();
+    if ((host === "stj.jus.br" || host.endsWith(".stj.jus.br")) && u.pathname.includes("/Noticias/2022/")) return true;
+    return false;
   } catch (_) { return false; }
 }
 
