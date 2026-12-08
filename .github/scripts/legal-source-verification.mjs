@@ -505,7 +505,11 @@ export async function verifyLegalSources(
         const normalizedQuote = normalizeLegalEvidence(quote);
         const normalizedPage = normalizeLegalEvidence(cachedText);
         if (!normalizedQuote || !normalizedPage.includes(normalizedQuote)) {
-          throw new Error(`${id} excerpt does not match the downloaded official source.`);
+          // Antes era throw, e uma unica fonte com trecho ruim abortava a
+          // verificacao inteira, sem dizer qual fonte passou. Agora a fonte
+          // ruim e rejeitada e a verificacao continua com as outras.
+          errors.push(`${id} excerpt does not match the downloaded official source.`);
+          continue;
         }
         verified.push({
           ...source,

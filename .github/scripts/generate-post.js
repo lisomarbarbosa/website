@@ -50,7 +50,32 @@ const POLLINATIONS_URL   = "https://text.pollinations.ai/openai";
 const POLLINATIONS_MODEL = "openai";
 const POLLINATIONS_MIN_GAP_MS = 45000;
 
-const MAX_ATTEMPTS = 8;
+const MAX_ATTEMPTS = 4;
+
+// Limite de tempo da rodada, run 279: 21m59s sem publicar nada.
+// A rodada nao pode ficar tentando para sempre: quando o tempo acabar,
+// ela para com mensagem clara, em vez de esgotar 8 tentativas vezes
+// todos os provedores. O limite e contado desde o inicio do main().
+const RUN_STARTED_AT = Date.now();
+const MAX_RUN_MS = 18 * 60 * 1000;
+const MAX_RESEARCH_MODELS = 3;
+const CALL_TIMEOUT_MS = 90000;
+const POLLINATIONS_MAX_CALLS_PER_RUN = 2;
+let pollinationsCalls = 0;
+const attemptFailures = [];
+function elapsedMs() { return Date.now() - RUN_STARTED_AT; }
+function checkRunDeadline(stage) {
+  if (elapsedMs() > MAX_RUN_MS) {
+    throw new Error(`Tempo da rodada esgotado em ${stage} apos ${Math.round(elapsedMs() / 1000)}s. A rodada parou antes de esgotar as tentativas para nao ficar 22 minutos tentando sem publicar.`);
+  }
+}
+function recordFailure(stage, detail) {
+  attemptFailures.push(`${stage}: ${String(detail).slice(0, 300)}`);
+  log(`❌ Falha registrada (${stage}): ${String(detail).slice(0, 300)}`);
+}
+function failureSummary() {
+  return attemptFailures.length ? ` Motivos por tentativa: ${attemptFailures.join(" | ")}` : "";
+}
 
 // Retry da pesquisa juridica quando o Gemini responde HTTP 429
 // (limite de requisicoes). Espera 30s, depois 60s, depois 120s.
@@ -94,7 +119,7 @@ const GROQ_MODELS = [
   "qwen/qwen3.8-27b",
 ];
 
-const SAME_TOPIC_RETRIES = 3;
+const SAME_TOPIC_RETRIES = 2;
 
 const FALLBACK_IMAGE =
   "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=1200";
@@ -651,6 +676,7 @@ async function callOpenRouter(messages, modelIndex = 0) {
   const model = MODELS[modelIndex % MODELS.length];
   log(`🤖 OpenRouter · modelo: ${model}`);
   const res = await fetch(OPENROUTER_URL, {
+    signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -675,6 +701,7 @@ async function callGroq(messages, modelIndex = 0) {
   const model = GROQ_MODELS[modelIndex % GROQ_MODELS.length];
   log(`⚡ Groq API · modelo: ${model} (fallback 1)`);
   const res = await fetch(GROQ_URL, {
+    signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -696,6 +723,10 @@ async function callGroq(messages, modelIndex = 0) {
 let lastPollinationsCallAt = 0;
 
 async function callPollinations(messages) {
+  if (pollinationsCalls >= POLLINATIONS_MAX_CALLS_PER_RUN) {
+    throw new Error(`Pollinations ja usado ${POLLINATIONS_MAX_CALLS_PER_RUN} vezes nesta rodada, pulado para nao gastar 45s por chamada a toa.`);
+  }
+  pollinationsCalls++;
   const key = process.env.POLLINATIONS_API_KEY;
   const waitMs = POLLINATIONS_MIN_GAP_MS - (Date.now() - lastPollinationsCallAt);
   if (waitMs > 0) {
@@ -708,6 +739,7 @@ async function callPollinations(messages) {
   for (let attempt = 1; attempt <= 2; attempt++) {
     lastPollinationsCallAt = Date.now();
     const res = await fetch(POLLINATIONS_URL, {
+      signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
       method: "POST",
       headers,
       body: JSON.stringify({ model: POLLINATIONS_MODEL, messages, max_tokens: 8192, temperature: 0.7 }),
@@ -753,6 +785,7 @@ async function callGemini(messages) {
   });
 
   const res = await fetch(`${GEMINI_URL}?key=${key}`, {
+    signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
@@ -920,7 +953,9 @@ async function researchViaGemini(topic, prompt) {
 // trecho que não está na página, é rejeitada aqui, como no Gemini.
 async function researchViaOpenRouter(topic, prompt) {
   const errors = [];
-  for (let modelIndex = 0; modelIndex < MODELS.length; modelIndex++) {
+  let consecutive429 = 0;
+  for (let modelIndex = 0; modelIndex < Math.min(MODELS.length, MAX_RESEARCH_MODELS); modelIndex++) {
+    checkRunDeadline("pesquisa OpenRouter");
     const model = MODELS[modelIndex];
     log(`🔍 Pesquisa via OpenRouter, modelo ${modelIndex + 1}/${MODELS.length}: ${model}`);
     try {
@@ -950,12 +985,16 @@ async function researchViaOpenRouter(topic, prompt) {
     } catch (err) {
       // 404: modelo nao existe mais de graca, pula na hora. 429: espera 15s
       // antes do proximo, para nao queimar as tentativas na hora.
-      if (/429/.test(err.message)) await sleep(15000);
+      if (/429/.test(err.message)) {
+        consecutive429++;
+        if (consecutive429 >= 3) { log(`⚠️  OpenRouter: 3 modelos seguidos com 429, parando este caminho.`); break; }
+        await sleep(15000);
+      } else { consecutive429 = 0; }
       log(`⚠️  Pesquisa via OpenRouter (${model}) falhou: ${err.message}`);
       errors.push(`${model}: ${err.message}`);
     }
   }
-  throw new Error(`OpenRouter: todos os ${MODELS.length} modelos falharam. ${errors.join(" | ")}`);
+  throw new Error(`OpenRouter: ${Math.min(MODELS.length, MAX_RESEARCH_MODELS)} modelos tentados, todos falharam. ${errors.join(" | ")}`);
 }
 
 // Pesquisa via Groq, um modelo por vez, na ordem da lista GROQ_MODELS.
@@ -964,7 +1003,9 @@ async function researchViaOpenRouter(topic, prompt) {
 // e confere o trecho literal. Sem duas fontes verificadas, não vale.
 async function researchViaGroq(topic, prompt) {
   const errors = [];
-  for (let modelIndex = 0; modelIndex < GROQ_MODELS.length; modelIndex++) {
+  let consecutive429 = 0;
+  for (let modelIndex = 0; modelIndex < Math.min(GROQ_MODELS.length, MAX_RESEARCH_MODELS); modelIndex++) {
+    checkRunDeadline("pesquisa Groq");
     const model = GROQ_MODELS[modelIndex];
     log(`🔍 Pesquisa via Groq, modelo ${modelIndex + 1}/${GROQ_MODELS.length}: ${model}`);
     try {
@@ -992,12 +1033,16 @@ async function researchViaGroq(topic, prompt) {
       }
       return await validateResearch(raw, groundingUrls, `Groq (${model})`);
     } catch (err) {
-      if (/429/.test(err.message)) await sleep(15000);
+      if (/429/.test(err.message)) {
+        consecutive429++;
+        if (consecutive429 >= 3) { log(`⚠️  Groq: 3 modelos seguidos com 429, parando este caminho.`); break; }
+        await sleep(15000);
+      } else { consecutive429 = 0; }
       log(`⚠️  Pesquisa via Groq (${model}) falhou: ${err.message}`);
       errors.push(`${model}: ${err.message}`);
     }
   }
-  throw new Error(`Groq: todos os ${GROQ_MODELS.length} modelos falharam. ${errors.join(" | ")}`);
+  throw new Error(`Groq: ${Math.min(GROQ_MODELS.length, MAX_RESEARCH_MODELS)} modelos tentados, todos falharam. ${errors.join(" | ")}`);
 }
 
 // ── Pesquisa com fontes baixadas (nao depende do Gemini) ──────────────────────
@@ -1125,7 +1170,8 @@ async function researchFromFetchedSources(topic) {
   const providers = [
     { name: "OpenRouter", call: async (messages) => {
       const errors = [];
-      for (let i = 0; i < MODELS.length; i++) {
+      for (let i = 0; i < Math.min(MODELS.length, MAX_RESEARCH_MODELS); i++) {
+        checkRunDeadline("fontes baixadas OpenRouter");
         try {
           const raw = await callOpenRouter(messages, i);
           return { raw, label: `OpenRouter (${MODELS[i]})` };
@@ -1141,7 +1187,8 @@ async function researchFromFetchedSources(topic) {
     }},
     { name: "Groq", call: async (messages) => {
       const errors = [];
-      for (let i = 0; i < GROQ_MODELS.length; i++) {
+      for (let i = 0; i < Math.min(GROQ_MODELS.length, MAX_RESEARCH_MODELS); i++) {
+        checkRunDeadline("fontes baixadas Groq");
         try {
           const raw = await callGroq(messages, i);
           return { raw, label: `Groq (${GROQ_MODELS[i]})` };
@@ -1302,6 +1349,7 @@ async function researchLegalSources(topic) {
   // seguranca continua valendo: sem pelo menos duas fontes oficiais
   // verificadas, nada e publicado.
   const prompt = await buildResearchPrompt(topic);
+  checkRunDeadline("pesquisa Gemini");
   try {
     log(`🔍 Pesquisa jurídica via Gemini para: "${topic}"`);
     return await researchViaGemini(topic, prompt);
@@ -2120,8 +2168,9 @@ async function main() {
   let lastRejectionReason = "";
 
   while (attempt < MAX_ATTEMPTS) {
+    checkRunDeadline(`tentativa ${attempt + 1}`);
     attempt++;
-    log(`\n🔄 Tentativa ${attempt}/${MAX_ATTEMPTS}`);
+    log(`\n🔄 Tentativa ${attempt}/${MAX_ATTEMPTS} (tempo da rodada: ${Math.round(elapsedMs() / 1000)}s de ${Math.round(MAX_RUN_MS / 1000)}s)`);
 
     const needNewTopic = topic === null || topicRetries >= SAME_TOPIC_RETRIES;
     const reinforced   = topic !== null && topicRetries > 0 && !needNewTopic;
@@ -2183,7 +2232,8 @@ async function main() {
           }
           continue;
         }
-        throw new Error(`Publication blocked: legal sources could not be verified. ${err.message}`);
+        recordFailure(`pesquisa do tema "${topic}"`, err.message);
+        throw new Error(`Publication blocked: legal sources could not be verified. ${err.message}${failureSummary()}`);
       }
     }
 
@@ -2197,6 +2247,7 @@ async function main() {
         correctionFeedback
       );
     } catch (err) {
+      recordFailure(`geracao do tema "${topic}"`, err.message);
       log(`❌ Falha na geração: ${err.message}`);
       removedClaims.push({ location: "Geracao do artigo", reason: `Geracao falhou ou citou fonte invalida: ${err.message}. O bloco nao entrou no artigo.` });
       continue;
@@ -2380,7 +2431,8 @@ async function main() {
   } catch (auditErr) {
     log(`⚠️  Nao foi possivel salvar o relatorio de auditoria do artigo reprovado: ${auditErr.message}`);
   }
-  throw new Error(`❌ Não foi possível gerar um artigo aprovado após ${MAX_ATTEMPTS} tentativas.`);
+  log(`📋 RESUMO DA RODADA: nenhuma tentativa aprovou um artigo.${failureSummary()}`);
+  throw new Error(`❌ Não foi possível gerar um artigo aprovado após ${MAX_ATTEMPTS} tentativas em ${Math.round(elapsedMs() / 1000)}s.${failureSummary()}`);
 }
 
 main().catch(err => {
