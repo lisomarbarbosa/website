@@ -6,13 +6,13 @@
 
 ---
 
-## 📄 golpe-da-falsa-central-de-atendimento-do-banco-por-telefone-e-whatsapp.ts
+## 📄 golpe-do-falso-promotor-no-whatsapp-operacao-persona.ts
 
-**Caminho:** `src/content/blog/golpe-da-falsa-central-de-atendimento-do-banco-por-telefone-e-whatsapp.ts`
+**Caminho:** `src/content/blog/golpe-do-falso-promotor-no-whatsapp-operacao-persona.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
-| Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
+| Decreto-Lei nº 2.848/1940 (CP) | ✅ Vigente | — |
 
 **Leis detectadas:** 1 | **Problemas:** 0
 
