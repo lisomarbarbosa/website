@@ -11,6 +11,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'golpe-do-falso-promotor-no-whatsapp-operacao-persona',
+    title: 'Golpe do Falso Promotor no WhatsApp: Como Funciona e Como se Proteger',
+    excerpt: 'Uma mensagem no WhatsApp com a foto de um promotor de verdade ameaça prisão e cobra Pix para resolver. Entenda o golpe desmontado pela Operação Persona e como se proteger.',
+    date: '2026-12-08',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image:
+'https://images.unsplash.com/photo-1611532736597-de2d4265fba3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'golpe-da-falsa-central-de-atendimento-do-banco-por-telefone-e-whatsapp',
     title: 'Golpe da Falsa Central de Atendimento do Banco por Telefone e WhatsApp',
     excerpt: 'O telefone toca, a voz diz que é do banco e a conta está em risco. Entenda como funciona o golpe da falsa central de atendimento, o que o banco nunca pede, como pedir a devolução pelo MED e quais são os seus direitos.',
