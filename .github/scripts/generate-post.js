@@ -1613,6 +1613,38 @@ function sentenceScore(sentence, keywords) {
 // menos 2 frases relevantes em pelo menos 2 fontes. Quando devolve null,
 // registra no log o motivo exato: fontes baixadas, caracteres de cada uma,
 // palavras procuradas e frases encontradas por fonte.
+// Run 286: as afirmacoes e as fontes podem sair de sincronia quando a
+// verificacao descarta uma fonte (por exemplo, S2 com trecho que nao bate
+// no texto baixado). As afirmacoes continuavam citando S2, o modelo via
+// S2 no pacote de evidencias e citava S2 no artigo, e a validacao
+// reprovava o artigo por fonte desconhecida. Por isso, depois de
+// verificar, so ficam as afirmacoes sustentadas por fontes verificadas.
+function filterClaimsToVerified(claims, verifiedSources) {
+  const verifiedIds = new Set((verifiedSources ?? []).map((s) => s.id));
+  const kept = (claims ?? []).filter(
+    (c) =>
+      Array.isArray(c?.sourceIds) &&
+      c.sourceIds.length > 0 &&
+      c.sourceIds.every((id) => verifiedIds.has(id))
+  );
+  const dropped = (claims ?? []).length - kept.length;
+  if (dropped > 0) {
+    log(`⚠️  ${dropped} afirmacao(oes) removida(s) porque citava(m) fonte descartada na verificacao.`);
+  }
+  return kept;
+}
+
+// Lista explicita de fontes validas para o prompt de geracao, com ID, URL
+// e trecho de cada uma, para o modelo nao precisar adivinhar quais IDs
+// existem. Run 286: o modelo citou S2 sem saber que S2 tinha sido
+// descartada na verificacao.
+function buildValidSourceList(research) {
+  const sources = research?.sources ?? [];
+  return sources
+    .map((s) => `${s.id} - ${s.url} - trecho: ${(s.quote || "").slice(0, 300)}`)
+    .join("\n");
+}
+
 function extractResearchFromFetchedText(topic, fetched, fetchedTexts) {
   const keywords = expandTopicKeywords(topic);
   const claims = [];
@@ -1645,8 +1677,18 @@ function extractResearchFromFetchedText(topic, fetched, fetchedTexts) {
     log(`⚠️  Extracao deterministica: verificacao contra o texto baixado falhou: ${result.errors.join(" ")}`);
     return null;
   }
-  log(`🔎 Extracao deterministica: pesquisa verificou ${result.sources.length} fontes oficiais, ${claims.length} frases relevantes, sem pedir citacao ao modelo.`);
-  return { claims, sources: result.sources, researchedBy: "Extracao deterministica de fontes baixadas" };
+  // Run 286: a verificacao pode descartar uma fonte (S2, por exemplo) e
+  // as afirmacoes continuavam citando o ID descartado. O modelo via S2
+  // nas afirmacoes, citava S2 no artigo e a validacao reprovava tudo por
+  // fonte desconhecida. So ficam as afirmacoes sustentadas por fontes que
+  // passaram na verificacao.
+  const supportedClaims = filterClaimsToVerified(claims, result.sources);
+  if (supportedClaims.length < 2) {
+    log(`⚠️  Extracao deterministica: depois de descartar fontes nao verificadas, sobraram ${supportedClaims.length} frase(s) sustentada(s) em ${result.sources.length} fonte(s). Seguindo para os provedores de IA.`);
+    return null;
+  }
+  log(`🔎 Extracao deterministica: pesquisa verificou ${result.sources.length} fontes oficiais, ${supportedClaims.length} frases relevantes, sem pedir citacao ao modelo.`);
+  return { claims: supportedClaims, sources: result.sources, researchedBy: "Extracao deterministica de fontes baixadas" };
 }
 
 function buildResearchPromptFromSources(topic, fetched) {
@@ -1996,6 +2038,18 @@ async function generateArticle(
 ) {
   log(`✍️  Gerando artigo sobre: "${topic}"${reinforced ? " [modo reforçado]" : ""}`);
 
+  // Run 286: o artigo citou S2, mas S2 nao estava na pesquisa, porque a
+  // verificacao tinha descartado essa fonte. Sem a lista explicita, o
+  // modelo nao sabe quais IDs existem. Se a pesquisa tiver menos de 2
+  // fontes verificadas, nao gera: gerar assim so faria o modelo inventar
+  // um ID que nao existe.
+  const validSourceIds = (research?.sources ?? []).map((s) => s.id);
+  if (validSourceIds.length < 2) {
+    throw new Error(`Pesquisa com apenas ${validSourceIds.length} fonte(s) verificada(s) (${validSourceIds.join(", ") || "nenhuma"}). Nao da para gerar sem inventar fonte.`);
+  }
+  log(`📚 Geracao com ${validSourceIds.length} fonte(s) verificada(s): ${validSourceIds.join(", ")}.`);
+  const validSourceList = buildValidSourceList(research);
+
   const systemPrompt = buildSystemPrompt(reinforced);
 
   const userPrompt = `
@@ -2005,6 +2059,11 @@ Escreva um artigo jurídico completo sobre o tema: "${topic}".
 Use EXCLUSIVELY the verified research evidence below. Do not introduce legal propositions, case law, dates, deadlines, penalties, or procedural advice that are not directly supported by the evidence.
 Apply this current-law guidance whenever the article discusses platforms, user-generated content, or the Marco Civil:
 ${CURRENT_PLATFORM_LIABILITY_GUIDANCE}
+
+FONTES VERIFICADAS NESTA PESQUISA (use SOMENTE estes IDs, nunca outro):
+${validSourceList}
+
+A pesquisa tem ${validSourceIds.length} fonte(s) verificada(s): ${validSourceIds.join(", ")}. Cite SOMENTE esses IDs em introSourceIds, alertSourceIds, paragraphSourceIds, sourceIds e closingSourceIds. Se citar qualquer outro ID, o artigo e reprovado.
 
 EVIDENCE PACK:
 ${JSON.stringify(research, null, 2)}
@@ -2134,7 +2193,37 @@ IMPORTANT: All string values must use double quotes. Escape any internal double 
   if (!Array.isArray(data.sections)        || data.sections.length < 2)        throw new Error("sections inválido.");
   if (!Array.isArray(data.actionSteps)     || data.actionSteps.length < 2)     throw new Error("actionSteps inválido.");
   if (!Array.isArray(data.preventionItems) || data.preventionItems.length < 2) throw new Error("preventionItems inválido.");
-  const sourceErrors = validateArticleSourceIds(data, research.sources);
+  // Run 286: o artigo citou S2, que nao estava na pesquisa, e foi
+  // reprovado direto nas tentativas 3 e 4, sempre com o mesmo erro. Agora,
+  // em vez de reprovar direto, tenta de novo uma vez com a lista explicita
+  // de fontes validas, para o modelo corrigir os IDs citados.
+  let sourceErrors = validateArticleSourceIds(data, research.sources);
+  if (sourceErrors.length > 0) {
+    const invalidIds = [...new Set(
+      sourceErrors.flatMap((e) => e.match(/"S\d+"/g) ?? []).map((x) => x.replace(/"/g, ""))
+    )];
+    log(`⚠️  Artigo citou fonte invalida (${sourceErrors.join(" ")}). Tentando de novo uma vez com a lista explicita de fontes validas (${validSourceIds.join(", ")})...`);
+    try {
+      const retryRaw = await callAI([
+        { role: "system", content: systemPrompt },
+        { role: "user", content: `${userPrompt}\n\nCORRECAO OBRIGATORIA: a versao anterior citou fonte(s) invalida(s): ${invalidIds.join(", ") || "desconhecida"}. As UNICAS fontes validas sao:\n${validSourceList}\nReescreva o mesmo artigo em JSON valido, citando SOMENTE esses IDs. Nunca cite outro ID.` },
+      ], modelIndex);
+      const retryData = extractJson(retryRaw);
+      for (const field of ["title", "intro", "alertTitle", "alertBody", "sections", "actionSteps", "preventionItems", "closing"]) {
+        if (!retryData[field]) throw new Error(`Campo ausente no JSON da nova tentativa: ${field}`);
+      }
+      const retryErrors = validateArticleSourceIds(retryData, research.sources);
+      if (retryErrors.length === 0) {
+        data = retryData;
+        sourceErrors = [];
+        log(`✅ Nova tentativa corrigiu as fontes citadas.`);
+      } else {
+        log(`⚠️  Nova tentativa ainda citou fonte invalida: ${retryErrors.join(" ")}`);
+      }
+    } catch (retryErr) {
+      log(`⚠️  Nova tentativa com lista explicita de fontes falhou: ${String(retryErr.message).slice(0, 200)}`);
+    }
+  }
   if (sourceErrors.length > 0) {
     throw new Error(`Missing or invalid paragraph sources: ${sourceErrors.join(" ")}`);
   }
@@ -2780,6 +2869,20 @@ async function main() {
   while (attempt < MAX_ATTEMPTS) {
     checkRunDeadline(`tentativa ${attempt + 1}`);
     attempt++;
+    // Run 286: o artigo, a auditoria e o slug da tentativa anterior
+    // vazavam para a tentativa atual. No fim, o relatorio REPROVADO saiu
+    // com o slug e o motivo de outro tema (servicos notariais, artigo 4 da
+    // LGPD confundido com paragrafo 4 do artigo 23), e nao do tema da
+    // rodada, golpe do falso juiz. Limpa tudo a cada tentativa: o
+    // relatorio final so pode falar do tema atual. As afirmacoes removidas
+    // (removedClaims) continuam acumulando, porque sao o historico da
+    // rodada inteira.
+    lastArticle = null;
+    lastArticleSlug = null;
+    lastEditorialAudit = null;
+    lastJuridicalAudit = null;
+    lastSecondReview = null;
+    lastRejectionReason = "";
     log(`\n🔄 Tentativa ${attempt}/${MAX_ATTEMPTS} (tempo da rodada: ${Math.round(elapsedMs() / 1000)}s de ${Math.round(MAX_RUN_MS / 1000)}s)`);
 
     const needNewTopic = topic === null || topicRetries >= SAME_TOPIC_RETRIES;
@@ -2866,6 +2969,11 @@ async function main() {
       recordFailure(`geracao do tema "${topic}"`, err.message);
       log(`❌ Falha na geração: ${err.message}`);
       removedClaims.push({ location: "Geracao do artigo", reason: `Geracao falhou ou citou fonte invalida: ${err.message}. O bloco nao entrou no artigo.` });
+      // Run 286: as tentativas 3 e 4 falharam do mesmo jeito (fonte S2
+      // desconhecida) porque a proxima tentativa nao sabia do erro. Passa
+      // o erro como correcao para a proxima tentativa do mesmo tema. Se
+      // for sorteado um tema novo, correctionFeedback e zerado junto.
+      correctionFeedback = `A geracao anterior falhou: ${err.message}. Cite somente os IDs de fontes validos da pesquisa e nao invente fonte.`;
       continue;
     }
 
@@ -2892,11 +3000,15 @@ async function main() {
     if (!juridicalAudit.ok) {
       log(`🔁 Artigo reprovado na auditoria jurídica — tentando corrigir com as mesmas fontes verificadas.`);
       log(`   Motivo: ${juridicalAudit.reason}`);
+      for (const item of juridicalAudit.errors ?? []) {
+        log(`   Erro juridico: ${item}`);
+      }
       for (const item of [...(juridicalAudit.errors ?? []), ...(juridicalAudit.corrections ?? [])]) {
         removedClaims.push({ location: "Auditoria juridica", reason: item });
       }
       lastRejectionReason = juridicalAudit.reason || "Reprovado na auditoria juridica.";
       correctionFeedback = juridicalAudit.feedback;
+      log(`   A proxima tentativa recebe essa correcao para nao repetir o mesmo erro.`);
       continue;
     }
 
@@ -3048,7 +3160,10 @@ async function main() {
     // aconteceu, entao o arquivo se perdeu. Deixa claro no log que a
     // pesquisa e a auditoria ja estavam prontas e o que travou foi a
     // publicacao, para ninguem achar que nada foi feito.
-    log(`📋 Auditoria gerada MAS o artigo NAO foi publicado: docs/auditoria/${failSlug}.md (status REPROVADO).`);
+    // Run 286: o relatorio REPROVADO saiu com o slug de outro tema, porque
+    // o estado da tentativa anterior vazou. Agora o estado e limpo a cada
+    // tentativa, e o log registra o tema atual junto com o slug.
+    log(`📋 Auditoria gerada MAS o artigo NAO foi publicado: docs/auditoria/${failSlug}.md (tema atual: "${topic}", status REPROVADO).`);
     log(`   A pesquisa e a auditoria ja estavam prontas. O que travou foi: ${lastRejectionReason || "geracao ou validacao do artigo, veja o resumo abaixo."}`);
     log(`   Atencao: o workflow so commita esse arquivo se o passo de commit tiver "git add docs/auditoria/".`);
   } catch (auditErr) {
