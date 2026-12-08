@@ -74,8 +74,13 @@ const KNOWN_URL_FIXES = {
   "https://www.planalto.gov.br/ccivil_03/leis/l13709.htm":
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
 };
+// Run 281: o modelo citou https://www.planalto.gov.br/ccivil_03/leis/lei-1848.htm,
+// que nao existe no Planalto, e uma URL do STJ de 2022 no formato antigo,
+// que da HTTP 404 depois da migracao do portal. Nenhuma das duas tem
+// correcao conhecida, entao sao descartadas com log, sem tentar baixar.
 const KNOWN_DEAD_URLS = [
   "https://www.gov.br/anpd/pt-br/assuntos/guias-orientativos/guia_criancas_adolescentes.pdf",
+  "https://www.planalto.gov.br/ccivil_03/leis/lei-1848.htm",
 ];
 function fixKnownUrl(value) {
   try {
@@ -88,7 +93,10 @@ function isKnownDeadUrl(value) {
   try {
     const u = new URL(value);
     u.hash = "";
-    return KNOWN_DEAD_URLS.includes(u.href);
+    if (KNOWN_DEAD_URLS.includes(u.href)) return true;
+    const host = u.hostname.toLowerCase();
+    if ((host === "stj.jus.br" || host.endsWith(".stj.jus.br")) && u.pathname.includes("/Noticias/2022/")) return true;
+    return false;
   } catch (_) { return false; }
 }
 const CALL_TIMEOUT_MS = 90000;
@@ -1277,6 +1285,88 @@ async function fetchOfficialSources(topic) {
   return fetched;
 }
 
+// ── Extracao deterministica de frases das fontes baixadas (run 281) ────────
+// Run 281: a pesquisa com fontes baixadas falhou nos 4 provedores porque
+// dependia do modelo citar trechos no formato livre, e os modelos gratuitos
+// nao fazem isso: openrouter/free, Groq e Gemini devolveram "menos de duas
+// fontes com trechos ou nenhuma proposicao sustentada". O modelo nao precisa
+// mais citar nada: o PROPRIO SCRIPT quebra o texto baixado em frases,
+// filtra as frases com as palavras do tema e monta a pesquisa com essas
+// frases, com fonte e trecho ja verificados. O modelo so escreve o artigo
+// a partir dessas frases. O trecho e uma frase literal do texto baixado,
+// entao a verificacao por similaridade passa, e a trava de 2 fontes continua.
+const DETERMINISTIC_LEGAL_WORDS = [
+  "lei", "artigo", "direito", "responsabilidade", "banco", "fraude",
+  "golpe", "dados", "pessoais", "consumidor", "crime", "pena", "multa",
+  "indenizacao", "danos", "prazo", "conta", "whatsapp", "telefone",
+];
+function topicKeywords(topic) {
+  return String(topic || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .split(/[^a-z]+/)
+    .filter((w) => w.length > 3 && !["para", "pelo", "pela", "como", "sobre", "entre"].includes(w));
+}
+function splitSentences(text) {
+  return String(text || "")
+    .replace(/\s+/g, " ")
+    .split(/(?<=[.!?])\s+/)
+    .map((x) => x.trim())
+    .filter((x) => x.length >= 60 && x.length <= 600);
+}
+function sentenceScore(sentence, keywords) {
+  const words = new Set(
+    sentence.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().split(/[^a-z]+/).filter(Boolean)
+  );
+  const hits = keywords.filter((k) => words.has(k));
+  const legalHits = DETERMINISTIC_LEGAL_WORDS.filter((w) => words.has(w));
+  // Vale com 2 palavras do tema, ou 1 palavra do tema mais 1 palavra juridica.
+  if (hits.length >= 2) return 2 + hits.length;
+  if (hits.length === 1 && legalHits.length >= 1) return 2;
+  return 0;
+}
+// Extrai a pesquisa direto do texto baixado, sem chamar IA para citar.
+// Devolve { claims, sources, researchedBy } ou null, quando nao ha pelo
+// menos 2 frases relevantes em pelo menos 2 fontes. Quando devolve null,
+// registra no log o motivo exato: fontes baixadas, caracteres de cada uma,
+// palavras procuradas e frases encontradas por fonte.
+function extractResearchFromFetchedText(topic, fetched, fetchedTexts) {
+  const keywords = topicKeywords(topic);
+  const claims = [];
+  const sources = [];
+  const diagnostics = [];
+  for (const f of fetched) {
+    const sentences = splitSentences(f.text);
+    const scored = sentences
+      .map((sentence) => ({ sentence, score: sentenceScore(sentence, keywords) }))
+      .filter((x) => x.score >= 2)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 3);
+    diagnostics.push(`${f.id} ${f.url}: ${f.text.length} caracteres, ${sentences.length} frases, ${scored.length} relevantes`);
+    if (scored.length === 0) continue;
+    // Uma entrada por fonte, com a melhor frase como trecho. As outras
+    // frases viram proposicoes da mesma fonte, sem duplicar o ID.
+    sources.push({ id: f.id, title: f.title, url: f.url, quote: scored[0].sentence });
+    for (const item of scored) {
+      claims.push({ claim: item.sentence, sourceIds: [f.id] });
+    }
+  }
+  log(`🔎 Extracao deterministica: tema "${topic}", palavras procuradas: ${keywords.join(", ")}.`);
+  for (const d of diagnostics) log(`   ${d}`);
+  if (sources.length < 2 || claims.length < 2) {
+    log(`⚠️  Extracao deterministica nao achou 2 frases relevantes em 2 fontes (${sources.length} fonte(s), ${claims.length} frase(s)). Seguindo para os provedores de IA.`);
+    return null;
+  }
+  const result = verifySourcesAgainstFetchedText(sources, fetchedTexts);
+  if (!result.ok) {
+    log(`⚠️  Extracao deterministica: verificacao contra o texto baixado falhou: ${result.errors.join(" ")}`);
+    return null;
+  }
+  log(`🔎 Extracao deterministica: pesquisa verificou ${result.sources.length} fontes oficiais, ${claims.length} frases relevantes, sem pedir citacao ao modelo.`);
+  return { claims, sources: result.sources, researchedBy: "Extracao deterministica de fontes baixadas" };
+}
+
 function buildResearchPromptFromSources(topic, fetched) {
   const sourcesText = fetched
     .map((f) => `[${f.id}] ${f.title}\nURL: ${f.url}\nTEXTO DA FONTE:\n${f.text}`)
@@ -1323,6 +1413,13 @@ async function researchFromFetchedSources(topic) {
       return [u.href, f.text];
     })
   );
+
+  // Run 281: tenta primeiro a extracao deterministica. Se o texto baixado
+  // ja sustenta o tema com frases literais, nao precisa pedir citacao ao
+  // modelo, que e o que falhava nos 4 provedores. Se nao sustentar, cai
+  // para os provedores, como antes.
+  const deterministic = extractResearchFromFetchedText(topic, fetched, fetchedTexts);
+  if (deterministic) return deterministic;
 
   const providers = [
     { name: "OpenRouter", call: async (messages) => {
@@ -1493,6 +1590,17 @@ async function researchViaPollinations(topic, prompt) {
   }
 }
 
+// Run 281: o erro final dizia "falhou por HTTP 429" e "cota do Gemini
+// esgotou", mas no log as falhas foram de verificacao e de falta de fontes
+// primarias, nao de 429. A causa: o main() testava err.message.includes("429"),
+// e a mensagem junta continha "429" de um caminho so, o do Gemini, mesmo
+// com os outros caminhos falhando por outro motivo. Agora cada caminho
+// registra se falhou MESMO por 429, e so e 429 quando TODOS os caminhos
+// falharam por 429. O 413 do Groq, por limite de tokens, nao conta como 429.
+function isRateLimitError(err) {
+  return /(^|[^0-9])429([^0-9]|$)/.test(String(err && err.message ? err.message : err));
+}
+
 async function researchLegalSources(topic) {
   const errors = [];
 
@@ -1512,7 +1620,7 @@ async function researchLegalSources(topic) {
     return await researchViaGemini(topic, prompt);
   } catch (geminiErr) {
     log(`⚠️  Pesquisa via Gemini falhou: ${geminiErr.message} — tentando fontes baixadas.`);
-    errors.push(`Gemini: ${geminiErr.message}`);
+    errors.push({ label: "Gemini", message: geminiErr.message, rateLimit: isRateLimitError(geminiErr) });
   }
 
   try {
@@ -1520,7 +1628,7 @@ async function researchLegalSources(topic) {
     return await researchFromFetchedSources(topic);
   } catch (fetchedErr) {
     log(`⚠️  Pesquisa com fontes baixadas falhou: ${fetchedErr.message} — tentando OpenRouter.`);
-    errors.push(`Fontes baixadas: ${fetchedErr.message}`);
+    errors.push({ label: "Fontes baixadas", message: fetchedErr.message, rateLimit: isRateLimitError(fetchedErr) });
   }
 
   try {
@@ -1528,7 +1636,7 @@ async function researchLegalSources(topic) {
     return await researchViaOpenRouter(topic, prompt);
   } catch (openRouterErr) {
     log(`⚠️  Pesquisa via OpenRouter falhou: ${openRouterErr.message} — tentando Groq.`);
-    errors.push(`OpenRouter: ${openRouterErr.message}`);
+    errors.push({ label: "OpenRouter", message: openRouterErr.message, rateLimit: isRateLimitError(openRouterErr) });
   }
 
   try {
@@ -1536,7 +1644,7 @@ async function researchLegalSources(topic) {
     return await researchViaGroq(topic, prompt);
   } catch (groqErr) {
     log(`⚠️  Pesquisa via Groq falhou: ${groqErr.message} — tentando Pollinations.`);
-    errors.push(`Groq: ${groqErr.message}`);
+    errors.push({ label: "Groq", message: groqErr.message, rateLimit: isRateLimitError(groqErr) });
   }
 
   try {
@@ -1544,12 +1652,15 @@ async function researchLegalSources(topic) {
     return await researchViaPollinations(topic, prompt);
   } catch (pollinationsErr) {
     log(`⚠️  Pesquisa via Pollinations falhou: ${pollinationsErr.message}`);
-    errors.push(`Pollinations: ${pollinationsErr.message}`);
+    errors.push({ label: "Pollinations", message: pollinationsErr.message, rateLimit: isRateLimitError(pollinationsErr) });
   }
 
-  throw new Error(
-    `Publication blocked: legal sources could not be verified. Pesquisa falhou em todos os caminhos. ${errors.join(" | ")}`
+  const allPathsRateLimited = errors.length > 0 && errors.every((e) => e.rateLimit);
+  const finalError = new Error(
+    `Publication blocked: legal sources could not be verified. Pesquisa falhou em todos os caminhos${allPathsRateLimited ? " por HTTP 429 (limite de requisicoes em todos os provedores)" : " por falta de fontes verificadas ou de trechos sustentados pelo texto baixado"}. ${errors.map((e) => `${e.label}: ${e.message}`).join(" | ")}`
   );
+  finalError.allPaths429 = allPathsRateLimited;
+  throw finalError;
 }
 
 // ── callAI: Gemini → OpenRouter → Groq → Pollinations ─────────────────────────
@@ -2378,17 +2489,23 @@ async function main() {
         // queimar a cota tentando sem parar. Outros erros continuam
         // bloqueando a publicacao, como antes: sem fontes verificadas,
         // nada e publicado.
-        if (err.message.includes("429")) {
+        // Run 281: aqui o teste era err.message.includes("429"), e a
+        // mensagem junta continha "429" de um caminho so, o do Gemini,
+        // mesmo com os outros falhando por verificacao. O script dizia
+        // que a cota esgotou, e nao era verdade. Agora so conta como 429
+        // quando TODOS os caminhos falharam por 429 (err.allPaths429).
+        if (err.allPaths429 === true) {
           consecutive429Failures++;
-          log(`⚠️  Pesquisa juridica do tema "${topic}" falhou por HTTP 429 mesmo apos o retry (${consecutive429Failures}/${MAX_CONSECUTIVE_429_FAILURES} falhas seguidas). Tentando outro tema.`);
+          log(`⚠️  Pesquisa juridica do tema "${topic}" falhou por HTTP 429 em todos os caminhos mesmo apos o retry (${consecutive429Failures}/${MAX_CONSECUTIVE_429_FAILURES} falhas seguidas). Tentando outro tema.`);
           topic = null;
           topicRetries = 0;
           topicResearch = null;
           if (consecutive429Failures >= MAX_CONSECUTIVE_429_FAILURES) {
-            throw new Error(`Publication blocked: legal sources could not be verified. Grounded legal research failed (HTTP 429) em ${consecutive429Failures} temas seguidos. A cota do Gemini provavelmente esgotou. Aguarde a cota resetar e rode novamente.`);
+            throw new Error(`Publication blocked: legal sources could not be verified. Pesquisa falhou por HTTP 429 em ${consecutive429Failures} temas seguidos. A cota provavelmente esgotou. Aguarde a cota resetar e rode novamente.`);
           }
           continue;
         }
+        consecutive429Failures = 0;
         recordFailure(`pesquisa do tema "${topic}"`, err.message);
         throw new Error(`Publication blocked: legal sources could not be verified. ${err.message}${failureSummary()}`);
       }
