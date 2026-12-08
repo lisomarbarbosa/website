@@ -6,9 +6,9 @@
 
 ---
 
-## 📄 assinaturas-eletronicas-e-validade-dos-negocios-juridicos-no-brasil.ts
+## 📄 ataques-virtuais-e-responsabilidade-civil-por-danos-causados.ts
 
-**Caminho:** `src/content/blog/assinaturas-eletronicas-e-validade-dos-negocios-juridicos-no-brasil.ts`
+**Caminho:** `src/content/blog/ataques-virtuais-e-responsabilidade-civil-por-danos-causados.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
@@ -18,35 +18,36 @@
 
 ---
 
-## 📄 e-commerce-e-o-direito-de-arrependimento-guia-juridico-completo-do-consumidor.ts
+## 📄 direito-do-consumidor-nas-compras-pela-internet-guia-completo-e-pratico.ts
 
-**Caminho:** `src/content/blog/e-commerce-e-o-direito-de-arrependimento-guia-juridico-completo-do-consumidor.ts`
+**Caminho:** `src/content/blog/direito-do-consumidor-nas-compras-pela-internet-guia-completo-e-pratico.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
 | Decreto nº 7.962/2013 (E-commerce) | ✅ Vigente | — |
 
-**Leis detectadas:** 3 | **Problemas:** 0
+**Leis detectadas:** 4 | **Problemas:** 0
 
 ---
 
-## 📄 estelionato-eletronico-e-o-direito-penal-penas-protecao-e-direitos-da-vitima.ts
+## 📄 e-commerce-e-direito-de-arrependimento-guia-pratico-para-consumidores-e-lojas-virtuais.ts
 
-**Caminho:** `src/content/blog/estelionato-eletronico-e-o-direito-penal-penas-protecao-e-direitos-da-vitima.ts`
+**Caminho:** `src/content/blog/e-commerce-e-direito-de-arrependimento-guia-pratico-para-consumidores-e-lojas-virtuais.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
+| Decreto nº 7.962/2013 (E-commerce) | ✅ Vigente | — |
 
 **Leis detectadas:** 1 | **Problemas:** 0
 
 ---
 
-## 📄 inteligencia-artificial-e-responsabilidade-civil-quem-responde-pelos-danos.ts
+## 📄 fraudes-bancarias-digitais-e-responsabilidade-civil-seus-direitos-e-como-agir.ts
 
-**Caminho:** `src/content/blog/inteligencia-artificial-e-responsabilidade-civil-quem-responde-pelos-danos.ts`
+**Caminho:** `src/content/blog/fraudes-bancarias-digitais-e-responsabilidade-civil-seus-direitos-e-como-agir.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
@@ -57,21 +58,9 @@
 
 ---
 
-## 📄 ofensas-nas-redes-sociais-limites-da-liberdade-de-expressao-e-consequencias-juridicas.ts
+## 📄 fraudes-eletronicas-e-o-direito-penal-entenda-os-golpes-virtuais-e-suas-consequencias-juridicas.ts
 
-**Caminho:** `src/content/blog/ofensas-nas-redes-sociais-limites-da-liberdade-de-expressao-e-consequencias-juridicas.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-
-**Leis detectadas:** 1 | **Problemas:** 0
-
----
-
-## 📄 provas-digitais-importancia-validade-e-boas-praticas-no-processo-judicial.ts
-
-**Caminho:** `src/content/blog/provas-digitais-importancia-validade-e-boas-praticas-no-processo-judicial.ts`
+**Caminho:** `src/content/blog/fraudes-eletronicas-e-o-direito-penal-entenda-os-golpes-virtuais-e-suas-consequencias-juridicas.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
@@ -82,34 +71,9 @@
 
 ---
 
-## 📄 remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-juridico.ts
+## 📄 guia-do-direito-do-consumidor-nas-compras-pela-internet-seus-direitos-protegidos.ts
 
-**Caminho:** `src/content/blog/remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-juridico.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-
-**Leis detectadas:** 2 | **Problemas:** 0
-
----
-
-## 📄 responsabilidade-civil-por-danos-na-internet-guia-completo-sobre-seus-direitos.ts
-
-**Caminho:** `src/content/blog/responsabilidade-civil-por-danos-na-internet-guia-completo-sobre-seus-direitos.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-
-**Leis detectadas:** 1 | **Problemas:** 0
-
----
-
-## 📄 responsabilidade-dos-provedores-de-internet-no-brasil-regras-excecoes-e-o-marco-civil.ts
-
-**Caminho:** `src/content/blog/responsabilidade-dos-provedores-de-internet-no-brasil-regras-excecoes-e-o-marco-civil.ts`
+**Caminho:** `src/content/blog/guia-do-direito-do-consumidor-nas-compras-pela-internet-seus-direitos-protegidos.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
@@ -121,19 +85,57 @@
 
 ---
 
-## 📄 responsabilidade-por-publicacao-de-conteudo-ilicito-na-internet.ts
+## 📄 monitoramento-de-empregados-e-protecao-de-dados-limites-legais-e-a-lgpd.ts
 
-**Caminho:** `src/content/blog/responsabilidade-por-publicacao-de-conteudo-ilicito-na-internet.ts`
+**Caminho:** `src/content/blog/monitoramento-de-empregados-e-protecao-de-dados-limites-legais-e-a-lgpd.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+
+**Leis detectadas:** 1 | **Problemas:** 0
+
+---
+
+## 📄 responsabilidade-civil-no-direito-digital-guia-completo-para-garantir-seus-direitos-online.ts
+
+**Caminho:** `src/content/blog/responsabilidade-civil-no-direito-digital-guia-completo-para-garantir-seus-direitos-online.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
 | Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-| Lei nº 12.737/2012 (Lei Carolina Dieckmann) | ✅ Vigente | — |
-| Decreto-Lei nº 2.848/1940 (CP) | ✅ Vigente | — |
+| Lei nº 10.406/2002 (Código Civil) | ✅ Vigente | — |
 
-**Leis detectadas:** 5 | **Problemas:** 0
+**Leis detectadas:** 4 | **Problemas:** 0
+
+---
+
+## 📄 responsabilidade-dos-marketplaces-no-codigo-de-defesa-do-consumidor.ts
+
+**Caminho:** `src/content/blog/responsabilidade-dos-marketplaces-no-codigo-de-defesa-do-consumidor.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
+| Decreto nº 7.962/2013 (E-commerce) | ✅ Vigente | — |
+
+**Leis detectadas:** 4 | **Problemas:** 0
+
+---
+
+## 📄 responsabilidade-por-publicacao-de-conteudo-ilicito-na-internet-guia-juridico-completo.ts
+
+**Caminho:** `src/content/blog/responsabilidade-por-publicacao-de-conteudo-ilicito-na-internet-guia-juridico-completo.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+
+**Leis detectadas:** 1 | **Problemas:** 0
 
 ---
 
@@ -142,6 +144,6 @@
 | Métrica | Valor |
 |---|---|
 | Arquivos auditados | 10 |
-| Referências legislativas encontradas | 21 |
+| Referências legislativas encontradas | 23 |
 | Problemas identificados | 0 |
 | Status geral | ✅ Aprovado |
