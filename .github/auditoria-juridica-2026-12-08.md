@@ -6,21 +6,48 @@
 
 ---
 
-## 📄 assinaturas-eletronicas-e-validade-juridica-nos-negocios-digitais.ts
+## 📄 e-commerce-e-direito-de-arrependimento-guia-pratico-dos-seus-direitos.ts
 
-**Caminho:** `src/content/blog/assinaturas-eletronicas-e-validade-juridica-nos-negocios-digitais.ts`
+**Caminho:** `src/content/blog/e-commerce-e-direito-de-arrependimento-guia-pratico-dos-seus-direitos.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+| Decreto nº 7.962/2013 (E-commerce) | ✅ Vigente | — |
+
+**Leis detectadas:** 2 | **Problemas:** 0
+
+---
+
+## 📄 ecommerce-e-direito-de-arrependimento-guia-completo-para-consumidores-e-lojistas.ts
+
+**Caminho:** `src/content/blog/ecommerce-e-direito-de-arrependimento-guia-completo-para-consumidores-e-lojistas.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Decreto nº 7.962/2013 (E-commerce) | ✅ Vigente | — |
 
 **Leis detectadas:** 1 | **Problemas:** 0
 
 ---
 
-## 📄 ataques-virtuais-e-responsabilidade-civil-saiba-seus-direitos-e-como-obter-indenizacao.ts
+## 📄 invasao-de-dispositivo-informatico-aspectos-legais-crimes-e-consequencias-juridicas.ts
 
-**Caminho:** `src/content/blog/ataques-virtuais-e-responsabilidade-civil-saiba-seus-direitos-e-como-obter-indenizacao.ts`
+**Caminho:** `src/content/blog/invasao-de-dispositivo-informatico-aspectos-legais-crimes-e-consequencias-juridicas.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
+| Lei nº 12.737/2012 (Lei Carolina Dieckmann) | ✅ Vigente | — |
+
+**Leis detectadas:** 3 | **Problemas:** 0
+
+---
+
+## 📄 invasao-de-dispositivo-informatico-consequencias-juridicas-e-direitos-da-vitima.ts
+
+**Caminho:** `src/content/blog/invasao-de-dispositivo-informatico-consequencias-juridicas-e-direitos-da-vitima.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
@@ -31,49 +58,36 @@
 
 ---
 
-## 📄 contratos-de-software-e-licencas-de-uso-guia-juridico-pratico-e-protecao-legal.ts
+## 📄 invasao-de-dispositivo-informatico-crime-direitos-e-consequencias-juridicas.ts
 
-**Caminho:** `src/content/blog/contratos-de-software-e-licencas-de-uso-guia-juridico-pratico-e-protecao-legal.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 9.610/1998 (LDA) | ✅ Vigente | — |
-
-**Leis detectadas:** 3 | **Problemas:** 0
-
----
-
-## 📄 contratos-digitais-e-sua-validade-juridica-no-brasil.ts
-
-**Caminho:** `src/content/blog/contratos-digitais-e-sua-validade-juridica-no-brasil.ts`
+**Caminho:** `src/content/blog/invasao-de-dispositivo-informatico-crime-direitos-e-consequencias-juridicas.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Decreto nº 7.962/2013 (E-commerce) | ✅ Vigente | — |
-
-**Leis detectadas:** 3 | **Problemas:** 0
-
----
-
-## 📄 crimes-contra-a-honra-na-internet-calunia-difamacao-e-injuria-no-ambiente-digital.ts
-
-**Caminho:** `src/content/blog/crimes-contra-a-honra-na-internet-calunia-difamacao-e-injuria-no-ambiente-digital.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
 | Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
+| Lei nº 12.737/2012 (Lei Carolina Dieckmann) | ✅ Vigente | — |
+
+**Leis detectadas:** 4 | **Problemas:** 0
+
+---
+
+## 📄 remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-completo.ts
+
+**Caminho:** `src/content/blog/remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-completo.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
 
 **Leis detectadas:** 1 | **Problemas:** 0
 
 ---
 
-## 📄 criptomoedas-e-regulamentacao-juridica-no-brasil-panorama-atual.ts
+## 📄 remocao-de-conteudo-online-e-responsabilidade-das-plataformas-no-brasil.ts
 
-**Caminho:** `src/content/blog/criptomoedas-e-regulamentacao-juridica-no-brasil-panorama-atual.ts`
+**Caminho:** `src/content/blog/remocao-de-conteudo-online-e-responsabilidade-das-plataformas-no-brasil.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
@@ -83,54 +97,41 @@
 
 ---
 
-## 📄 fraudes-eletronicas-e-consequencias-no-direito-penal-brasileiro.ts
+## 📄 responsabilidade-civil-por-danos-na-internet-direitos-e-indenizacoes.ts
 
-**Caminho:** `src/content/blog/fraudes-eletronicas-e-consequencias-no-direito-penal-brasileiro.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-
-**Leis detectadas:** 2 | **Problemas:** 0
-
----
-
-## 📄 golpes-digitais-e-responsabilidade-juridica-das-plataformas-direitos-e-dever-de-seguranca.ts
-
-**Caminho:** `src/content/blog/golpes-digitais-e-responsabilidade-juridica-das-plataformas-direitos-e-dever-de-seguranca.ts`
+**Caminho:** `src/content/blog/responsabilidade-civil-por-danos-na-internet-direitos-e-indenizacoes.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
 
-**Leis detectadas:** 2 | **Problemas:** 0
+**Leis detectadas:** 3 | **Problemas:** 0
 
 ---
 
-## 📄 monitoramento-de-empregados-e-protecao-de-dados-limites-legais-e-boas-praticas.ts
+## 📄 responsabilidade-dos-marketplaces-nas-relacoes-de-consumo.ts
 
-**Caminho:** `src/content/blog/monitoramento-de-empregados-e-protecao-de-dados-limites-legais-e-boas-praticas.ts`
+**Caminho:** `src/content/blog/responsabilidade-dos-marketplaces-nas-relacoes-de-consumo.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
-| — | — | Nenhuma referência legislativa detectada neste arquivo |
+| Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
 
-**Leis detectadas:** 0 | **Problemas:** 0
+**Leis detectadas:** 1 | **Problemas:** 0
 
 ---
 
-## 📄 provas-digitais-no-processo-judicial-validade-cadeia-de-custodia-e-aspectos-legais.ts
+## 📄 responsabilidade-por-conteudo-ilicito-na-internet-direitos-e-deveres.ts
 
-**Caminho:** `src/content/blog/provas-digitais-no-processo-judicial-validade-cadeia-de-custodia-e-aspectos-legais.ts`
+**Caminho:** `src/content/blog/responsabilidade-por-conteudo-ilicito-na-internet-direitos-e-deveres.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
 
-**Leis detectadas:** 2 | **Problemas:** 0
+**Leis detectadas:** 1 | **Problemas:** 0
 
 ---
 
@@ -139,6 +140,6 @@
 | Métrica | Valor |
 |---|---|
 | Arquivos auditados | 10 |
-| Referências legislativas encontradas | 16 |
+| Referências legislativas encontradas | 18 |
 | Problemas identificados | 0 |
 | Status geral | ✅ Aprovado |
