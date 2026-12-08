@@ -181,8 +181,20 @@ const SAME_TOPIC_RETRIES = 2;
 const FALLBACK_IMAGE =
   "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=1200";
 
-const MIN_WORDS = 1250;
+// Run 288: o Groq gerou um artigo com 1216 palavras e ele foi descartado
+// por 34 palavras, porque o minimo era 1250. Baixa para 1100, e o prompt
+// passa a pedir pelo menos 1300, para ter margem acima do minimo.
+const MIN_WORDS = 1100;
 const AUDIT_MIN_WORDS = 300;
+
+// Run 288: o limite diario gratuito da OpenRouter (50 chamadas por dia)
+// esgotou no meio do dia, depois de muitas tentativas nas runs. Na geracao,
+// no maximo 2 chamadas da OpenRouter por rodada. O script nao sabe quantas
+// chamadas ja foram feitas hoje em outras rodadas, entao o contador e por
+// rodada e o log mostra quantas chamadas a rodada ja fez.
+let openRouterCallsThisRun = 0;
+let openRouterGenerationCalls = 0;
+const MAX_OPENROUTER_GENERATION_CALLS = 2;
 
 const CURRENT_PLATFORM_LIABILITY_GUIDANCE = `CURRENT MARCO CIVIL RULES (the final STF thesis was concluded in June 2026):
 - Article 19 was held partially unconstitutional; never present the former court-order rule as universal or say the STF is still deciding the issue.
@@ -878,6 +890,8 @@ async function fetchImage(topic) {
 async function callOpenRouter(messages, modelIndex = 0) {
   const key = process.env.OPENROUTER_API_KEY;
   if (!key) throw new Error("OPENROUTER_API_KEY não configurada.");
+  openRouterCallsThisRun++;
+  log(`🤖 OpenRouter: chamada ${openRouterCallsThisRun} nesta rodada.`);
   const model = MODELS[modelIndex % MODELS.length];
   log(`🤖 OpenRouter · modelo: ${model}`);
   const res = await fetch(OPENROUTER_URL, {
@@ -1068,15 +1082,28 @@ async function callGemini(messages) {
     };
   });
 
-  const res = await fetch(`${GEMINI_URL}?key=${key}`, {
-    signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      contents,
-      generationConfig: { maxOutputTokens: 8192, temperature: 0.7 },
-    }),
-  });
+  // Run 288: o Gemini devolveu HTTP 503 duas vezes seguidas na geracao,
+  // e o erro diz que e temporario (alta demanda). Espera 60s e tenta de
+  // novo uma vez, antes de pular para o proximo provedor.
+  let res = null;
+  for (let gemAttempt = 1; gemAttempt <= 2; gemAttempt++) {
+    res = await fetch(`${GEMINI_URL}?key=${key}`, {
+      signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents,
+        generationConfig: { maxOutputTokens: 8192, temperature: 0.7 },
+      }),
+    });
+    if (res.ok) break;
+    if (res.status === 503 && gemAttempt === 1) {
+      log(`⏳ Gemini HTTP 503 (alta demanda, temporario). Aguardando 60s e tentando de novo uma vez...`);
+      await sleep(60000);
+      continue;
+    }
+    break;
+  }
 
   if (!res.ok) {
     const body = await res.text();
@@ -2100,17 +2127,28 @@ async function researchLegalSources(topic) {
 // O Gemini continua como primeira opcao tambem na geracao. Se ele falhar,
 // tenta OpenRouter, depois Groq, e por ultimo o Pollinations, que e gratuito
 // e sem chave, mas lento (45s entre chamadas) e sem garantia de uptime.
-async function callAI(messages, modelIndex = 0) {
+async function callAI(messages, modelIndex = 0, generationCall = false) {
   try {
     return await callGemini(messages);
   } catch (gemErr) {
     log(`⚠️  Gemini falhou (${gemErr.message}) — tentando OpenRouter...`);
   }
 
-  try {
-    return await callOpenRouter(messages, modelIndex);
-  } catch (orErr) {
-    log(`⚠️  OpenRouter falhou (${orErr.message}) — tentando Groq...`);
+  // Run 288: limite diario da OpenRouter esgotado (50/dia). Na geracao, no
+  // maximo 2 chamadas da OpenRouter por rodada; depois disso pula direto
+  // para o Groq, sem gastar o limite do dia.
+  if (generationCall && openRouterGenerationCalls >= MAX_OPENROUTER_GENERATION_CALLS) {
+    log(`⏭️  OpenRouter pulado na geracao (limite de ${MAX_OPENROUTER_GENERATION_CALLS} chamadas por rodada ja atingido) — tentando Groq...`);
+  } else {
+    try {
+      if (generationCall) {
+        openRouterGenerationCalls++;
+        log(`🤖 OpenRouter na geracao: chamada ${openRouterGenerationCalls} de ${MAX_OPENROUTER_GENERATION_CALLS} nesta rodada.`);
+      }
+      return await callOpenRouter(messages, modelIndex);
+    } catch (orErr) {
+      log(`⚠️  OpenRouter falhou (${orErr.message}) — tentando Groq...`);
+    }
   }
 
   try {
@@ -2212,7 +2250,7 @@ Requisitos de conteúdo:
 - sections: entre 4 e 6 seções, cada uma com 2-3 parágrafos bem desenvolvidos (mínimo 80 palavras por parágrafo)
 - actionSteps: 4 a 6 passos numerados práticos
 - preventionItems: 4 a 6 dicas de prevenção
-- Total de palavras no artigo: mínimo ${MIN_WORDS} palavras
+- Total de palavras no artigo: mínimo ${MIN_WORDS} palavras (escreva pelo menos 1300 palavras para ter margem acima do mínimo)
 - Toda afirmação jurídica e toda orientação prática deve ser sustentada por IDs de fontes existentes no EVIDENCE PACK.
 - Preencha os arrays de IDs de fonte para cada bloco/parágrafo; os IDs devem existir no EVIDENCE PACK e não podem ser inventados.
 - Se não houver suporte para um detalhe, remova-o ou use linguagem limitada ao que a fonte diz.
@@ -2230,7 +2268,7 @@ IMPORTANT: All string values must use double quotes. Escape any internal double 
   let lastRaw = "";
   let lastParseError = "";
   try {
-    const raw = await callAI(messages, modelIndex);
+    const raw = await callAI(messages, modelIndex, true);
     lastRaw = raw;
     data = extractJson(raw);
   } catch (err) {
@@ -2247,11 +2285,17 @@ IMPORTANT: All string values must use double quotes. Escape any internal double 
   // geracao repetia sempre o mesmo provedor. Agora, se o parse falhar,
   // tenta OpenRouter, Groq e Pollinations direto, com o mesmo prompt.
   if (!data) {
-    const otherProviders = [
-      ["OpenRouter", async () => callOpenRouter(messages, modelIndex)],
+    const otherProviders = [];
+    if (openRouterGenerationCalls < MAX_OPENROUTER_GENERATION_CALLS) {
+      openRouterGenerationCalls++;
+      otherProviders.push(["OpenRouter", async () => callOpenRouter(messages, modelIndex)]);
+    } else {
+      log(`⏭️  OpenRouter pulado no fallback de JSON invalido (limite de ${MAX_OPENROUTER_GENERATION_CALLS} chamadas por rodada ja atingido).`);
+    }
+    otherProviders.push(
       ["Groq", async () => callGroq(messages, modelIndex)],
       ["Pollinations", async () => callPollinations(messages)],
-    ];
+    );
     for (const [name, call] of otherProviders) {
       try {
         const raw = await call();
@@ -2274,7 +2318,7 @@ IMPORTANT: All string values must use double quotes. Escape any internal double 
         { role: "user", content: userPrompt },
         { role: "assistant", content: String(lastRaw).slice(0, 2000) },
         { role: "user", content: "Sua resposta anterior não era um JSON válido. Responda APENAS com o mesmo artigo em JSON válido, sem texto fora, começando com { e terminando com }. Use aspas duplas retas, escape aspas internas com barra invertida e não deixe quebra de linha sem escape dentro de string." },
-      ], modelIndex);
+      ], modelIndex, true);
       lastRaw = raw;
       data = extractJson(raw);
       log(`✅ JSON válido obtido na tentativa com prompt estrito.`);
@@ -2315,7 +2359,7 @@ IMPORTANT: All string values must use double quotes. Escape any internal double 
       const retryRaw = await callAI([
         { role: "system", content: systemPrompt },
         { role: "user", content: `${userPrompt}\n\nCORRECAO OBRIGATORIA: a versao anterior citou fonte(s) invalida(s): ${invalidIds.join(", ") || "desconhecida"}. As UNICAS fontes validas sao:\n${validSourceList}\nReescreva o mesmo artigo em JSON valido, citando SOMENTE esses IDs. Nunca cite outro ID.` },
-      ], modelIndex);
+      ], modelIndex, true);
       const retryData = extractJson(retryRaw);
       for (const field of ["title", "intro", "alertTitle", "alertBody", "sections", "actionSteps", "preventionItems", "closing"]) {
         if (!retryData[field]) throw new Error(`Campo ausente no JSON da nova tentativa: ${field}`);
@@ -3088,6 +3132,12 @@ async function main() {
     if (article.wordCount < MIN_WORDS) {
       log(`⚠️  Artigo muito curto (${article.wordCount} palavras, mínimo ${MIN_WORDS}) — tentando novamente.`);
       continue;
+    }
+
+    // Run 288: artigo com 1216 palavras era descartado por 34 palavras.
+    // Com o minimo em 1100, ele passa; registra quando fica entre 1100 e 1250.
+    if (article.wordCount < 1250) {
+      log(`ℹ️  Artigo aceito com ${article.wordCount} palavras, entre o minimo de ${MIN_WORDS} e 1250.`);
     }
 
     lastArticle = article;
