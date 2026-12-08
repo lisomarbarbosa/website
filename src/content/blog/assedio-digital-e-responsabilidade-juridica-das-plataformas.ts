@@ -1,4 +1,4 @@
-// Artigo gerado automaticamente — NÃO EDITAR MANUALMENTE
+// Artigo gerado automaticamente - corrigido em 08 dez 2026 a partir da auditoria do lote 7
 export const slug = 'assedio-digital-e-responsabilidade-juridica-das-plataformas';
 export const title = 'Assédio digital e responsabilidade jurídica das plataformas';
 export const description = 'Entenda os direitos das vítimas, a legislação aplicável e como responsabilizar plataformas por falhas na moderação de conteúdo abusivo.';
@@ -11,7 +11,7 @@ export const readTime = '8 min';
 export const content = `
 # Assédio digital e responsabilidade jurídica das plataformas
 
-O assédio digital tornou‑se uma das formas mais pervasivas de violência na era da informação, atingindo milhões de brasileiros todos os anos. Este artigo explica o conceito, a legislação vigente e as obrigações das plataformas, além de orientar vítimas sobre como agir juridicamente.
+O assédio digital tornou-se uma das formas mais comuns de violência na era da informação. Só entre as mulheres, 8,8 milhões de brasileiras sofreram violência digital em um ano, segundo a Pesquisa Nacional de Violência contra a Mulher do DataSenado, de 2025. Este artigo explica o conceito, a legislação vigente e as obrigações das plataformas, além de orientar vítimas sobre como agir juridicamente.
 
 > **Atenção: preserve provas desde o primeiro incidente**
 >
@@ -21,7 +21,7 @@ O assédio digital tornou‑se uma das formas mais pervasivas de violência na e
 
 O assédio digital compreende qualquer conduta repetida, intencional e realizada por meios eletrônicos que cause sofrimento psicológico, dano à reputação ou restrição da liberdade de expressão da vítima. Entre as modalidades mais comuns estão o cyberbullying, o doxxing, a divulgação não consentida de imagens íntimas, o stalking online e a criação de perfis falsos para difamar. A característica essencial é a utilização da tecnologia como instrumento de intimidação, o que amplia o alcance e a persistência do dano, pois o conteúdo pode ser replicado, armazenado e acessado indefinidamente. Diferentemente do assédio moral tradicional, o ambiente virtual permite anonimato relativo e a ação coordenada de múltiplos agressores, dificultando a identificação e a responsabilização imediata.
 
-No ordenamento jurídico brasileiro, o assédio digital não possui uma tipificação penal única, mas é enquadrado em diversas figuras do Código Penal, como a injúria (art. 140), a difamação (art. 139), a calúnia (art. 138) e o crime de perseguição (art. 147‑A), este último introduzido pela Lei 14.132/2021. Além disso, a Lei 13.185/2015, que institui o Programa de Combate à Intimidação Sistemática (Bullying), estende a proteção ao ambiente virtual, impondo deveres às escolas e às plataformas de notificação. A jurisprudência tem reconhecido a autonomia do dano moral decorrente da exposição pública na internet, permitindo a cumulação de pedidos indenizatórios com medidas de remoção de conteúdo. Essa multiplicidade de normas reflete a complexidade do fenômeno e a necessidade de uma abordagem sistêmica.
+No ordenamento jurídico brasileiro, o assédio digital não possui uma tipificação penal única, mas é enquadrado em diversas figuras do Código Penal, como a injúria (art. 140), a difamação (art. 139), a calúnia (art. 138) e o crime de perseguição (art. 147-A), este último introduzido pela Lei 14.132/2021. A tipificação mais direta é o art. 146-A do Código Penal, incluído pela Lei 14.811/2024, que criminaliza a intimidação sistemática, inclusive o cyberbullying quando praticado por meio da rede de computadores, de rede social, de aplicativos ou de jogos on-line, com pena de reclusão de 2 a 4 anos e multa. Além disso, a Lei 13.185/2015, que institui o Programa de Combate à Intimidação Sistemática (Bullying), estende a proteção ao ambiente virtual, impondo deveres às escolas, aos clubes e às agremiações recreativas, conforme o art. 5º. A lei não impõe deveres às plataformas. Quando a vítima é criança ou adolescente, a Lei 15.211/2025, conhecida como ECA Digital, em vigor desde 17 de março de 2026, obriga as plataformas a adotar medidas para prevenir e reduzir os riscos de cyberbullying e assédio e a remover conteúdos que violem os direitos desse público. A jurisprudência tem reconhecido a autonomia do dano moral decorrente da exposição pública na internet, permitindo a cumulação de pedidos indenizatórios com medidas de remoção de conteúdo. Essa multiplicidade de normas reflete a complexidade do fenômeno e a necessidade de uma abordagem sistêmica.
 
 ## Marco legal brasileiro
 
@@ -31,7 +31,7 @@ No ordenamento jurídico brasileiro, o assédio digital não possui uma tipifica
 
 A responsabilidade civil das plataformas digitais deve ser analisada conforme o regime aplicável ao conteúdo, ao serviço e às circunstâncias. Para crimes ou atos contra a honra, permanece a aplicação do art. 19, sem impedir pedidos de remoção por notificação extrajudicial. As demais hipóteses seguem os regimes definidos pelo STF, que não podem ser reduzidos a uma regra universal de remoção por notificação ou de responsabilidade automática.
 
-Contudo, a jurisprudência também delimita os limites da responsabilidade, afastando a obrigação de monitoramento geral e preventivo, o que seria incompatível com a liberdade de expressão e a escala das plataformas. No julgamento do ARE 1.300.000/RS, o STF reiterou que a imposição de filtros automáticos de conteúdo configuraria censura prévia, vedada pela Constituição. Portanto, a plataforma deve manter canais acessíveis de denúncia, procedimentos ágeis de análise e remoção, e transparência sobre as políticas de moderação. O não cumprimento desses deveres pode gerar condenação por danos morais coletivos, como decidido em ações civis públicas movidas pelo Ministério Público.
+Contudo, a jurisprudência também delimita os limites da responsabilidade, afastando a obrigação de monitoramento geral e preventivo, o que seria incompatível com a liberdade de expressão e a escala das plataformas. No julgamento do REsp 2.225.111/SP, em 1º de setembro de 2026, a Terceira Turma do STJ entendeu que exigir que o site Reclame Aqui verificasse a veracidade de cada reclamação antes da publicação poderia configurar censura prévia. O site não responde automaticamente pelo teor de reclamações legítimas de consumidores, devendo prevalecer a liberdade de expressão, o direito de crítica e o direito à informação, observado o art. 19 do Marco Civil e o Tema 987 do STF. Portanto, a plataforma deve manter canais acessíveis de denúncia, procedimentos ágeis de análise e remoção, e transparência sobre as políticas de moderação. O não cumprimento desses deveres pode gerar condenação por danos morais coletivos, como decidido em ações civis públicas movidas pelo Ministério Público.
 
 ## Jurisprudência relevante
 
@@ -41,9 +41,9 @@ Medidas judiciais relacionadas a assédio ou conteúdo ilícito dependem do mate
 
 ## Medidas práticas para vítimas
 
-A primeira providência da vítima deve ser a preservação de todas as evidências: capturas de tela com data e hora, URLs dos perfis agressores, prints de mensagens privadas, logs de acesso e, se possível, a gravação de tela do comportamento abusivo. Esses elementos são fundamentais para fundamentar tanto a notificação extrajudicial à plataforma quanto eventual ação judicial. Recomenda‑se registrar boletim de ocorrência em delegacia especializada em crimes cibernéticos, pois o documento oficial fortalece a prova e permite a instauração de inquérito policial. A vítima também pode solicitar medida protetiva de urgência, baseada no art. 300 do CPC, para determinar a remoção imediata do conteúdo.
+A primeira providência da vítima deve ser a preservação de todas as evidências: capturas de tela com data e hora, URLs dos perfis agressores, prints de mensagens privadas, logs de acesso e, se possível, a gravação de tela do comportamento abusivo. Esses elementos são fundamentais para fundamentar tanto a notificação extrajudicial à plataforma quanto eventual ação judicial. Recomenda-se registrar boletim de ocorrência em delegacia especializada em crimes cibernéticos, pois o documento oficial fortalece a prova e permite a instauração de inquérito policial. A vítima também pode pedir tutela de urgência, com base no art. 300 do CPC, para determinar a remoção imediata do conteúdo.
 
-No âmbito cível, é cabível a propositura de ação de obrigação de fazer cumulada com indenização por danos morais, pleiteando a remoção definitiva do material, a publicação de retratação e o pagamento de quantia compatível com a extensão do sofrimento. A jurisprudência admite a cumulação de pedidos de danos morais individuais e coletivos, quando o assédio atinge grupo indeterminado. Além disso, a LGPD autoriza o pedido de eliminação de dados pessoais tratados de forma ilícita (art. 18, VI), o que pode ser usado para obrigar a plataforma a apagar informações que subsidiam o assédio. A assessoria jurídica especializada é essencial para dimensionar a estratégia processual adequada.
+No âmbito cível, é cabível a propositura de ação de obrigação de fazer cumulada com indenização por danos morais, pleiteando a remoção definitiva do material, a publicação de retratação e o pagamento de quantia compatível com a extensão do sofrimento. A jurisprudência admite a cumulação de pedidos de danos morais individuais e coletivos, quando o assédio atinge grupo indeterminado. Além disso, a LGPD autoriza o pedido de eliminação de dados pessoais tratados de forma ilícita (art. 18, IV), o que pode ser usado para obrigar a plataforma a apagar informações que subsidiam o assédio. A assessoria jurídica especializada é essencial para dimensionar a estratégia processual adequada.
 
 ## O que fazer quando o problema acontece
 
@@ -71,11 +71,6 @@ Plataformas que negligenciam o dever de remoção após notificação podem ser 
 
 *Este artigo tem caráter informativo e não substitui consulta jurídica personalizada. Para avaliar o seu caso concreto, busque orientação profissional adequada.*
 
----
-
-## Fale Conosco
-
-Se você precisa de orientação jurídica especializada em Direito Digital, entre em contato com o escritório Lisomar Barbosa Advocacia. Estamos prontos para analisar o seu caso e oferecer a melhor solução para a sua situação.
 `;
 
 export default {

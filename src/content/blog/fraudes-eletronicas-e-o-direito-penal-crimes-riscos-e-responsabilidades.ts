@@ -1,4 +1,3 @@
-// Artigo gerado automaticamente — NÃO EDITAR MANUALMENTE
 export const slug = 'fraudes-eletronicas-e-o-direito-penal-crimes-riscos-e-responsabilidades';
 export const title = 'Fraudes Eletrônicas e o Direito Penal: Crimes, Riscos e Responsabilidades';
 export const description = 'Entenda como o Direito Penal brasileiro pune fraudes eletrônicas, quais são os crimes virtuais mais comuns e como buscar a reparação de prejuízos.';
@@ -15,7 +14,7 @@ O avanço acelerado da tecnologia transformou a sociedade e facilitou o acesso a
 
 > **Atenção: Registre todas as provas do golpe imediatamente**
 >
-> Guarde comprovantes de transferência, extratos bancários, prints de conversas, e-mails recebidos e links de páginas falsas. A preservação imediata dessas evidências digitais é indispensável para a investigação policial e para o eventual ressarcimento dos prejuízos.
+> Guarde comprovantes de transferência, extratos bancários, prints de conversas, e-mails recebidos e links de páginas falsas. A preservação imediata dessas evidências digitais ajuda muito a investigação policial e o pedido de ressarcimento dos prejuízos.
 
 ## Panorama das Fraudes Eletrônicas e Evolução Legal
 
@@ -29,31 +28,33 @@ Uma das inovações mais relevantes trazidas pela reforma legislativa recente fo
 
 A reprimenda estatal para a fraude eletrônica foi sensivelmente majorada, prevendo pena de reclusão de 4 a 8 anos e multa, valor fixado em patamar consideravelmente superior ao estelionato simples, cuja pena base varia de 1 a 5 anos. Além disso, o parágrafo 2º-B do mesmo artigo estabelece uma causa de aumento de pena de um terço a dois terços caso o crime seja praticado mediante a utilização de servidor mantido fora do território nacional. Essa previsão penal específica visa desestimular a atuação de organizações criminosas transnacionais que se aproveitam da territorialidade flexível da internet para dificultar a identificação dos autores e a instrução probatória pelas autoridades policiais brasileiras.
 
+A Lei 15.397/2026, em vigor desde 4 de maio de 2026, atualizou a fraude eletrônica e incluiu na lista de meios do art. 171, § 2º-A a duplicação de dispositivo eletrônico e a aplicação de internet. A mesma lei criou um crime novo no art. 171, § 2º, VII: a cessão de conta laranja, que é ceder conta bancária, de graça ou por pagamento, para que nela transitem recursos de crime ou destinados a financiar crime. A pena é a mesma do estelionato simples, de 1 a 5 anos de reclusão e multa.
+
 ## Invasão de Dispositivo e Furto Qualificado Digital
 
-Outro pilar essencial no combate ao cibercrime é o artigo 154-A do Código Penal, que tipifica o crime de invasão de dispositivo informático alheio. A conduta consiste em acessar indevidamente notebook, celular, tablet ou servidor de terceiros, com o fim de obter, adulterar ou destruir dados ou informações sem autorização do titular. Importante destacar que as recentes alterações legais removeram a exigência de que houvesse violação expressa de mecanismo de segurança para a caracterização do delito. Dessa forma, a instalação não autorizada de programas maliciosos (como spywares e ransowares) ou a obtenção ilícita de acesso mediante indução a erro configuram o crime, garantindo proteção jurídica mais ampla à integridade e confidencialidade dos dados do cidadão.
+Outro pilar essencial no combate ao cibercrime é o artigo 154-A do Código Penal, que tipifica o crime de invasão de dispositivo informático alheio. A conduta consiste em acessar indevidamente notebook, celular, tablet ou servidor de terceiros, com o fim de obter, adulterar ou destruir dados ou informações sem autorização do titular. Importante destacar que as recentes alterações legais removeram a exigência de que houvesse violação expressa de mecanismo de segurança para a caracterização do delito. Dessa forma, a instalação não autorizada de programas maliciosos (como spywares e ransomwares) configura o crime, garantindo proteção jurídica mais ampla à integridade e confidencialidade dos dados do cidadão. Já a obtenção de acesso mediante indução a erro é o meio da fraude do art. 171, § 2º-A, e não um elemento da invasão de dispositivo do art. 154-A.
 
-É crucial distinguir o estelionato eletrônico do crime de furto qualificado mediante fraude por meio eletrônico ou informático, tipificado no artigo 155, parágrafo 4º-B, do Código Penal. No estelionato, o próprio lesado, iludido pela farsa do agente, realiza a entrega do bem ou faz a transferência bancária de forma voluntária. Por outro lado, no furto qualificado eletrônico, o criminoso utiliza expedientes técnicos ou fraudes virtuais para burlar a vigilância do sistema de segurança ou da vítima, subtraindo os valores da conta bancária sem qualquer ato de cooperação voluntária da vítima. Ambas as figuras possuem penas severas de reclusão de 4 a 8 anos, demonstrando o rigor do legislador penal em coibir subtrações efetuadas no ambiente digital.
+É crucial distinguir o estelionato eletrônico do crime de furto qualificado mediante fraude por meio eletrônico ou informático, tipificado no artigo 155, parágrafo 4º-B, do Código Penal. No estelionato, o próprio lesado, iludido pela farsa do agente, realiza a entrega do bem ou faz a transferência bancária de forma voluntária. Por outro lado, no furto qualificado eletrônico, o criminoso utiliza expedientes técnicos ou fraudes virtuais para burlar a vigilância do sistema de segurança ou da vítima, subtraindo os valores da conta bancária sem qualquer ato de cooperação voluntária da vítima. A fraude eletrônica tem pena de reclusão de 4 a 8 anos e multa. O furto qualificado eletrônico tem pena de reclusão de 4 a 10 anos e multa, desde a Lei 15.397/2026, em vigor desde 4 de maio de 2026. São penas severas, que demonstram o rigor do legislador penal em coibir subtrações efetuadas no ambiente digital.
 
 ## Responsabilidade Civil e Bancária nas Fraudes
 
 Além das repercussões na esfera estritamente criminal, as fraudes eletrônicas geram desdobramentos diretos no campo da responsabilidade civil e do direito do consumidor. De acordo com a Súmula 479 do Superior Tribunal de Justiça (STJ), as instituições financeiras respondem objetivamente pelos danos gerados por fortuito interno relativo a fraudes e delitos praticados por terceiros no âmbito de operações bancárias. Isso significa que, quando um correntista é vítima de um golpe facilitado pela fragilidade dos sistemas de segurança da instituição financeira, o banco pode ser compelido a ressarcir o prejuízo material sofrido, bem como reparações por eventuais danos morais causados, independentemente da demonstração de culpa direta da instituição.
 
-A consolidação da Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018) e a aplicação continuada do Código de Defesa do Consumidor (CDC) reforçam o dever das empresas e bancos de adotarem medidas preventivas adequadas para mitigar riscos cibernéticos. O vazamento indevido de dados pessoais mantidos por controladores facilita imensamente a abordagem persuasiva de golpistas contra consumidores. Assim, a falha na prestação de serviço e o descumprimento dos deveres de segurança da informação ensejam o dever legal de indenizar a vítima. O diálogo das fontes entre o Código Penal, a LGPD e o CDC garante uma tutela jurídica multifacetada, unindo a punição estatal do infrator à recomposição patrimonial da vítima.
+A consolidação da Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018) e a aplicação continuada do Código de Defesa do Consumidor (CDC) reforçam o dever das empresas e bancos de adotarem medidas preventivas adequadas para mitigar riscos cibernéticos. O vazamento indevido de dados pessoais mantidos por controladores pode facilitar a abordagem persuasiva de golpistas contra consumidores, pois os dados vazados permitem montar abordagens mais convincentes. Assim, a falha na prestação de serviço e o descumprimento dos deveres de segurança da informação podem ensejar o dever legal de indenizar a vítima. A indenização depende da prova do dano e da ligação entre a falha e o prejuízo, e não é automática em todo vazamento. O diálogo das fontes entre o Código Penal, a LGPD e o CDC garante uma tutela jurídica multifacetada, unindo a punição estatal do infrator à recomposição patrimonial da vítima.
 
 ## Aspectos Processuais e Recuperação de Valores
 
-No âmbito processual penal, o processamento dos crimes de estelionato eletrônico sofreu alteração expressiva com a promulgação da Lei Anticrime (Lei nº 13.964/2019). Como regra geral, o estelionato passou a ser um crime de ação penal pública condicionada à representação do ofendido. Isso significa que a Polícia Civil e o Ministério Público só podem dar início à investigação formal e ao processo criminal se a vítima manifestar expressamente o interesse na punição dos culpados. É imperioso destacar que essa representação deve ser formalizada no prazo decadencial de seis meses, contados a partir do dia em que a vítima toma conhecimento de quem foi o autor do ilícito, sob pena de extinção da punibilidade.
+Quem sofreu um golpe de estelionato precisa saber de uma mudança importante na lei. Até 3 de maio de 2026, o estelionato era, como regra, crime de ação penal pública condicionada à representação da vítima, por força do antigo § 5º do art. 171 do Código Penal, incluído pela Lei Anticrime (Lei nº 13.964/2019). Isso mudou com a Lei 15.397/2026, de 30 de abril de 2026, em vigor desde 4 de maio de 2026. O art. 3º dessa lei revogou o § 5º do art. 171. Para fatos ocorridos a partir de 4 de maio de 2026, o estelionato voltou a ser crime de ação penal pública incondicionada: o Ministério Público pode denunciar sem que a vítima represente, e não há mais prazo decadencial de 6 meses para esses casos. Para fatos ocorridos até 3 de maio de 2026, continua valendo a regra antiga, da representação, porque a lei mais benéfica ao investigado continua a ser aplicada aos fatos anteriores.
 
-Para além da persecução penal tendente à condenação do criminoso, a recuperação do prejuízo financeiro exige celeridade e utilização de mecanismos específicos. Na esfera administrativa e bancária, ferramentas como o Mecanismo Especial de Devolução (MED) do Banco Central viabilizam o bloqueio preventivo de valores em contas de destino quando identificada a fraude no PIX. Já na esfera judicial, medidas cautelares reais previstas no Código de Processo Penal, como o sequestro e o arresto de bens e valores, podem ser requeridas para indisponibilizar o patrimônio ilícito dos investigados. O requerimento de quebra de sigilo de dados telefônicos e telemáticos, com base no Marco Civil da Internet, também se mostra indispensável para identificar os reais beneficiários dos esquemas fraudulentos.
+Para além da persecução penal tendente à condenação do criminoso, a recuperação do prejuízo financeiro exige celeridade e utilização de mecanismos específicos. Na esfera administrativa e bancária, ferramentas como o Mecanismo Especial de Devolução (MED) do Banco Central viabilizam o bloqueio preventivo de valores em contas de destino quando identificada a fraude no PIX. O bloqueio não garante a devolução: o valor só volta, no todo ou em parte, se houver saldo na conta do golpista e se a fraude for confirmada na análise das instituições. Já na esfera judicial, medidas cautelares reais previstas no Código de Processo Penal, como o sequestro e o arresto de bens e valores, podem ser requeridas para indisponibilizar o patrimônio ilícito dos investigados. O pedido ao juiz para o fornecimento dos registros de conexão e de acesso a aplicações de internet, com base no art. 22 do Marco Civil da Internet, é um dos meios para identificar os reais beneficiários dos esquemas fraudulentos, ao lado do rastreamento bancário e do MED.
 
 ## O que fazer quando o problema acontece
 
 1. **Notificar o banco e acionar o MED:** Contate imediatamente a sua instituição financeira comunicando o golpe para solicitar o acionamento do Mecanismo Especial de Devolução (MED) do Banco Central e o bloqueio preventivo das contas favorecidas.
 2. **Registrar o Boletim de Ocorrência:** Compareça à delegacia especializada em crimes cibernéticos ou utilize a delegacia virtual do seu Estado para registrar o Boletim de Ocorrência com todos os detalhes fáticos e comprovantes anexados.
 3. **Preservar todas as provas digitais:** Tire prints de telas de conversas, guarde e-mails com cabeçalhos completos, histórico de chamadas, links de sites clonados e comprovantes de transferência com os dados dos destinatários.
-4. **Formalizar a representação criminal:** Manifeste expressamente na delegacia o seu desejo de representar criminalmente contra os autores do fato dentro do prazo decadencial de seis meses, garantindo a continuidade do inquérito policial.
-5. **Consultar advocacia especializada:** Busque assessoria jurídica qualificada para acompanhar a investigação criminal e ajuizar eventuais ações cíveis de reparação de danos patrimoniais e morais em face das instituições responsáveis.
+4. **Registrar o boletim e acompanhar a investigação:** Registre o boletim de ocorrência e colabore com a investigação. Desde 4 de maio de 2026, para fatos novos, a continuidade da investigação e do processo não depende de representação da vítima, porque o estelionato voltou a ser de ação penal pública incondicionada.
+5. **Buscar orientação jurídica:** Um advogado pode ajudar a acompanhar a investigação criminal e a pedir na Justiça a reparação dos danos patrimoniais e morais.
 
 ## Hábitos de prevenção
 
@@ -61,7 +62,7 @@ Para além da persecução penal tendente à condenação do criminoso, a recupe
 - **Verifique links e remetentes antes de clicar** Examine cuidadosamente o endereço completo de e-mails e a URL de sites antes de digitar dados pessoais, senhas ou efetuar pagamentos virtuais.
 - **Desconfie de pedidos urgentes de dinheiro** Sempre confirme a identidade do solicitante realizando uma ligação normal ou chamada de vídeo antes de efetuar transferências via PIX solicitadas por mensagens.
 - **Mantenha sistemas e antivírus atualizados** Realize as atualizações periódicas do sistema operacional e dos aplicativos do seu celular e computador para corrigir falhas e vulnerabilidades de segurança.
-- **Não compartilhe senhas ou códigos de confirmação** Lembre-se de que bancos e empresas idôneas jamais solicitam senhas de acesso, senhas de cartão ou códigos de validação enviados por SMS aos clientes.
+- **Não compartilhe senhas ou códigos de confirmação** Bancos e empresas idôneas não costumam solicitar senhas de acesso, senhas de cartão ou códigos de validação enviados por SMS. Desconfie de quem pedir esses dados por telefone ou mensagem.
 
 ## Considerações finais
 
@@ -72,12 +73,6 @@ Compreender seus direitos e os caminhos legais de proteção é essencial para e
 ---
 
 *Este artigo tem caráter informativo e não substitui consulta jurídica personalizada. Para avaliar o seu caso concreto, busque orientação profissional adequada.*
-
----
-
-## Fale Conosco
-
-Se você precisa de orientação jurídica especializada em Direito Digital, entre em contato com o escritório Lisomar Barbosa Advocacia. Estamos prontos para analisar o seu caso e oferecer a melhor solução para a sua situação.
 `;
 
 export default {
