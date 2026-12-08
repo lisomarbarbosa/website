@@ -46,6 +46,10 @@ const KNOWN_DEAD_URLS = [
   "https://www.in.gov.br/en/web/dou/-/despacho-decisorio-n-16-2024-576127843",
   "https://www.gov.br/anpd/pt-br/assuntos/comunicados/2023/comunicado-tiktok-multa",
   "https://www.gov.br/anpd/pt-br/arquivos/auto-de-infracao-2023-00123.pdf",
+  // Run 287: o modelo citou https://www.oab.org.br/noticia/64447 como se
+  // fosse a noticia da ADPF contra o racismo, mas a pagina abre com outro
+  // assunto, o Dia da Advocacia. Abre, mas nao e do tema: descartada.
+  "https://www.oab.org.br/noticia/64447/conselho-federal-da-oab-ajuiza-adpf-no-stf-para-cobrar-politicas-publicas-de-combate-ao-racismo",
 ];
 export function fixKnownSourceUrl(value) {
   try {

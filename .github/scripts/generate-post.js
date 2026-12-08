@@ -96,6 +96,10 @@ const KNOWN_DEAD_URLS = [
   "https://www.in.gov.br/en/web/dou/-/despacho-decisorio-n-16-2024-576127843",
   "https://www.gov.br/anpd/pt-br/assuntos/comunicados/2023/comunicado-tiktok-multa",
   "https://www.gov.br/anpd/pt-br/arquivos/auto-de-infracao-2023-00123.pdf",
+  // Run 287: o modelo citou https://www.oab.org.br/noticia/64447 como se
+  // fosse a noticia da ADPF contra o racismo, mas a pagina abre com outro
+  // assunto, o Dia da Advocacia. Abre, mas nao e do tema: descartada.
+  "https://www.oab.org.br/noticia/64447/conselho-federal-da-oab-ajuiza-adpf-no-stf-para-cobrar-politicas-publicas-de-combate-ao-racismo",
 ];
 function fixKnownUrl(value) {
   try {
@@ -265,6 +269,10 @@ const TRENDING_TOPICS = [
   "LGPD para pequenas empresas e os primeiros passos de adequação",
   "Deepfake com imagem de familiar pedindo Pix e responsabilidade",
   "Golpe do falso advogado e o que a Justiça nunca pede por WhatsApp",
+  // Run 287: veio das noticias quentes via RSS em 08 dez 2026, e caiu nas
+  // fontes genericas de LGPD, que nao tem nada do tema. Agora tem fontes
+  // proprias, conferidas na web em 08 dez 2026.
+  "OAB acionará STF para cobrar políticas públicas de combate ao racismo",
 ];
 
 // ── Fontes oficiais por tema em alta ──────────────────────────────────────────
@@ -373,6 +381,21 @@ const TRENDING_SOURCES = {
     "https://www.oab.org.br/noticia/63100/golpe-do-falso-advogado-plataforma-confirmadv-recebe-quase-10-mil-solicitacoes-em-tres-semanas",
     "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30112026-STJ-alerta-para-golpe-com-falso-atendimento-judicial-pelo-WhatsApp.aspx",
     "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  ],
+  // Run 287: o tema veio do RSS e usou as fontes genericas de LGPD, que
+  // nao tem nada de racismo, e os 4 provedores falharam. Fontes conferidas
+  // na web em 08 dez 2026: noticia da OAB 64943 (Conselho Pleno aprovou
+  // em 07/12 o ajuizamento da ADPF, com a Convencao Interamericana), o
+  // Decreto 10.932/2022 que promulga a Convencao, e a noticia do STF
+  // sobre a ADPF 973, precedente sobre racismo estrutural. A URL que o
+  // modelo citou, oab.org.br/noticia/64447, abre mas e sobre o Dia da
+  // Advocacia, nao sobre a ADPF: esta na lista de URLs mortas, abaixo.
+  // A pagina de processo do STF citada pelo modelo (incidente=5869878)
+  // nao pode ser verificada, porque o STF negou o acesso, e nao entra.
+  "OAB acionará STF para cobrar políticas públicas de combate ao racismo": [
+    "https://www.oab.org.br/noticia/64943/conselho-pleno-aprova-ajuizamento-de-adpf-para-garantir-cumprimento-de-compromissos-do-brasil-no-combate-ao-racismo",
+    "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d10932.htm",
+    "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=520413&ori=1",
   ],
 };
 
@@ -902,14 +925,26 @@ async function callGroq(messages, modelIndex = 0) {
   if (!key) throw new Error("GROQ_API_KEY não configurada.");
   const model = GROQ_MODELS[modelIndex % GROQ_MODELS.length];
   log(`⚡ Groq API · modelo: ${model} (fallback 1)`);
-  // Run 279: o gpt-oss-20b tentou chamar uma ferramenta browser.search que
-  // nao existe e o Groq devolveu HTTP 400 "Tool choice is none, but model
-  // called a tool". O modelo nao pode chamar ferramenta nenhuma: resposta
-  // so em texto, com tool_choice none e instrucao no sistema.
+  // Run 279 e run 287: o gpt-oss-20b tentou chamar uma ferramenta
+  // (browser.search na 279, web.run na 287) e o Groq devolveu HTTP 400
+  // "Tool choice is none, but model called a tool". O tool_choice none
+  // nao resolveu: o modelo continua tentando usar ferramenta. Por isso
+  // o campo de ferramentas sai COMPLETO da chamada, sem tool_choice e
+  // sem tools, e a resposta e conferida: se vier tool_calls em vez de
+  // texto, a chamada falha na hora e pula para o proximo modelo, sem
+  // gastar tempo com retry do mesmo erro.
   const groqMessages = [
-    { role: "system", content: "Responda somente com texto. Nao chame nenhuma ferramenta, nao use busca na web, nao invente funcao." },
+    { role: "system", content: "Responda somente com texto. Nao chame nenhuma ferramenta, nao use busca na web, nao invente funcao. Voce nao tem ferramentas." },
     ...messages.filter((m) => m.role !== "system"),
   ];
+  const groqText = (data) => {
+    const message = data?.choices?.[0]?.message;
+    if (Array.isArray(message?.tool_calls) && message.tool_calls.length > 0) {
+      const names = message.tool_calls.map((t) => t?.function?.name || "ferramenta").join(", ");
+      throw new Error(`Groq (${model}): modelo tentou chamar ferramenta (${names}) em vez de responder em texto.`);
+    }
+    return message?.content;
+  };
   const res = await fetch(GROQ_URL, {
     signal: AbortSignal.timeout(CALL_TIMEOUT_MS),
     method: "POST",
@@ -917,11 +952,11 @@ async function callGroq(messages, modelIndex = 0) {
       "Content-Type": "application/json",
       Authorization: `Bearer ${key}`,
     },
-    body: JSON.stringify({ model, messages: groqMessages, max_tokens: 8000, temperature: 0.7, tool_choice: "none" }),
+    body: JSON.stringify({ model, messages: groqMessages, max_tokens: 8000, temperature: 0.7 }),
   });
   if (!res.ok) { const body = await res.text(); throw new Error(`Groq HTTP ${res.status}: ${body}`); }
   const data = await res.json();
-  const content = data?.choices?.[0]?.message?.content;
+  const content = groqText(data);
   if (!content || !String(content).trim()) {
     log(`⚠️  Groq (${model}): resposta vazia, tentando de novo uma vez...`);
     await sleep(3000);
@@ -932,10 +967,10 @@ async function callGroq(messages, modelIndex = 0) {
         "Content-Type": "application/json",
         "Authorization": `Bearer ${key}`,
       },
-      body: JSON.stringify({ model, messages: groqMessages, max_tokens: 8000, temperature: 0.7, tool_choice: "none" }),
+      body: JSON.stringify({ model, messages: groqMessages, max_tokens: 8000, temperature: 0.7 }),
     });
     if (!res2.ok) { const body = await res2.text(); throw new Error(`Groq HTTP ${res2.status}: ${body}`); }
-    const content2 = (await res2.json())?.choices?.[0]?.message?.content;
+    const content2 = groqText(await res2.json());
     if (!content2 || !String(content2).trim()) throw new Error("Resposta vazia do Groq.");
     return content2;
   }
@@ -1106,7 +1141,28 @@ function normalizeDownloadedUrl(value) {
     return u.href;
   } catch (_) { return null; }
 }
-async function validateResearch(raw, groundingUrls, providerLabel, downloadedUrls = null) {
+// Run 287: o filtro antigo descartava qualquer URL fora da lista de
+// fontes baixadas, e descartou 2 URLs reais do tema OAB e ADPF. Agora a
+// URL citada pelo modelo e BAIXADA e conferida: so vale se abrir e se o
+// texto tiver pelo menos 1 frase do tema. Se der 404, nao abrir ou nao
+// tiver nada do tema, ai sim e descartada, com o motivo no log. O texto
+// baixado vai para fetchedSourceTexts, para a verificacao do trecho
+// funcionar com a URL nova igual funciona com as da lista.
+async function verifyCitedUrl(url, topic) {
+  const page = await fetchPageText(url, topic);
+  if (!page) return { ok: false, reason: "nao abre ou sem texto util" };
+  const keywords = expandTopicKeywords(topic);
+  const relevant = splitSentences(page.text).filter((s) => sentenceScore(s, keywords) >= 2);
+  if (relevant.length === 0) return { ok: false, reason: "texto baixado nao tem frase do tema" };
+  try {
+    const normalized = new URL(page.url);
+    normalized.hash = "";
+    fetchedSourceTexts.set(normalized.href, page.text);
+  } catch (_) {}
+  return { ok: true, relevant: relevant.length, pageUrl: page.url };
+}
+
+async function validateResearch(raw, groundingUrls, providerLabel, downloadedUrls = null, topic = "") {
   if (!raw) {
     throw new Error(`${providerLabel}: pesquisa sem resposta ou sem fontes citadas.`);
   }
@@ -1121,10 +1177,29 @@ async function validateResearch(raw, groundingUrls, providerLabel, downloadedUrl
     const kept = [];
     for (const source of research.sources) {
       const normalized = normalizeDownloadedUrl(source?.url);
-      if (!normalized || !downloadedUrls.has(normalized)) {
-        log(`⚠️  ${providerLabel}: URL inventada, nao esta na lista de fontes baixadas, descartada: ${source?.url}`);
+      if (!normalized) {
+        log(`⚠️  ${providerLabel}: URL invalida, descartada: ${source?.url}`);
         continue;
       }
+      if (downloadedUrls.has(normalized)) {
+        kept.push(source);
+        continue;
+      }
+      if (!topic) {
+        log(`⚠️  ${providerLabel}: URL citada fora da lista baixada, descartada (sem tema para conferir): ${source?.url}`);
+        continue;
+      }
+      const checked = await verifyCitedUrl(source.url, topic);
+      if (!checked.ok) {
+        log(`⚠️  ${providerLabel}: URL citada fora da lista baixada, descartada (${checked.reason}): ${source?.url}`);
+        continue;
+      }
+      downloadedUrls.add(normalized);
+      if (checked.pageUrl) {
+        const pageNormalized = normalizeDownloadedUrl(checked.pageUrl);
+        if (pageNormalized) downloadedUrls.add(pageNormalized);
+      }
+      log(`✅ ${providerLabel}: URL citada verificada e aprovada, ${checked.relevant} frase(s) do tema: ${source?.url}`);
       kept.push(source);
     }
     research.sources = kept;
@@ -1135,7 +1210,7 @@ async function validateResearch(raw, groundingUrls, providerLabel, downloadedUrl
         claim.sourceIds.every((id) => kept.some((s) => s.id === id))
     );
     if (research.sources.length < 2) {
-      throw new Error(`${providerLabel}: menos de duas fontes primárias oficiais depois de descartar URLs inventadas.`);
+      throw new Error(`${providerLabel}: menos de duas fontes primárias oficiais depois de descartar URLs nao verificadas.`);
     }
   }
   const verified = await verifyLegalSources(research.sources, groundingUrls, {
@@ -1235,7 +1310,7 @@ async function researchViaGemini(topic, prompt) {
     throw new Error("Grounded search returned no answer or no cited web sources.");
   }
 
-  return validateResearch(raw, groundingUrls, "Gemini");
+  return validateResearch(raw, groundingUrls, "Gemini", null, topic);
 }
 
 // Pesquisa via OpenRouter, um modelo por vez, na ordem da lista MODELS.
@@ -1274,7 +1349,7 @@ async function researchViaOpenRouter(topic, prompt) {
       if (groundingUrls.length < 2) {
         throw new Error("Menos de duas URLs de fontes primárias.");
       }
-      return await validateResearch(raw, groundingUrls, `OpenRouter (${model})`, downloadedUrlSet());
+      return await validateResearch(raw, groundingUrls, `OpenRouter (${model})`, downloadedUrlSet(), topic);
     } catch (err) {
       // 404: modelo nao existe mais de graca, pula na hora. 429: espera 15s
       // antes do proximo, para nao queimar as tentativas na hora.
@@ -1324,7 +1399,7 @@ async function researchViaGroq(topic, prompt) {
       if (groundingUrls.length < 2) {
         throw new Error("Menos de duas URLs de fontes primárias.");
       }
-      return await validateResearch(raw, groundingUrls, `Groq (${model})`, downloadedUrlSet());
+      return await validateResearch(raw, groundingUrls, `Groq (${model})`, downloadedUrlSet(), topic);
     } catch (err) {
       if (/429/.test(err.message)) {
         consecutive429++;
@@ -1549,6 +1624,9 @@ const DETERMINISTIC_LEGAL_WORDS = [
   "anpd", "sancao", "sancoes", "infracao", "infracoes", "adolescente",
   "crianca", "menor", "tratamento", "titular", "autoridade",
   "consentimento", "tiktok", "bytedance", "plataforma", "cadastro",
+  // Run 287: palavras do tema OAB e ADPF contra o racismo.
+  "racismo", "discriminacao", "adpf", "stf", "oab", "convencao",
+  "constituicao", "politicas", "publicas", "racial",
 ];
 // Run 283: a extracao falhou no tema ANPD e ByteDance porque as leis
 // baixadas falam de "crianca", "sancao" e "infracao", e nao das palavras
@@ -1571,6 +1649,14 @@ const TOPIC_SYNONYMS = {
   pix: ["pagamento", "transferencia"],
   vazamento: ["exposicao", "acesso", "copia"],
   biometria: ["facial", "reconhecimento"],
+  // Run 287: sinonimos do tema OAB e ADPF contra o racismo.
+  racismo: ["discriminacao", "racial", "preconceito"],
+  discriminacao: ["racismo", "racial"],
+  adpf: ["arguicao", "descumprimento", "preceito", "fundamental"],
+  stf: ["supremo", "tribunal"],
+  oab: ["ordem", "advogados", "advocacia"],
+  politicas: ["publicas", "plano", "nacional"],
+  convencao: ["interamericana"],
 };
 function expandTopicKeywords(topic) {
   const base = topicKeywords(topic);
@@ -1721,6 +1807,23 @@ Regras obrigatorias:
 ${CURRENT_PLATFORM_LIABILITY_GUIDANCE}`;
 }
 
+// Run 287: o tema veio do RSS, as fontes baixadas eram leis de LGPD e
+// o tema era racismo. A extracao deterministica voltou null, e os 4
+// provedores foram chamados com o texto errado, gastando cota e tempo a
+// toa. Se NENHUMA fonte baixada tiver frase do tema, a pesquisa deste
+// tema falha na hora, com o motivo claro no log, sem chamar provedor.
+function countRelevantSentences(topic, fetched) {
+  const keywords = expandTopicKeywords(topic);
+  let total = 0;
+  const perSource = [];
+  for (const f of fetched) {
+    const n = splitSentences(f.text).filter((s) => sentenceScore(s, keywords) >= 2).length;
+    perSource.push(`${f.id}: ${n} frase(s)`);
+    total += n;
+  }
+  return { total, perSource };
+}
+
 // Pesquisa a partir do texto baixado, com OpenRouter primeiro, depois Groq,
 // depois Gemini, nessa ordem. O Gemini aqui NAO usa google_search: ele
 // recebe o mesmo texto baixado, como qualquer outra IA. O modelo que
@@ -1729,6 +1832,11 @@ async function researchFromFetchedSources(topic) {
   const fetched = await fetchOfficialSources(topic);
   if (fetched.length < 2) {
     throw new Error("Menos de duas paginas oficiais baixadas para o tema.");
+  }
+  const relevance = countRelevantSentences(topic, fetched);
+  if (relevance.total === 0) {
+    log(`⚠️  Fontes baixadas nao tem nada do tema "${topic}" (${relevance.perSource.join(", ")}). O texto baixado nao sustenta artigo nenhum sobre o tema, entao os 4 provedores sao pulados e a pesquisa deste tema falha na hora, sem gastar cota a toa.`);
+    throw new Error(`Fontes baixadas nao tem nada do tema "${topic}": nenhuma frase relevante nas ${fetched.length} fontes baixadas.`);
   }
   const prompt = buildResearchPromptFromSources(topic, fetched);
   const fetchedTexts = new Map(
@@ -1909,7 +2017,7 @@ async function researchViaPollinations(topic, prompt) {
     }
     const groundingUrls = parsed.sources.map((source) => source?.url).filter((url) => typeof url === "string");
     if (groundingUrls.length < 2) throw new Error("Menos de duas URLs de fontes primárias.");
-    return await validateResearch(raw, groundingUrls, "Pollinations", downloadedUrlSet());
+    return await validateResearch(raw, groundingUrls, "Pollinations", downloadedUrlSet(), topic);
   } catch (err) {
     throw new Error(`Pollinations: ${err.message}`);
   }
