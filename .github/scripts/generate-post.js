@@ -1,4 +1,5 @@
 import { readFile, writeFile, readdir, mkdir } from "fs/promises";
+import { inflateSync } from "node:zlib";
 import { join } from "path";
 import { fileURLToPath } from "url";
 import { dirname } from "path";
@@ -49,6 +50,11 @@ const GROQ_URL       = "https://api.groq.com/openai/v1/chat/completions";
 const POLLINATIONS_URL   = "https://text.pollinations.ai/openai";
 const POLLINATIONS_MODEL = "openai";
 const POLLINATIONS_MIN_GAP_MS = 45000;
+// Run 283: a API gratuita do Pollinations (Classic) rejeita prompt com
+// mais de 16.000 caracteres, HTTP 413 PAYLOAD_TOO_LARGE. O prompt com as
+// fontes baixadas chegava a 24.000 caracteres. Todo prompt do Pollinations
+// e cortado para 15.000 caracteres, com log do corte.
+const POLLINATIONS_MAX_PROMPT_CHARS = 15000;
 
 const MAX_ATTEMPTS = 4;
 
@@ -81,6 +87,15 @@ const KNOWN_URL_FIXES = {
 const KNOWN_DEAD_URLS = [
   "https://www.gov.br/anpd/pt-br/assuntos/guias-orientativos/guia_criancas_adolescentes.pdf",
   "https://www.planalto.gov.br/ccivil_03/leis/lei-1848.htm",
+  // Run 283: URLs inventadas pelos modelos no tema ANPD e ByteDance,
+  // todas com HTTP 404 (ou 502 no DOU). Nao existem, entao sao
+  // descartadas com log, sem tentar baixar de novo.
+  "https://www.gov.br/anpd/pt-br/assuntos/processos-administrativos-sancionadores/processo-administrativo-sancionador-n-00053-000452-2023-12/despacho-decisorio-n-16-2024-cgf-anpd.pdf",
+  "https://www.gov.br/anpd/pt-br/assuntos/legislacao/resolucoes/resolucao-cd-anpd-n-18-2024.pdf",
+  "https://www.gov.br/anpd/pt-br/assuntos/processos-administrativos-sancionadores/despacho-decisorio-n-16-2024-processo-administrativo-n-00053.004985-2023-12.pdf",
+  "https://www.in.gov.br/en/web/dou/-/despacho-decisorio-n-16-2024-576127843",
+  "https://www.gov.br/anpd/pt-br/assuntos/comunicados/2023/comunicado-tiktok-multa",
+  "https://www.gov.br/anpd/pt-br/arquivos/auto-de-infracao-2023-00123.pdf",
 ];
 function fixKnownUrl(value) {
   try {
@@ -284,8 +299,13 @@ const TRENDING_SOURCES = {
     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
   ],
+  // Run 283: a lista antiga so tinha a pagina de noticias da ANPD,
+  // sem texto do caso, e as leis genericas. Agora sao paginas especificas,
+  // conferidas na web em 07 dez 2026: o Despacho Decisorio 27/2026 da ANPD
+  // (PDF, abre no navegador, publicado em 25/08/2026), a LGPD e o ECA
+  // Digital. O PDF e lido pelo extrator de texto de PDF do fetchPageText.
   "ANPD multa ByteDance e dados de adolescentes no TikTok": [
-    "https://www.gov.br/anpd/pt-br/assuntos/noticias",
+    "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/decisoes-em-processos-sancionadores/despacho-decisorio-no-27-2026-cgs-sfi.pdf",
     "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm",
   ],
@@ -928,7 +948,30 @@ async function callGroq(messages, modelIndex = 0) {
 // 402 ou 429, espera o Retry-After do cabecalho, ou 60s, e tenta uma vez.
 let lastPollinationsCallAt = 0;
 
+// Run 283: a API gratuita do Pollinations rejeita prompt com mais de
+// 16.000 caracteres, HTTP 413 PAYLOAD_TOO_LARGE. Corta o prompt para
+// 15.000 caracteres, mantendo o comeco, que tem o tema e as instrucoes,
+// e avisa no log quanto foi cortado.
+function trimMessagesForPollinations(messages) {
+  const total = messages.reduce((n, m) => n + String(m?.content ?? "").length, 0);
+  if (total <= POLLINATIONS_MAX_PROMPT_CHARS) return messages;
+  let budget = POLLINATIONS_MAX_PROMPT_CHARS;
+  const trimmed = messages.map((m) => {
+    const content = String(m?.content ?? "");
+    if (content.length <= budget) {
+      budget -= content.length;
+      return m;
+    }
+    const kept = content.slice(0, Math.max(0, budget));
+    budget = 0;
+    return { ...m, content: kept + "\n[...trecho cortado para caber no limite gratuito do Pollinations, 15.000 caracteres]" };
+  });
+  log(`✂️  Pollinations: prompt cortado de ${total} para ${POLLINATIONS_MAX_PROMPT_CHARS} caracteres, para nao estourar o limite gratuito de 16.000 caracteres.`);
+  return trimmed;
+}
+
 async function callPollinations(messages) {
+  messages = trimMessagesForPollinations(messages);
   if (pollinationsCalls >= POLLINATIONS_MAX_CALLS_PER_RUN) {
     throw new Error(`Pollinations ja usado ${POLLINATIONS_MAX_CALLS_PER_RUN} vezes nesta rodada, pulado para nao gastar 45s por chamada a toa.`);
   }
@@ -1036,6 +1079,7 @@ Regras obrigatórias:
 - Associe cada proposição a um ou mais IDs de fontes que a sustentem.
 - O trecho de cada fonte deve ser literal, não reescrito, e precisa aparecer na página indicada.
 - Não invente URLs, números de lei, artigos, processos, ementas, datas ou trechos.
+- Cite SOMENTE URLs que a busca na web retornou nos resultados. Nunca escreva uma URL de cabeca, mesmo que ela pareca oficial. Se voce nao viu a URL exata nos resultados da busca, nao a cite: URL inventada e rejeitada na verificacao e a pesquisa falha.
 - Se não encontrar fontes primárias suficientes ou não conseguir citar trechos literais, retorne {"claims":[],"sources":[]} para que o artigo não seja publicado.
 - A busca deve pesquisar a legislação e o entendimento atuais; informe apenas proposições que as fontes encontradas sustentem diretamente.
 
@@ -1049,7 +1093,20 @@ Se o tema abordar responsabilidade de plataformas, busque fontes oficiais que su
 // houver pelo menos duas fontes primárias verificadas, ou se alguma
 // afirmação não tiver fonte verificada, a pesquisa é rejeitada e nada é
 // publicado com ela.
-async function validateResearch(raw, groundingUrls, providerLabel) {
+// Run 283: os modelos sem busca inventaram URLs da ANPD que dao 404.
+// Quando o script ja baixou as fontes do tema, so vale URL que esta na
+// lista de fontes baixadas. O conjunto vem de fetchOfficialSources e e
+// passado pelos caminhos OpenRouter, Groq e Pollinations. O Gemini usa
+// grounding de busca real, entao nao passa por este filtro (null).
+function normalizeDownloadedUrl(value) {
+  try {
+    const u = new URL(value);
+    u.hash = "";
+    u.hostname = u.hostname.toLowerCase();
+    return u.href;
+  } catch (_) { return null; }
+}
+async function validateResearch(raw, groundingUrls, providerLabel, downloadedUrls = null) {
   if (!raw) {
     throw new Error(`${providerLabel}: pesquisa sem resposta ou sem fontes citadas.`);
   }
@@ -1059,6 +1116,27 @@ async function validateResearch(raw, groundingUrls, providerLabel) {
   }
   if (research.sources.length < 2) {
     throw new Error(`${providerLabel}: menos de duas fontes primárias oficiais.`);
+  }
+  if (downloadedUrls && typeof downloadedUrls.has === "function") {
+    const kept = [];
+    for (const source of research.sources) {
+      const normalized = normalizeDownloadedUrl(source?.url);
+      if (!normalized || !downloadedUrls.has(normalized)) {
+        log(`⚠️  ${providerLabel}: URL inventada, nao esta na lista de fontes baixadas, descartada: ${source?.url}`);
+        continue;
+      }
+      kept.push(source);
+    }
+    research.sources = kept;
+    research.claims = research.claims.filter(
+      (claim) =>
+        Array.isArray(claim?.sourceIds) &&
+        claim.sourceIds.length > 0 &&
+        claim.sourceIds.every((id) => kept.some((s) => s.id === id))
+    );
+    if (research.sources.length < 2) {
+      throw new Error(`${providerLabel}: menos de duas fontes primárias oficiais depois de descartar URLs inventadas.`);
+    }
   }
   const verified = await verifyLegalSources(research.sources, groundingUrls, {
     fetchedTexts: fetchedSourceTexts.size > 0 ? fetchedSourceTexts : null,
@@ -1196,7 +1274,7 @@ async function researchViaOpenRouter(topic, prompt) {
       if (groundingUrls.length < 2) {
         throw new Error("Menos de duas URLs de fontes primárias.");
       }
-      return await validateResearch(raw, groundingUrls, `OpenRouter (${model})`);
+      return await validateResearch(raw, groundingUrls, `OpenRouter (${model})`, downloadedUrlSet());
     } catch (err) {
       // 404: modelo nao existe mais de graca, pula na hora. 429: espera 15s
       // antes do proximo, para nao queimar as tentativas na hora.
@@ -1246,7 +1324,7 @@ async function researchViaGroq(topic, prompt) {
       if (groundingUrls.length < 2) {
         throw new Error("Menos de duas URLs de fontes primárias.");
       }
-      return await validateResearch(raw, groundingUrls, `Groq (${model})`);
+      return await validateResearch(raw, groundingUrls, `Groq (${model})`, downloadedUrlSet());
     } catch (err) {
       if (/429/.test(err.message)) {
         consecutive429++;
@@ -1274,6 +1352,34 @@ async function researchViaGroq(topic, prompt) {
 // Baixa uma pagina oficial e devolve titulo e texto puro. Falha de download,
 // pagina vazia ou conteudo que nao e HTML devolvem null e a URL e descartada
 // com log, sem travar a rodada.
+// Run 283: extrai texto legivel de um PDF, para o Despacho Decisorio
+// 27/2026 da ANPD, que so existe em PDF. Le os streams do arquivo,
+// descomprime os que usam FlateDecode e junta os trechos de texto entre
+// parenteses. Se nao der para extrair texto, devolve string vazia e a
+// fonte e descartada com log, como qualquer pagina sem texto util.
+function extractPdfText(buffer) {
+  const raw = Buffer.from(buffer).toString("latin1");
+  const parts = [];
+  const streamRe = /stream\r?\n([\s\S]*?)\r?\nendstream/g;
+  let m;
+  while ((m = streamRe.exec(raw)) !== null) {
+    let chunk = m[1];
+    try {
+      chunk = inflateSync(Buffer.from(chunk, "latin1")).toString("latin1");
+    } catch (_) {
+      // Stream sem compressao Flate: usa o conteudo como esta.
+    }
+    const strRe = /\((?:\\.|[^()\\])*\)/g;
+    let s;
+    while ((s = strRe.exec(chunk)) !== null) {
+      parts.push(
+        s[0].slice(1, -1).replace(/\\([()\\])/g, "$1").replace(/\\n/g, " ").replace(/\\r/g, " ")
+      );
+    }
+  }
+  return parts.join(" ").replace(/\s+/g, " ").trim();
+}
+
 async function fetchPageText(url, topic = "") {
   // Run 279: o Planalto deu fetch failed e o STJ foi descartado por pouco
   // texto util. Sites oficiais bloqueiam fetch sem cabecalho de navegador,
@@ -1304,14 +1410,30 @@ async function fetchPageText(url, topic = "") {
         return null;
       }
       const contentType = res.headers.get("content-type") ?? "";
-      if (!/text\/html|application\/xhtml\+xml|text\/plain/i.test(contentType)) {
-        log(`⚠️  Fonte oficial nao e HTML legivel: ${url}`);
-        return null;
+      const isPdf = /application\/pdf/i.test(contentType) || /\.pdf(\?|#|$)/i.test(new URL(url).pathname);
+      let fullText;
+      let title;
+      if (isPdf) {
+        // Run 283: o Despacho 27/2026 da ANPD e um PDF. Extrai o texto
+        // dele; o recorte por janelas do tema, abaixo, vale igual.
+        const buffer = Buffer.from(await res.arrayBuffer());
+        fullText = extractPdfText(buffer);
+        if (fullText.length < 800) {
+          log(`⚠️  PDF oficial sem texto extraivel, descartado: ${url}`);
+          return null;
+        }
+        const fileName = decodeURIComponent(new URL(url).pathname.split("/").pop() || "");
+        title = fileName.replace(/[-_]+/g, " ").replace(/\.pdf$/i, "").trim() || `Fonte oficial: ${new URL(url).hostname}`;
+      } else {
+        if (!/text\/html|application\/xhtml\+xml|text\/plain/i.test(contentType)) {
+          log(`⚠️  Fonte oficial nao e HTML legivel: ${url}`);
+          return null;
+        }
+        const html = await res.text();
+        const titleMatch = html.match(/<title[^>]*>([^<]{3,200})<\/title>/i);
+        title = titleMatch ? normalizeText(titleMatch[1]) : `Fonte oficial: ${new URL(url).hostname}`;
+        fullText = extractPlainText(html);
       }
-      const html = await res.text();
-      const titleMatch = html.match(/<title[^>]*>([^<]{3,200})<\/title>/i);
-      const title = titleMatch ? normalizeText(titleMatch[1]) : `Fonte oficial: ${new URL(url).hostname}`;
-      const fullText = extractPlainText(html);
       let text = fullText;
       // Run 280: paginas longas, como as leis, chegavam com 12000 caracteres
       // cada uma, e 3 fontes somavam 17000 tokens, estourando o limite de
@@ -1361,6 +1483,12 @@ async function fetchPageText(url, topic = "") {
 // forem aproveitadas, o caminho de fontes baixadas nao vale e quem chama
 // tenta a pesquisa antiga.
 const fetchedSourceTexts = new Map();
+// Run 283: URLs das fontes baixadas do tema atual, para rejeitar citacao
+// inventada nos caminhos sem busca. E substituida a cada tema, nao acumula.
+let currentDownloadedUrlSet = null;
+function downloadedUrlSet() {
+  return currentDownloadedUrlSet;
+}
 
 async function fetchOfficialSources(topic) {
   const urls = (TRENDING_SOURCES[topic] || GENERIC_SOURCES)
@@ -1393,6 +1521,9 @@ async function fetchOfficialSources(topic) {
     } catch (_) {}
     if (fetched.length >= 4) break;
   }
+  currentDownloadedUrlSet = new Set(
+    fetched.map((f) => normalizeDownloadedUrl(f.url)).filter(Boolean)
+  );
   if (fetched.length < 2) {
     log(`⚠️  So ${fetched.length} fonte(s) oficial(is) baixada(s). O caminho de fontes baixadas nao vale para este tema.`);
   } else {
@@ -1415,7 +1546,40 @@ const DETERMINISTIC_LEGAL_WORDS = [
   "lei", "artigo", "direito", "responsabilidade", "banco", "fraude",
   "golpe", "dados", "pessoais", "consumidor", "crime", "pena", "multa",
   "indenizacao", "danos", "prazo", "conta", "whatsapp", "telefone",
+  "anpd", "sancao", "sancoes", "infracao", "infracoes", "adolescente",
+  "crianca", "menor", "tratamento", "titular", "autoridade",
+  "consentimento", "tiktok", "bytedance", "plataforma", "cadastro",
 ];
+// Run 283: a extracao falhou no tema ANPD e ByteDance porque as leis
+// baixadas falam de "crianca", "sancao" e "infracao", e nao das palavras
+// exatas do tema. Cada palavra do tema agora vale tambem pelos sinonimos
+// e pelas palavras do contexto, como TikTok para ByteDance e crianca
+// para adolescente.
+const TOPIC_SYNONYMS = {
+  anpd: ["autoridade", "agencia", "nacional"],
+  bytedance: ["tiktok"],
+  tiktok: ["bytedance"],
+  multa: ["sancao", "sancoes", "penalidade", "infracao", "infracoes"],
+  adolescente: ["crianca", "criancas", "menor", "menores", "jovem"],
+  adolescentes: ["crianca", "criancas", "menor", "menores", "jovem"],
+  crianca: ["adolescente", "menor"],
+  criancas: ["adolescente", "adolescentes", "menor", "menores"],
+  dados: ["pessoais"],
+  banco: ["instituicao", "financeira"],
+  golpe: ["fraude", "estelionato"],
+  whatsapp: ["mensagem", "aplicativo"],
+  pix: ["pagamento", "transferencia"],
+  vazamento: ["exposicao", "acesso", "copia"],
+  biometria: ["facial", "reconhecimento"],
+};
+function expandTopicKeywords(topic) {
+  const base = topicKeywords(topic);
+  const expanded = new Set(base);
+  for (const kw of base) {
+    for (const syn of TOPIC_SYNONYMS[kw] || []) expanded.add(syn);
+  }
+  return [...expanded];
+}
 function topicKeywords(topic) {
   return String(topic || "")
     .normalize("NFD")
@@ -1429,7 +1593,9 @@ function splitSentences(text) {
     .replace(/\s+/g, " ")
     .split(/(?<=[.!?])\s+/)
     .map((x) => x.trim())
-    .filter((x) => x.length >= 60 && x.length <= 600);
+    // Run 283: frases de lei passam de 600 caracteres com facilidade, e
+    // eram descartadas antes de serem avaliadas. O limite sobe para 900.
+    .filter((x) => x.length >= 60 && x.length <= 900);
 }
 function sentenceScore(sentence, keywords) {
   const words = new Set(
@@ -1448,7 +1614,7 @@ function sentenceScore(sentence, keywords) {
 // registra no log o motivo exato: fontes baixadas, caracteres de cada uma,
 // palavras procuradas e frases encontradas por fonte.
 function extractResearchFromFetchedText(topic, fetched, fetchedTexts) {
-  const keywords = topicKeywords(topic);
+  const keywords = expandTopicKeywords(topic);
   const claims = [];
   const sources = [];
   const diagnostics = [];
@@ -1468,7 +1634,7 @@ function extractResearchFromFetchedText(topic, fetched, fetchedTexts) {
       claims.push({ claim: item.sentence, sourceIds: [f.id] });
     }
   }
-  log(`🔎 Extracao deterministica: tema "${topic}", palavras procuradas: ${keywords.join(", ")}.`);
+  log(`🔎 Extracao deterministica: tema "${topic}", palavras procuradas: ${keywords.join(", ")} (tema: ${topicKeywords(topic).join(", ")}, mais sinonimos).`);
   for (const d of diagnostics) log(`   ${d}`);
   if (sources.length < 2 || claims.length < 2) {
     log(`⚠️  Extracao deterministica nao achou 2 frases relevantes em 2 fontes (${sources.length} fonte(s), ${claims.length} frase(s)). Seguindo para os provedores de IA.`);
@@ -1505,6 +1671,7 @@ Retorne somente JSON neste formato:
 
 Regras obrigatorias:
 - Cite somente os IDs S1 a S${fetched.length}, com as URLs exatas que estao acima. Nao crie outro ID nem outra URL.
+- As UNICAS URLs que existem para voce sao as da lista acima. Qualquer outra URL que voce escrever sera tratada como inventada e rejeitada, e a pesquisa falha. Nao crie URL nova, nem parecida com as da lista.
 - O trecho de cada fonte deve ser copiado do texto acima, o mais literal possivel, sem reescrever nenhuma palavra. A verificacao aceita o trecho se pelo menos 80 por cento das palavras aparecerem em ordem no texto da fonte, mas quanto mais literal, melhor.
 - Cada proposicao precisa estar escrita no texto da fonte indicada. Se o texto nao sustenta a proposicao, nao a escreva.
 - Se o texto acima nao sustenta pelo menos duas fontes com trechos literais, retorne {"claims":[],"sources":[]} para que o artigo nao seja publicado.
@@ -1700,7 +1867,7 @@ async function researchViaPollinations(topic, prompt) {
     }
     const groundingUrls = parsed.sources.map((source) => source?.url).filter((url) => typeof url === "string");
     if (groundingUrls.length < 2) throw new Error("Menos de duas URLs de fontes primárias.");
-    return await validateResearch(raw, groundingUrls, "Pollinations");
+    return await validateResearch(raw, groundingUrls, "Pollinations", downloadedUrlSet());
   } catch (err) {
     throw new Error(`Pollinations: ${err.message}`);
   }
