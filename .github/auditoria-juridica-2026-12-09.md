@@ -6,22 +6,23 @@
 
 ---
 
-## 📄 monitoramento-de-empregados-e-protecao-de-dados-direitos-e-limites-legais.ts
+## 📄 direito-ao-anonimato-na-internet-fundamentos-limites-e-protecao-pratica.ts
 
-**Caminho:** `src/content/blog/monitoramento-de-empregados-e-protecao-de-dados-direitos-e-limites-legais.ts`
+**Caminho:** `src/content/blog/direito-ao-anonimato-na-internet-fundamentos-limites-e-protecao-pratica.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
 | Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
+| Decreto-Lei nº 2.848/1940 (CP) | ✅ Vigente | — |
 
-**Leis detectadas:** 2 | **Problemas:** 0
+**Leis detectadas:** 3 | **Problemas:** 0
 
 ---
 
-## 📄 stalking-virtual-entenda-as-consequencias-juridicas-e-como-se-proteger.ts
+## 📄 direito-ao-esquecimento-na-internet-limites-e-como-exercer-seus-direitos.ts
 
-**Caminho:** `src/content/blog/stalking-virtual-entenda-as-consequencias-juridicas-e-como-se-proteger.ts`
+**Caminho:** `src/content/blog/direito-ao-esquecimento-na-internet-limites-e-como-exercer-seus-direitos.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
@@ -37,6 +38,6 @@
 | Métrica | Valor |
 |---|---|
 | Arquivos auditados | 2 |
-| Referências legislativas encontradas | 4 |
+| Referências legislativas encontradas | 5 |
 | Problemas identificados | 0 |
 | Status geral | ✅ Aprovado |
