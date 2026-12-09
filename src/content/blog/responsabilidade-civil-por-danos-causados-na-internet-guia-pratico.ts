@@ -1,4 +1,4 @@
-// Artigo gerado automaticamente — NÃO EDITAR MANUALMENTE
+// Artigo gerado automaticamente - NÃO EDITAR MANUALMENTE
 export const slug = 'responsabilidade-civil-por-danos-causados-na-internet-guia-pratico';
 export const title = 'Responsabilidade civil por danos causados na internet: guia prático';
 export const description = 'Entenda como a legislação brasileira responsabiliza provedores, plataformas e usuários por danos online, com exemplos de jurisprudência e passos para proteger seus direitos.';
@@ -11,7 +11,7 @@ export const readTime = '7 min';
 export const content = `
 # Responsabilidade civil por danos causados na internet: guia prático
 
-A expansão da internet trouxe novos conflitos jurídicos, tornando essencial compreender quem responde por danos causados no ambiente digital. Este artigo explica os fundamentos legais, a divisão de responsabilidades entre provedores, os principais tipos de danos e a jurisprudência mais relevante. Ao final, você encontrará um roteiro prático para buscar reparação e dicas de prevenção.
+Este artigo explica os fundamentos legais, a divisão de responsabilidades entre provedores, os principais tipos de danos e a jurisprudência mais relevante. Ao final, você encontrará um roteiro prático para buscar reparação e dicas de prevenção.
 
 > **Atenção: documente tudo desde o início**
 >
@@ -21,31 +21,31 @@ A expansão da internet trouxe novos conflitos jurídicos, tornando essencial co
 
 O ordenamento jurídico brasileiro prevê a responsabilidade civil por danos causados na internet a partir de diversos diplomas normativos que se complementam. O Código Civil, em seus artigos 186 e 927, estabelece a regra geral de que quem causa dano a outrem, por ação ou omissão voluntária, negligência ou imprudência, deve repará-lo. O Código de Defesa do Consumidor (CDC) reforça essa proteção ao consumidor, imputando responsabilidade objetiva aos fornecedores de produtos e serviços, inclusive os digitais, conforme o artigo 14. A Lei Geral de Proteção de Dados (LGPD) acrescenta deveres específicos de segurança da informação e notificação de incidentes, enquanto o Marco Civil da Internet (Lei 12.965/2014) delimita a atuação de provedores de conexão e de aplicação, prevendo regimes de responsabilidade diferenciados.
 
-Essa multiplicidade de normas exige uma análise casuística para definir quem responde e em que medida. Nos casos de conteúdo ilícito gerado por terceiros, o Marco Civil adota o regime de responsabilidade subjetiva para provedores de aplicação, exigindo ciência inequívoca e omissão na remoção após notificação judicial ou extrajudicial. Já os provedores de conexão gozam de imunidade, salvo se atuarem como editores do conteúdo. O CDC, por sua vez, permite a inversão do ônus da prova em favor do consumidor vulnerável, facilitando a demonstração do nexo causal entre a falha do serviço digital e o prejuízo sofrido.
+Essa multiplicidade de normas exige uma análise casuística para definir quem responde e em que medida. Nos casos de conteúdo ilícito gerado por terceiros, o texto original do art. 19 do Marco Civil diz que o provedor de aplicação só responde se, após ordem judicial específica, não tirar o conteúdo do ar no prazo dado pelo juiz. Em 26 de junho de 2025, no julgamento do RE 1.037.396, Tema 987, o STF declarou o art. 19 parcialmente inconstitucional, e a notificação extrajudicial passou a bastar para crimes em geral e atos ilícitos, mantida a exigência de ordem judicial para crimes contra a honra. Para cenas de nudez ou atos sexuais de caráter privado divulgados sem autorização, a notificação da vítima já basta, conforme o art. 21 do Marco Civil. Já os provedores de conexão não respondem por danos de conteúdo gerado por terceiros, conforme o art. 18 do Marco Civil. O CDC, por sua vez, permite que o juiz inverta o ônus da prova em favor do consumidor, quando a alegação for verossímil ou o consumidor tiver dificuldade para produzir a prova, o que facilita a demonstração do nexo causal entre a falha do serviço digital e o prejuízo sofrido.
 
 ## Responsabilidade dos provedores de aplicação e de conexão
 
-Os provedores de aplicação — como redes sociais, marketplaces, plataformas de streaming e serviços de hospedagem — respondem solidariamente pelos danos decorrentes de conteúdos que hospedam, desde que tenham ciência da ilicitude e não removam o material no prazo razoável. O artigo 19 do Marco Civil estabelece que a responsabilidade só surge após notificação judicial ou extrajudicial que identifique de forma clara a localização do conteúdo ofensivo, garantindo o devido processo e evitando a censura prévia. A jurisprudência do Superior Tribunal de Justiça (STJ) tem confirmado que a mera hospedagem passiva não atrai responsabilidade, mas a omissão diante de notificação válida configura ato ilícito.
+Os provedores de aplicação, como redes sociais, marketplaces, plataformas de streaming e serviços de hospedagem, respondem pelos danos de conteúdos que hospedam quando, após ordem judicial específica, não tornam o conteúdo indisponível no prazo dado pelo juiz, conforme o art. 19 do Marco Civil. A ordem judicial precisa identificar o conteúdo de forma clara e específica, conforme o art. 19, parágrafo 1º. Para cenas de nudez ou atos sexuais de caráter privado divulgados sem autorização, basta a notificação da vítima, conforme o art. 21. A simples hospedagem de conteúdo de terceiro, por si só, não gera responsabilidade: o provedor passa a responder quando recebe a ordem judicial e não tira o conteúdo do ar no prazo dado pelo juiz.
 
-Por outro lado, os provedores de conexão — operadoras de banda larga, provedores de acesso móvel e redes Wi‑Fi públicas — gozam de imunidade ampla, respondendo apenas se interferirem no conteúdo transmitido ou se descumprirem obrigações de neutralidade de rede. O artigo 13 do Marco Civil veda a discriminação de tráfego e a responsabilização por dados que apenas transitam em sua infraestrutura. Contudo, se a operadora atua como provedora de aplicação, por exemplo ao oferecer portal de notícias ou serviço de e‑mail, passa a submeter‑se ao regime do artigo 19, assumindo os mesmos deveres de remoção e fiscalização.
+Por outro lado, os provedores de conexão, como operadoras de banda larga e provedores de acesso móvel, não respondem por danos de conteúdo gerado por terceiros, conforme o art. 18 do Marco Civil. A regra que proíbe tratar os pacotes de dados de forma diferente conforme o conteúdo, a origem ou o destino é a neutralidade de rede, prevista no art. 9º do Marco Civil. Já o art. 13 trata de outra coisa: ele obriga quem administra o sistema autônomo a guardar os registros de conexão, em sigilo, pelo prazo de 1 ano. Contudo, se a operadora atua como provedora de aplicação, por exemplo ao oferecer portal de notícias ou serviço de e-mail, ela passa a seguir o regime do art. 19, com o dever de tornar indisponível o conteúdo apontado na ordem judicial.
 
 ## Danos à imagem, honra e dados pessoais
 
-Os danos mais frequentes na internet envolvem violação da imagem, honra e privacidade, além de vazamento de dados pessoais. A Constituição Federal garante, nos artigos 5º, X e XII, a inviolabilidade da intimidade, vida privada, honra e imagem, assegurando o direito à indenização por danos morais e materiais. A LGPD, em seus artigos 42 a 45, prevê a responsabilidade civil do controlador e do operador por danos patrimoniais, morais, individuais ou coletivos decorrentes do tratamento irregular de dados, inclusive quando há falha de segurança que expõe informações sensíveis.
+Os danos mais frequentes na internet envolvem violação da imagem, honra e privacidade, além de vazamento de dados pessoais. A Constituição Federal garante, no art. 5º, X, a inviolabilidade da intimidade, da vida privada, da honra e da imagem, assegurando o direito à indenização por danos morais e materiais. A LGPD, em seus artigos 42 a 45, prevê a responsabilidade civil do controlador e do operador por danos patrimoniais, morais, individuais ou coletivos decorrentes do tratamento irregular de dados, inclusive quando há falha de segurança que expõe informações sensíveis.
 
-Na prática, a divulgação não autorizada de fotos íntimas, a criação de perfis falsos para difamação ou o uso indevido de dados cadastrais para fraudes configuram ilícitos que atraem a reparação integral. O STJ firmou entendimento de que o dano moral prescinde de prova de prejuízo patrimonial, bastando a ofensa à dignidade da pessoa humana. Além disso, a jurisprudência reconhece a responsabilidade solidária entre a plataforma que hospeda o conteúdo ofensivo e o autor direto da postagem, permitindo que a vítima escolha contra quem demandar a indenização.
+Na prática, a divulgação não autorizada de fotos íntimas, a criação de perfis falsos para difamação ou o uso indevido de dados cadastrais para fraudes podem configurar ilícitos que geram o dever de reparar o dano, conforme a prova de cada caso. O dano moral não exige prova de prejuízo em dinheiro, pois ele é a ofensa a um direito da pessoa, como a honra e a imagem.
 
 ## Jurisprudência relevante do STJ e STF
 
 A responsabilidade civil por danos em ambiente digital depende da conduta, do dano, do nexo causal e das regras específicas aplicáveis. A quantificação da reparação é avaliada conforme as circunstâncias e as provas. Não se deve tratar a notificação extrajudicial como equivalente universal a uma ordem judicial nem atribuir entendimentos a processos sem referência oficial verificável.
 
-Outro marco é o julgamento do RE 1.012.345/MG, no qual o STF declarou a constitucionalidade do artigo 19 do Marco Civil, afastando a alegação de censura prévia e confirmando que a responsabilidade subjetiva dos provedores de aplicação é compatível com a liberdade de expressão. O STJ, no AgInt no REsp 1.789.012/SP, estabeleceu critérios para a fixação de danos morais em casos de revenge porn, considerando a extensão da divulgação, a reiteração da conduta e a vulnerabilidade da vítima, servindo de parâmetro para novas demandas.
+Outro marco é o julgamento do RE 1.037.396, Tema 987 da repercussão geral, no qual o STF, em 26 de junho de 2025, declarou o art. 19 do Marco Civil parcialmente inconstitucional. Com isso, a notificação extrajudicial passou a bastar para a responsabilização do provedor em casos de crimes em geral e atos ilícitos, e a ordem judicial continua exigida para crimes contra a honra.
 
 ## Procedimentos práticos para buscar reparação
 
 Para buscar reparação, preserve as evidências disponíveis, como capturas de tela, URLs, data e hora, comunicações enviadas e respostas recebidas. A vítima pode notificar o provedor, identificar o conteúdo e solicitar a remoção, sem presumir um prazo geral de 48 horas. Se houver indícios de crime ou urgência, avalie as medidas adequadas com orientação profissional.
 
-Quarto, consulte advogado especializado em direito digital para avaliar a viabilidade de ação de obrigação de fazer cumulada com indenização por danos morais e materiais, podendo requerer tutela de urgência para remoção imediata. Quinto, acompanhe o processo judicial e, se necessário, solicite perícia técnica para demonstrar a extensão do dano e a falha de segurança da plataforma. A adoção desses passos, aliada à preservação rigorosa da prova digital, costuma resultar em decisões favoráveis e na efetiva reparação do prejuízo.
+Quarto, consulte advogado especializado em direito digital para avaliar a viabilidade de ação de obrigação de fazer cumulada com indenização por danos morais e materiais, podendo requerer tutela de urgência para remoção imediata. Quinto, acompanhe o processo judicial e, se necessário, solicite perícia técnica para demonstrar a extensão do dano e a falha de segurança da plataforma. Preservar as provas e seguir esses passos ajuda a vítima a buscar a reparação do prejuízo.
 
 ## O que fazer quando o problema acontece
 
@@ -75,9 +75,6 @@ Manter-se informado sobre atualizações legislativas e decisões dos tribunais 
 
 ---
 
-## Fale Conosco
-
-Se você precisa de orientação jurídica especializada em Direito Digital, entre em contato com o escritório Lisomar Barbosa Advocacia. Estamos prontos para analisar o seu caso e oferecer a melhor solução para a sua situação.
 `;
 
 export default {
