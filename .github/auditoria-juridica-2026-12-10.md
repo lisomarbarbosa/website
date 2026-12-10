@@ -6,22 +6,38 @@
 
 ---
 
-## 📄 assedio-digital-e-responsabilidade-das-plataformas-guia-juridico.ts
+## 📄 contratos-de-software-e-licencas-de-uso-guia-juridico-completo.ts
 
-**Caminho:** `src/content/blog/assedio-digital-e-responsabilidade-das-plataformas-guia-juridico.ts`
+**Caminho:** `src/content/blog/contratos-de-software-e-licencas-de-uso-guia-juridico-completo.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+| Lei nº 9.610/1998 (LDA) | ✅ Vigente | — |
+
+**Leis detectadas:** 2 | **Problemas:** 0
+
+---
+
+## 📄 contratos-digitais-e-sua-validade-juridica-guia-completo-para-garantir-seguranca-e-eficacia.ts
+
+**Caminho:** `src/content/blog/contratos-digitais-e-sua-validade-juridica-guia-completo-para-garantir-seguranca-e-eficacia.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
+| Decreto nº 7.962/2013 (E-commerce) | ✅ Vigente | — |
+| Lei nº 10.406/2002 (Código Civil) | ✅ Vigente | — |
 
-**Leis detectadas:** 2 | **Problemas:** 0
+**Leis detectadas:** 5 | **Problemas:** 0
 
 ---
 
-## 📄 assinaturas-eletronicas-e-a-validade-dos-negocios-juridicos.ts
+## 📄 crimes-contra-a-honra-na-internet-direitos-penas-e-como-se-proteger.ts
 
-**Caminho:** `src/content/blog/assinaturas-eletronicas-e-a-validade-dos-negocios-juridicos.ts`
+**Caminho:** `src/content/blog/crimes-contra-a-honra-na-internet-direitos-penas-e-como-se-proteger.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
@@ -31,9 +47,9 @@
 
 ---
 
-## 📄 calunia-e-injuria-na-internet-seus-direitos-e-como-agir-legamente.ts
+## 📄 direito-a-privacidade-e-protecao-contra-vigilancia-digital.ts
 
-**Caminho:** `src/content/blog/calunia-e-injuria-na-internet-seus-direitos-e-como-agir-legamente.ts`
+**Caminho:** `src/content/blog/direito-a-privacidade-e-protecao-contra-vigilancia-digital.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
@@ -44,46 +60,35 @@
 
 ---
 
-## 📄 calunia-e-injuria-na-internet-seus-direitos-e-como-agir-no-ambiente-digital.ts
+## 📄 direito-ao-anonimato-na-internet-limites-e-protecoes-legais.ts
 
-**Caminho:** `src/content/blog/calunia-e-injuria-na-internet-seus-direitos-e-como-agir-no-ambiente-digital.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-
-**Leis detectadas:** 1 | **Problemas:** 0
-
----
-
-## 📄 calunia-e-injuria-no-ambiente-digital-direitos-e-protecao.ts
-
-**Caminho:** `src/content/blog/calunia-e-injuria-no-ambiente-digital-direitos-e-protecao.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| — | — | Nenhuma referência legislativa detectada neste arquivo |
-
-**Leis detectadas:** 0 | **Problemas:** 0
-
----
-
-## 📄 calunia-e-injuria-no-ambiente-digital-direitos-responsabilidades-e-como-se-proteger.ts
-
-**Caminho:** `src/content/blog/calunia-e-injuria-no-ambiente-digital-direitos-responsabilidades-e-como-se-proteger.ts`
+**Caminho:** `src/content/blog/direito-ao-anonimato-na-internet-limites-e-protecoes-legais.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.737/2012 (Lei Carolina Dieckmann) | ✅ Vigente | — |
+| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
 
 **Leis detectadas:** 2 | **Problemas:** 0
 
 ---
 
-## 📄 calunia-e-injuria-no-ambiente-digital-seus-direitos-e-como-agir.ts
+## 📄 provas-digitais-e-sua-importancia-em-processos-judiciais-guia-completo.ts
 
-**Caminho:** `src/content/blog/calunia-e-injuria-no-ambiente-digital-seus-direitos-e-como-agir.ts`
+**Caminho:** `src/content/blog/provas-digitais-e-sua-importancia-em-processos-judiciais-guia-completo.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
+
+**Leis detectadas:** 2 | **Problemas:** 0
+
+---
+
+## 📄 responsabilidade-de-marketplaces-nas-relacoes-de-consumo-o-que-diz-a-lei.ts
+
+**Caminho:** `src/content/blog/responsabilidade-de-marketplaces-nas-relacoes-de-consumo-o-que-diz-a-lei.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
@@ -93,43 +98,42 @@
 
 ---
 
-## 📄 lgpd-e-protecao-de-dados-pessoais-nas-relacoes-digitais.ts
+## 📄 responsabilidade-por-conteudo-ilicito-na-internet-guia-completo.ts
 
-**Caminho:** `src/content/blog/lgpd-e-protecao-de-dados-pessoais-nas-relacoes-digitais.ts`
+**Caminho:** `src/content/blog/responsabilidade-por-conteudo-ilicito-na-internet-guia-completo.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| — | — | Nenhuma referência legislativa detectada neste arquivo |
+
+**Leis detectadas:** 0 | **Problemas:** 0
+
+---
+
+## 📄 stalking-virtual-e-suas-consequencias-juridicas-no-brasil.ts
+
+**Caminho:** `src/content/blog/stalking-virtual-e-suas-consequencias-juridicas-no-brasil.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
 | Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-| Resolução CD/ANPD nº 2/2022 | ✅ Vigente | — |
+
+**Leis detectadas:** 2 | **Problemas:** 0
+
+---
+
+## 📄 vazamento-de-dados-e-possiveis-consequencias-juridicas.ts
+
+**Caminho:** `src/content/blog/vazamento-de-dados-e-possiveis-consequencias-juridicas.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+| Lei nº 10.406/2002 (Código Civil) | ✅ Vigente | — |
 
 **Leis detectadas:** 3 | **Problemas:** 0
-
----
-
-## 📄 liberdade-de-expressao-na-internet-e-seus-limites-juridicos.ts
-
-**Caminho:** `src/content/blog/liberdade-de-expressao-na-internet-e-seus-limites-juridicos.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-
-**Leis detectadas:** 2 | **Problemas:** 0
-
----
-
-## 📄 preservacao-de-provas-digitais-como-validar-mensagens-e-prints-em-processos-judiciais.ts
-
-**Caminho:** `src/content/blog/preservacao-de-provas-digitais-como-validar-mensagens-e-prints-em-processos-judiciais.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-
-**Leis detectadas:** 2 | **Problemas:** 0
 
 ---
 
@@ -138,6 +142,6 @@
 | Métrica | Valor |
 |---|---|
 | Arquivos auditados | 10 |
-| Referências legislativas encontradas | 14 |
+| Referências legislativas encontradas | 18 |
 | Problemas identificados | 0 |
 | Status geral | ✅ Aprovado |
