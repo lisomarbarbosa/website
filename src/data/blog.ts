@@ -11,6 +11,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'alerta-de-golpe-do-whatsapp-o-que-muda-e-quando-chega-ao-brasil',
+    title: 'Alerta de Golpe do WhatsApp: O Que Muda, Quando Chega ao Brasil e Como se Proteger',
+    excerpt: 'O WhatsApp lançou um alerta que pausa conversas suspeitas de desconhecidos. O Brasil ainda não está na lista. Entenda o que o recurso faz, quando ele chega e o que você já pode ativar hoje.',
+    date: '2026-12-09',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image:
+'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'golpe-do-falso-promotor-no-whatsapp-operacao-persona',
     title: 'Golpe do Falso Promotor no WhatsApp: Como Funciona e Como se Proteger',
     excerpt: 'Uma mensagem no WhatsApp com a foto de um promotor de verdade ameaça prisão e cobra Pix para resolver. Entenda o golpe desmontado pela Operação Persona e como se proteger.',
