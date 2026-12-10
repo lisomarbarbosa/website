@@ -8,7 +8,7 @@ Adequar sua empresa à LGPD não precisa ser complicado. Este guia completo abra
 ### 1.1 Inventário de Dados Pessoais
 
 - Liste todos os dados pessoais coletados (nome, CPF, e-mail, telefone, endereço, dados bancários, etc.)
-- Identifique dados sensíveis (origem racial/étnica, convicções religiosas, opiniões políticas, dados de saúde, biométricos, genéticos)
+- Identifique dados sensíveis (origem racial/étnica, convicções religiosas, opiniões políticas, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dados de saúde, dados referentes à vida sexual, biométricos, genéticos)
 - Mapeie dados de crianças e adolescentes (requer atenção especial)
 
 ### 1.2 Fluxo de Dados
@@ -27,20 +27,25 @@ Para cada tratamento de dados, identifique a base legal aplicável (Art. 7º da 
 
 - **Consentimento:** Quando o titular autoriza expressamente (ex: newsletters, marketing)
 - **Cumprimento de Obrigação Legal:** Exigências legais ou regulatórias (ex: emissão de nota fiscal)
+- **Execução de Políticas Públicas:** Pela administração pública, para execução de políticas públicas previstas em leis e regulamentos
+- **Estudos por Órgão de Pesquisa:** Com anonimização dos dados pessoais, sempre que possível
 - **Execução de Contrato:** Necessário para prestação do serviço contratado
+- **Exercício Regular de Direitos:** Em processo judicial, administrativo ou arbitral
 - **Legítimo Interesse:** Interesses legítimos da empresa (com teste de proporcionalidade)
-- **Proteção da Vida:** Situações emergenciais de proteção à vida ou saúde
+- **Proteção da Vida:** Situações emergenciais de proteção à vida ou à incolumidade física do titular ou de terceiro
 - **Tutela da Saúde:** Procedimentos por profissionais de saúde
+- **Proteção do Crédito:** Inclusive quanto ao disposto na legislação pertinente
 
 ## Fase 3: Governança e Responsabilidades
 
 ### 3.1 Nomeação do DPO
 
-Designar um Encarregado de Proteção de Dados (DPO — Data Protection Officer):
+Designar um Encarregado de Proteção de Dados (DPO, Data Protection Officer):
 - Pode ser funcionário ou terceiro contratado
-- Deve ter conhecimento técnico e jurídico
+- É recomendável que tenha conhecimento técnico e jurídico, embora a lei não exija uma qualificação específica
 - Canal de comunicação direto com titulares e ANPD
 - Divulgue publicamente identidade e contato do DPO
+- Agentes de tratamento de pequeno porte não são obrigados a indicar o encarregado (Resolução CD/ANPD 2/2022, art. 11), devendo apenas disponibilizar um canal de comunicação com o titular de dados
 
 ### 3.2 Comitê de Privacidade
 
