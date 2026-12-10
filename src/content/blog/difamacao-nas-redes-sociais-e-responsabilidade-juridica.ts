@@ -1,13 +1,13 @@
 export const content = `
 # Difamação nas Redes Sociais e Responsabilidade Jurídica
 
-Uma publicação feita em segundos pode destruir uma reputação construída ao longo de anos. Uma postagem, um comentário ou um compartilhamento feito sem reflexão pode alterar completamente a vida de uma pessoa. O ambiente digital ampliou de forma expressiva a capacidade de divulgar informações — verdadeiras ou falsas — sobre terceiros e, com isso, também aumentou os danos que esse tipo de conduta pode causar.
+Uma publicação feita em segundos pode destruir uma reputação construída ao longo de anos. Uma postagem, um comentário ou um compartilhamento feito sem reflexão pode alterar completamente a vida de uma pessoa. O ambiente digital ampliou de forma expressiva a capacidade de divulgar informações, verdadeiras ou falsas, sobre terceiros e, com isso, também aumentou os danos que esse tipo de conduta pode causar.
 
 A difamação nas redes sociais tornou-se um dos temas mais sensíveis do direito digital contemporâneo. A análise exige compreender o que pode configurar ilícito, quem pode ser responsabilizado e quais mecanismos estão disponíveis para proteção da honra, da imagem e da reputação.
 
 A velocidade de propagação do conteúdo online cria um cenário em que o dano pode ocorrer antes de qualquer intervenção judicial. Uma publicação pode ser visualizada por milhares de pessoas, compartilhada em grupos, registrada por capturas de tela e reproduzida em outros contextos.
 
-Por isso, compreender como o direito brasileiro trata a difamação digital — nos campos penal e civil — é fundamental para quem busca proteção ou precisa conhecer os limites jurídicos da manifestação na internet.
+Por isso, compreender como o direito brasileiro trata a difamação digital, nos campos penal e civil, é fundamental para quem busca proteção ou precisa conhecer os limites jurídicos da manifestação na internet.
 
 > **Atenção: preserve imediatamente as provas.** Faça capturas de tela ou gravações com data e hora visíveis, registre os links, o nome de usuário, a plataforma e, quando possível, o endereço completo da publicação. O conteúdo pode ser apagado, alterado ou republicado rapidamente.
 
@@ -31,9 +31,9 @@ O prazo para exercer o direito de queixa ou de representação é de seis meses,
 
 Esse prazo exige atenção especial em casos de perfis falsos ou autores desconhecidos. Quando a identidade do responsável ainda não é conhecida, pode ser necessário buscar judicialmente os registros disponíveis para viabilizar a identificação.
 
-A legislação também prevê tratamento mais severo quando os crimes contra a honra são cometidos ou divulgados em redes sociais. Nessa hipótese, o art. 141, § 2º, do Código Penal determina a aplicação da pena em triplo — e não apenas o aumento de um terço.
+A legislação também prevê tratamento mais severo quando os crimes contra a honra são cometidos ou divulgados em redes sociais. Nessa hipótese, o art. 141, § 2º, do Código Penal determina a aplicação da pena em triplo, e não apenas o aumento de um terço.
 
-A jurisprudência tem aplicado essa regra a diferentes modalidades de redes sociais e aplicativos de mensagens, inclusive quando utilizados para ampliar a divulgação da ofensa.
+A jurisprudência tem aplicado essa regra a diferentes modalidades de redes sociais e aplicativos de mensagens, inclusive quando utilizados para ampliar a divulgação da ofensa, conforme o entendimento dos tribunais sobre o tema.
 
 ## Responsabilidade civil: indenização por danos morais
 
@@ -45,13 +45,13 @@ A responsabilidade civil não depende necessariamente de condenação criminal p
 
 O valor da indenização depende de fatores como gravidade da ofensa, alcance da publicação, duração da exposição, repercussão, condição das partes, reiteração da conduta e consequências concretamente demonstradas.
 
-Os tribunais têm reconhecido indenização em casos de ofensas publicadas em redes sociais, desde que o conteúdo ultrapasse os limites da crítica ou da manifestação de pensamento. Há decisões que mantêm indenizações por postagens ofensivas e outras que afastam a reparação quando a publicação representa apenas opinião sem aptidão para lesar a honra.
+Os tribunais têm reconhecido indenização em casos de ofensas publicadas em redes sociais, desde que o conteúdo ultrapasse os limites da crítica ou da manifestação de pensamento, conforme o entendimento dos tribunais, avaliado caso a caso. Há decisões que mantêm indenizações por postagens ofensivas e outras que afastam a reparação quando a publicação representa apenas opinião sem aptidão para lesar a honra.
 
 ## O papel dos provedores e a remoção de conteúdo
 
 O Marco Civil da Internet estabelece regras específicas para a responsabilidade dos provedores de aplicações por conteúdo produzido por terceiros. Em síntese, o provedor não responde automaticamente por todo material publicado por seus usuários.
 
-A responsabilidade pode surgir quando, após ordem judicial específica, o provedor deixa de tornar indisponível o conteúdo indicado nos termos determinados pela decisão. A ordem deve identificar de forma clara e específica o material apontado como infringente.
+A responsabilidade pode surgir quando, após ordem judicial específica, o provedor deixa de tornar indisponível o conteúdo indicado nos termos determinados pela decisão. A ordem deve identificar de forma clara e específica o material apontado como infringente. É importante saber que essa exigência de ordem judicial prévia vale para os crimes contra a honra, como a difamação, mas não é mais a regra geral para todos os conteúdos: o Supremo Tribunal Federal declarou a inconstitucionalidade parcial e progressiva do artigo 19 do Marco Civil no RE 1.037.396, Tema 987, em julgamento concluído em 26 de junho de 2025, com a tese reajustada nos embargos julgados em 17 de junho de 2026. Hoje, a regra geral é a responsabilidade solidária dos provedores, com base no sistema de notificação extrajudicial.
 
 Na prática, a indicação do endereço eletrônico ou URL pode ser essencial para permitir a localização inequívoca da publicação. Capturas de tela, nomes de usuários ou descrições genéricas podem não ser suficientes em determinadas situações.
 
@@ -87,9 +87,9 @@ A jurisprudência reconhece a possibilidade de requerer registros de acesso para
 
 A liberdade de expressão protege opiniões, críticas, manifestações jornalísticas e debates de interesse público. Entretanto, não é um direito absoluto.
 
-O exercício da liberdade de expressão encontra limites na proteção da honra, da imagem, da intimidade e da privacidade. O STJ reconhece que a crítica pode ser considerada abusiva quando utilizada com intenção de difamar, injuriar ou caluniar.
+O exercício da liberdade de expressão encontra limites na proteção da honra, da imagem, da intimidade e da privacidade. Entende-se que a crítica pode ser considerada abusiva quando utilizada com intenção de difamar, injuriar ou caluniar, conforme o entendimento dos tribunais sobre o tema.
 
-O contexto é essencial. A crítica dirigida a pessoa pública, relacionada a assunto de interesse coletivo e baseada em fatos verossímeis, tende a receber proteção mais ampla. Já a imputação ofensiva, descontextualizada ou desprovida de base factual pode caracterizar abuso.
+O contexto é essencial. A crítica dirigida a pessoa pública, relacionada a assunto de interesse coletivo e baseada em fatos verossímeis, tende a receber proteção mais ampla, conforme o entendimento do STF e do STJ sobre liberdade de expressão. Já a imputação ofensiva, descontextualizada ou desprovida de base factual pode caracterizar abuso.
 
 Isso não significa que toda informação desfavorável seja ilícita. A veracidade, o interesse público, a forma de divulgação, a linguagem utilizada e a finalidade da publicação devem ser considerados conjuntamente.
 

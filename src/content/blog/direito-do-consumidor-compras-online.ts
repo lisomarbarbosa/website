@@ -40,7 +40,7 @@ Após a reclamação, o fornecedor tem **30 dias** para sanar o defeito. Se não
 
 ## Marketplace responde quando o vendedor é terceiro?
 
-Essa é uma das dúvidas mais frequentes nas compras em plataformas como Mercado Livre, Amazon, Shopee e Magalu. A resposta, na maioria dos casos, tende a ser **sim**. Quando o marketplace participa ativamente da cadeia de fornecimento, lucra com a intermediação, processa pagamentos e controla o ambiente de negociação, ele integra a relação de consumo e pode responder solidariamente pelos vícios e pelo descumprimento da entrega.
+Essa é uma das dúvidas mais frequentes nas compras em plataformas como Mercado Livre, Amazon, Shopee e Magalu. A resposta, na maioria dos casos, tende a ser **sim**. Quando o marketplace participa ativamente da cadeia de fornecimento, lucra com a intermediação, processa pagamentos e controla o ambiente de negociação, ele integra a relação de consumo e pode responder solidariamente pelos vícios e pelo descumprimento da entrega, conforme o entendimento do STJ sobre o tema, avaliado caso a caso.
 
 O consumidor não deve ser obrigado a negociar sozinho com um vendedor sem identificação adequada ou que simplesmente deixa de responder após o pagamento. A plataforma precisa disponibilizar canais efetivos de atendimento e, conforme o caso concreto, mediar ou assumir a solução do problema.
 
@@ -54,7 +54,7 @@ Você tem direito de saber quais dados são coletados, corrigi-los, solicitar a 
 
 1. **Reúna provas:** prints da oferta original, e-mails de confirmação, código de rastreio, fotos ou vídeo do produto recebido e todos os protocolos de atendimento.
 2. **Registre reclamação formal na loja ou plataforma** e guarde o número de protocolo gerado.
-3. **Sem solução em até 5 a 10 dias úteis:** registre ocorrência no Procon do seu estado e na plataforma federal **Consumidor.gov.br**, que costuma gerar resposta mais rápida das empresas.
+3. **Sem solução após alguns dias úteis:** registre ocorrência no Procon do seu estado e na plataforma federal **Consumidor.gov.br**. Esse prazo é uma orientação prática, e não um prazo legal.
 4. **Para valores até 20 salários mínimos:** o Juizado Especial Cível permite ajuizar ação sem advogado. O processo é gratuito nas primeiras instâncias e mais célere do que a Justiça comum.
 5. **Com dano moral ou material comprovado** (negativação indevida, exposição de dados, recusa abusiva de direito claro), a ação judicial pode incluir pedido de indenização.
 
@@ -70,7 +70,7 @@ Você tem direito de saber quais dados são coletados, corrigi-los, solicitar a 
 
 O ordenamento brasileiro oferece um conjunto robusto de proteções para o consumidor digital: do CDC à LGPD, passando pelo Marco Civil da Internet e pelo Decreto do e-commerce. Conhecer esses mecanismos transforma o consumidor de vítima passiva em agente capaz de exigir cumprimento, reparação e respeito.
 
-Se você foi lesado em uma compra online e a loja se recusa a resolver, não aceite o "não" do chatbot como resposta final. Documente, acione os canais formais e, quando necessário, busque orientação jurídica especializada. A lei está do seu lado — o primeiro passo é conhecê-la e saber como aplicá-la.
+Se você foi lesado em uma compra online e a loja se recusa a resolver, não aceite o "não" do chatbot como resposta final. Documente, acione os canais formais e, quando necessário, busque orientação jurídica especializada. A lei está do seu lado , o primeiro passo é conhecê-la e saber como aplicá-la.
 
 ---
 
