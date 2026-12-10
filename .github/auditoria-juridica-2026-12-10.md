@@ -6,134 +6,128 @@
 
 ---
 
-## 📄 contratos-de-software-e-licencas-de-uso-guia-juridico-completo.ts
+## 📄 ataques-virtuais-e-responsabilidade-civil-por-danos-causados-guia-pratico.ts
 
-**Caminho:** `src/content/blog/contratos-de-software-e-licencas-de-uso-guia-juridico-completo.ts`
+**Caminho:** `src/content/blog/ataques-virtuais-e-responsabilidade-civil-por-danos-causados-guia-pratico.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
+
+**Leis detectadas:** 1 | **Problemas:** 0
+
+---
+
+## 📄 direito-de-arrependimento-no-e-commerce-regras-e-praticas.ts
+
+**Caminho:** `src/content/blog/direito-de-arrependimento-no-e-commerce-regras-e-praticas.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Decreto nº 7.962/2013 (E-commerce) | ✅ Vigente | — |
+
+**Leis detectadas:** 1 | **Problemas:** 0
+
+---
+
+## 📄 monitoramento-de-empregados-e-lgpd-limites-juridicos-e-privacidade-no-trabalho.ts
+
+**Caminho:** `src/content/blog/monitoramento-de-empregados-e-lgpd-limites-juridicos-e-privacidade-no-trabalho.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+
+**Leis detectadas:** 1 | **Problemas:** 0
+
+---
+
+## 📄 nfts-e-propriedade-intelectual-o-que-voce-realmente-possui-no-mundo-digital.ts
+
+**Caminho:** `src/content/blog/nfts-e-propriedade-intelectual-o-que-voce-realmente-possui-no-mundo-digital.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
 | Lei nº 9.610/1998 (LDA) | ✅ Vigente | — |
 
 **Leis detectadas:** 2 | **Problemas:** 0
 
 ---
 
-## 📄 contratos-digitais-e-sua-validade-juridica-guia-completo-para-garantir-seguranca-e-eficacia.ts
+## 📄 ofensas-nas-redes-sociais-consequencias-juridicas-e-como-se-proteger.ts
 
-**Caminho:** `src/content/blog/contratos-digitais-e-sua-validade-juridica-guia-completo-para-garantir-seguranca-e-eficacia.ts`
+**Caminho:** `src/content/blog/ofensas-nas-redes-sociais-consequencias-juridicas-e-como-se-proteger.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+| Lei nº 10.406/2002 (Código Civil) | ✅ Vigente | — |
+
+**Leis detectadas:** 2 | **Problemas:** 0
+
+---
+
+## 📄 phishing-e-engenharia-social-aspectos-juridicos-e-direitos-das-vitimas.ts
+
+**Caminho:** `src/content/blog/phishing-e-engenharia-social-aspectos-juridicos-e-direitos-das-vitimas.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-| Decreto nº 7.962/2013 (E-commerce) | ✅ Vigente | — |
-| Lei nº 10.406/2002 (Código Civil) | ✅ Vigente | — |
-
-**Leis detectadas:** 5 | **Problemas:** 0
-
----
-
-## 📄 crimes-contra-a-honra-na-internet-direitos-penas-e-como-se-proteger.ts
-
-**Caminho:** `src/content/blog/crimes-contra-a-honra-na-internet-direitos-penas-e-como-se-proteger.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| — | — | Nenhuma referência legislativa detectada neste arquivo |
-
-**Leis detectadas:** 0 | **Problemas:** 0
-
----
-
-## 📄 direito-a-privacidade-e-protecao-contra-vigilancia-digital.ts
-
-**Caminho:** `src/content/blog/direito-a-privacidade-e-protecao-contra-vigilancia-digital.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-
-**Leis detectadas:** 2 | **Problemas:** 0
-
----
-
-## 📄 direito-ao-anonimato-na-internet-limites-e-protecoes-legais.ts
-
-**Caminho:** `src/content/blog/direito-ao-anonimato-na-internet-limites-e-protecoes-legais.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-
-**Leis detectadas:** 2 | **Problemas:** 0
-
----
-
-## 📄 provas-digitais-e-sua-importancia-em-processos-judiciais-guia-completo.ts
-
-**Caminho:** `src/content/blog/provas-digitais-e-sua-importancia-em-processos-judiciais-guia-completo.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-
-**Leis detectadas:** 2 | **Problemas:** 0
-
----
-
-## 📄 responsabilidade-de-marketplaces-nas-relacoes-de-consumo-o-que-diz-a-lei.ts
-
-**Caminho:** `src/content/blog/responsabilidade-de-marketplaces-nas-relacoes-de-consumo-o-que-diz-a-lei.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| — | — | Nenhuma referência legislativa detectada neste arquivo |
-
-**Leis detectadas:** 0 | **Problemas:** 0
-
----
-
-## 📄 responsabilidade-por-conteudo-ilicito-na-internet-guia-completo.ts
-
-**Caminho:** `src/content/blog/responsabilidade-por-conteudo-ilicito-na-internet-guia-completo.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| — | — | Nenhuma referência legislativa detectada neste arquivo |
-
-**Leis detectadas:** 0 | **Problemas:** 0
-
----
-
-## 📄 stalking-virtual-e-suas-consequencias-juridicas-no-brasil.ts
-
-**Caminho:** `src/content/blog/stalking-virtual-e-suas-consequencias-juridicas-no-brasil.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-
-**Leis detectadas:** 2 | **Problemas:** 0
-
----
-
-## 📄 vazamento-de-dados-e-possiveis-consequencias-juridicas.ts
-
-**Caminho:** `src/content/blog/vazamento-de-dados-e-possiveis-consequencias-juridicas.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 10.406/2002 (Código Civil) | ✅ Vigente | — |
+| Lei nº 12.737/2012 (Lei Carolina Dieckmann) | ✅ Vigente | — |
 
 **Leis detectadas:** 3 | **Problemas:** 0
+
+---
+
+## 📄 protecao-de-menores-na-internet-guia-completo-sobre-as-obrigacoes-legais-das-plataformas-e-pais.ts
+
+**Caminho:** `src/content/blog/protecao-de-menores-na-internet-guia-completo-sobre-as-obrigacoes-legais-das-plataformas-e-pais.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+
+**Leis detectadas:** 1 | **Problemas:** 0
+
+---
+
+## 📄 stalking-virtual-consequencias-juridicas-e-como-se-proteger.ts
+
+**Caminho:** `src/content/blog/stalking-virtual-consequencias-juridicas-e-como-se-proteger.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+
+**Leis detectadas:** 1 | **Problemas:** 0
+
+---
+
+## 📄 uso-indevido-de-imagem-na-internet-responsabilidade-civil-e-protecao-de-direitos.ts
+
+**Caminho:** `src/content/blog/uso-indevido-de-imagem-na-internet-responsabilidade-civil-e-protecao-de-direitos.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
+
+**Leis detectadas:** 2 | **Problemas:** 0
+
+---
+
+## 📄 vazamento-de-dados-consequencias-juridicas-e-como-se-proteger.ts
+
+**Caminho:** `src/content/blog/vazamento-de-dados-consequencias-juridicas-e-como-se-proteger.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 12.737/2012 (Lei Carolina Dieckmann) | ✅ Vigente | — |
+
+**Leis detectadas:** 1 | **Problemas:** 0
 
 ---
 
@@ -142,6 +136,6 @@
 | Métrica | Valor |
 |---|---|
 | Arquivos auditados | 10 |
-| Referências legislativas encontradas | 18 |
+| Referências legislativas encontradas | 15 |
 | Problemas identificados | 0 |
 | Status geral | ✅ Aprovado |
