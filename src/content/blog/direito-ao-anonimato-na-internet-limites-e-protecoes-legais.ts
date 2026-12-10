@@ -11,7 +11,7 @@ export const readTime = '11 min';
 export const content = `
 # Anonimato, privacidade e identificação na internet: limites legais
 
-O anonimato na internet é uma ferramenta poderosa para exercer liberdade de expressão e proteger a privacidade, mas também pode ser usado para dissimular práticas ilegais. Este artigo explora os fundamentos constitucionais, o Marco Civil da Internet, a LGPD e as hipóteses legais que permitem a quebra do sigilo quando necessário. Você entenderá quais são seus direitos, quais são os limites e como se proteger em ambientes digitais.
+Usar a internet sem expor a própria identidade pode ajudar a proteger a privacidade, mas também pode ser usado para esconder práticas ilegais. Este artigo explora os fundamentos constitucionais, o Marco Civil da Internet, a LGPD e as hipóteses legais que permitem a quebra do sigilo quando necessário. Você entenderá quais são seus direitos, quais são os limites e como se proteger em ambientes digitais.
 
 > **Atenção: registre qualquer violação de privacidade imediatamente**
 >
@@ -23,15 +23,15 @@ Na internet, uma pessoa pode usar serviços sem tornar sua identidade pública, 
 
 Dados que possam identificar um usuário podem estar sujeitos a deveres de guarda e sigilo. A obtenção ou divulgação desses dados deve observar as regras aplicáveis ao tipo de informação, à autoridade ou pessoa que solicita e à finalidade, com respeito à privacidade e às garantias legais. Uma suspeita, por si só, não autoriza acesso indiscriminado a registros ou comunicações.
 
-Não se deve atribuir ao RE 574.706/DF uma decisão sobre identificação de usuários na internet: esse recurso trata de matéria tributária. Pedidos para obter registros de acesso ou identificar um usuário devem observar os requisitos do Marco Civil da Internet e a natureza dos dados solicitados.
+Não se deve atribuir ao RE 574.706/PR uma decisão sobre identificação de usuários na internet: esse recurso trata de matéria tributária. Pedidos para obter registros de acesso ou identificar um usuário devem observar os requisitos do Marco Civil da Internet e a natureza dos dados solicitados.
 
-## Fundamento constitucional do direito ao anonimato
+## Fundamento constitucional: a vedação ao anonimato e a proteção da privacidade
 
 O artigo 5º, IV, da Constituição protege a livre manifestação do pensamento e veda o anonimato. O inciso IX protege a expressão intelectual, artística, científica e de comunicação, independentemente de censura ou licença; o inciso X protege intimidade, vida privada, honra e imagem. O inciso XIV assegura o acesso à informação e resguarda o sigilo da fonte quando necessário ao exercício profissional.
 
 O sigilo da fonte não equivale a um direito geral de anonimato e não elimina a vedação constitucional ao anonimato na manifestação do pensamento. Sua aplicação depende de sua relação com o exercício profissional e deve ser avaliada no contexto concreto, inclusive quando a comunicação ocorre em ambiente digital.
 
-Além disso, o princípio da dignidade da pessoa humana (art. 1º, III) e o valor social do trabalho e da livre iniciativa (art. 1º, IV) também influenciam a interpretação do anonimato como instrumento de autonomia e desenvolvimento pessoal. Assim, a Constituição oferece uma base sólida para que o legislador edite normas que equilibrem a proteção do anonimato com a necessidade de responsabilização por atos ilegais, sempre respeitando o devido processo legal e a ampla defesa.
+Assim, a Constituição oferece uma base sólida para que o legislador edite normas que equilibrem a proteção da privacidade com a necessidade de responsabilização por atos ilegais, sempre respeitando o devido processo legal e a ampla defesa.
 
 ## Marco Civil da Internet e o dever de guarda de logs
 
@@ -55,7 +55,7 @@ O artigo 22 do Marco Civil permite que a parte interessada peça judicialmente o
 
 O Marco Civil também prevê situações em que autoridades com competência legal podem acessar determinados dados cadastrais sem ordem judicial, nos limites do artigo 10, § 3º, e da legislação aplicável. Essa regra não autoriza o acesso administrativo indiscriminado a registros de conexão, registros de acesso a aplicações ou conteúdo de comunicações.
 
-Outra hipótese relevante é a defesa de direitos de terceiros em ações de responsabilidade civil, por exemplo, quando há difamação, injúria ou divulgação de conteúdo protegido por direito autoral. Nesse caso, o artigo 186 do Código Civil estabelece o dever de indenizar por dano causado a terceiro, e o juiz pode determinar a divulgação da identidade do autor do conteúdo ofensivo para que a parte lesada possa exercer seu direito de indenização. Essa medida, porém, deve ser analisada com cautela, evitando que o simples desconforto ou crítica legítima justifique a exposição do autor.
+Outra hipótese relevante é a defesa de direitos de terceiros em ações de responsabilidade civil, por exemplo, quando há difamação, injúria ou divulgação de conteúdo protegido por direito autoral. Nesse caso, o artigo 186 do Código Civil estabelece o dever de indenizar por dano causado a terceiro. Para identificar o autor do conteúdo ofensivo, o caminho é o pedido ao juiz previsto no artigo 22 do Marco Civil, que exige indícios do ilícito, justificativa da utilidade dos registros e delimitação do período, e só com a ordem judicial os registros são fornecidos para que a parte lesada possa exercer seu direito de indenização. Essa medida, porém, deve ser analisada com cautela, evitando que o simples desconforto ou crítica legítima justifique a exposição do autor.
 
 Não há uma exceção geral que permita quebrar sigilo de registros ou comunicações sem observar o procedimento legal por haver urgência. Em situações urgentes, procure a autoridade competente e orientação jurídica para que sejam adotadas medidas compatíveis com a lei e com as garantias aplicáveis.
 
