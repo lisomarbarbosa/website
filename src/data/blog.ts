@@ -11,6 +11,17 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'anpd-multa-tiktok-153-milhoes-dados-criancas-adolescentes',
+    title: 'ANPD multa o TikTok em R$ 153,7 milhões: o que muda para você e para os seus filhos',
+    excerpt: 'A maior multa da história da LGPD foi para o TikTok: R$ 153,7 milhões por usar dados de crianças e adolescentes sem base legal. Entenda o que a ANPD decidiu e o que você pode fazer.',
+    date: '2026-12-10',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image:
+'https://images.pexels.com/photos/6255944/pexels-photo-6255944.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
+  },
+
+  {
     slug: 'alerta-de-golpe-do-whatsapp-o-que-muda-e-quando-chega-ao-brasil',
     title: 'Alerta de Golpe do WhatsApp: O Que Muda, Quando Chega ao Brasil e Como se Proteger',
     excerpt: 'O WhatsApp lançou um alerta que pausa conversas suspeitas de desconhecidos. O Brasil ainda não está na lista. Entenda o que o recurso faz, quando ele chega e o que você já pode ativar hoje.',
