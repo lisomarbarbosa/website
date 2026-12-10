@@ -39,13 +39,13 @@ Além da esfera criminal, o stalking virtual gera severas consequências na esfe
 
 A Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 - LGPD) e o Marco Civil da Internet (Lei nº 12.965/2014) também fornecem arcabouço normativo robusto para a tutela do lesado. O stalking virtual frequentemente envolve o tratamento inadequado e ilícito de dados pessoais, como a exposição pública não autorizada de telefone, endereço, fotos pessoais e histórico de localização (prática conhecida como doxxing). A violação aos princípios da finalidade, adequação e necessidade previstos na LGPD enseja a responsabilização dos infratores. Paralelamente, o Marco Civil da Internet estipula o dever de fornecimento de registros de acesso a aplicações (IPs e porta de origem) mediante ordem judicial para viabilizar a identificação do agressor anônimo.
 
-A jurisprudência dos Tribunais de Justiça do Brasil tem consolidado o entendimento de que a perseguição sistemática na internet viola direitos da personalidade inerentes à dignidade da pessoa humana, impondo indenizações compensatórias expressivas. Os magistrados têm considerado que a manutenção desautorizada de ofensas, a criação reiterada de perfis fakes para contornar bloqueios e a devassa da vida privada configuram abuso de direito manifesto. Além da reparação pecuniária, o Poder Judiciário costuma fixar obrigações de fazer e não fazer, impondo ao perseguidor a proibição imediata de realizar novas postagens ou de manter qualquer tipo de contato, sob pena de multas diárias severas (astreintes).
+A perseguição sistemática na internet viola direitos da personalidade inerentes à dignidade da pessoa humana, e os tribunais têm condenado os perseguidores a pagar indenização por danos morais nesses casos. O valor depende do caso concreto. Os magistrados têm considerado que a manutenção desautorizada de ofensas, a criação reiterada de perfis fakes para contornar bloqueios e a devassa da vida privada configuram abuso de direito manifesto. Além da reparação pecuniária, o Poder Judiciário costuma fixar obrigações de fazer e não fazer, impondo ao perseguidor a proibição imediata de realizar novas postagens ou de manter qualquer tipo de contato, sob pena de multas diárias severas (astreintes).
 
 ## Produção de provas digitais e a preservação da cadeia de custódia
 
 A eficácia da resposta jurídica ao stalking virtual depende diretamente da qualidade e da higidez das provas reunidas pela vítima. Uma das falhas mais comuns cometidas por pessoas perseguidas é a mera captura de tela (printscreen) simples salva sem qualquer validação técnica. Embora o printscreen sirva como indício inicial, ele pode ser facilmente impugnado pela defesa do agressor sob a alegação de adulteração, montagem ou falta de contexto, uma vez que imagens estáticas desacompanhadas do código-fonte ou de metadados não garantem a autenticidade e a integridade da prova em juízo.
 
-Para conferir validade jurídica plena às evidências digitais, recomenda-se a utilização da Ata Notarial, lavrada por um Tabelião de Notas em cartório, conforme autorizado pelo Artigo 384 do Código de Processo Civil. O tabelião acessa o conteúdo diretamente na fonte (celular, rede social, e-mail), atesta visualmente a existência do material e certifca em documento público a veracidade das informações, conferindo-lhes fé pública. Alternativamente, podem ser utilizadas plataformas tecnológicas especializadas em coleta de provas digitais que utilizam carimbo do tempo, hash criptográfico e preservação de metadados de acordo com as normas de auditoria e a norma ISO/IEC 27037, garantindo a imutabilidade do registro eletrônico.
+Para reforçar o valor probatório das evidências digitais, recomenda-se a utilização da Ata Notarial, lavrada por um Tabelião de Notas em cartório, conforme autorizado pelo Artigo 384 do Código de Processo Civil. O tabelião acessa o conteúdo diretamente na fonte (celular, rede social, e-mail), atesta visualmente a existência do material e certifica em documento público a veracidade das informações, conferindo-lhes fé pública. A ata notarial tem presunção relativa de veracidade, ou seja, admite prova em contrário. Alternativamente, podem ser utilizadas plataformas tecnológicas especializadas em coleta de provas digitais que utilizam carimbo do tempo, hash criptográfico e preservação de metadados de acordo com as normas de auditoria e a norma ISO/IEC 27037, garantindo a imutabilidade do registro eletrônico.
 
 É crucial preservar as URLs completas dos perfis ou postagens dos agressores, o número de telefone de origem, os cabeçalhos originais dos e-mails (headers) e os horários exatos das mensagens com a indicação do fuso horário. A preservação da cadeia de custódia da prova digital exige que o caminho percorrido pelo dado desde a sua captura até a sua juntada nos autos seja auditável e transparente. Com provas devidamente preservadas, torna-se plenamente viável ingressar com ação judicial para requerer a quebra do sigilo dos dados cadastrais e dos registros de conexão junto aos provedores de aplicação e de acesso à internet, revelando a identidade do stalker.
 
@@ -82,12 +82,6 @@ Diante dos primeiros sinais de perseguição reiterada na internet, a reação r
 ---
 
 *Este artigo tem caráter informativo e não substitui consulta jurídica personalizada. Para avaliar o seu caso concreto, busque orientação profissional adequada.*
-
----
-
-## Fale Conosco
-
-Se você precisa de orientação jurídica especializada em Direito Digital, entre em contato com o escritório Lisomar Barbosa Advocacia. Estamos prontos para analisar o seu caso e oferecer a melhor solução para a sua situação.
 `;
 
 export default {

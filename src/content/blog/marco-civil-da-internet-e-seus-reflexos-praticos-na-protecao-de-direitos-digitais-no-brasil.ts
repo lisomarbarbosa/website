@@ -35,7 +35,7 @@ Quando concedida conforme a lei, a disponibilização de registros pode auxiliar
 
 ## Responsabilidade civil das redes sociais por conteúdos de terceiros
 
-**Atualização jurídica.** A tese final do STF reconheceu a inconstitucionalidade parcial do art. 19 do Marco Civil e estabeleceu regimes distintos conforme o conteúdo e o serviço. Portanto, não é correto afirmar que toda responsabilização por conteúdo de terceiros dependa de ordem judicial prévia. Para crimes ou atos ilícitos contra a honra, mantém-se a aplicação do art. 19, sem impedir pedidos de remoção por notificação extrajudicial. Para outros crimes ou atos ilícitos, a tese prevê responsabilização solidária nos termos do art. 21, ressalvada a dúvida razoável após diligência qualificada. A responsabilização por circulação massiva dos crimes graves previstos em rol taxativo depende de falha sistêmica; anúncios pagos e disseminação artificial de conteúdo ilícito estão sujeitos a presunção relativa de culpa. Não há responsabilidade objetiva automática, e a conclusão depende das circunstâncias.
+**Atualização jurídica.** A tese final do STF reconheceu a inconstitucionalidade parcial do art. 19 do Marco Civil e estabeleceu regimes distintos conforme o conteúdo e o serviço. Portanto, não é correto afirmar que toda responsabilização por conteúdo de terceiros dependa de ordem judicial prévia. Para crimes ou atos ilícitos contra a honra, mantém-se a aplicação do art. 19, sem impedir pedidos de remoção por notificação extrajudicial. Para outros crimes ou atos ilícitos, a tese prevê responsabilização em regra solidária, com base no sistema de notificação extrajudicial, ressalvada a dúvida razoável após diligência qualificada. O art. 21 do Marco Civil, por sua vez, prevê responsabilidade subsidiária do provedor, e só para a divulgação não autorizada de imagens, vídeos ou materiais com cenas de nudez ou atos sexuais de caráter privado, após notificação. A responsabilização por circulação massiva dos crimes graves previstos em rol taxativo depende de falha sistêmica; anúncios pagos e disseminação artificial de conteúdo ilícito estão sujeitos a presunção relativa de culpa. Não há responsabilidade objetiva automática, e a conclusão depende das circunstâncias.
 
 Essa escolha legislativa buscou assegurar a liberdade de expressão e impedir a censura prévia por parte das plataformas privadas. No entanto, existe uma exceção crucial estabelecida no artigo 21 da mesma lei: nos casos de divulgação não autorizada de imagens, vídeos ou outros materiais contendo cenas de nudez ou de atos sexuais de caráter privado (conhecida como pornografia de revanche), a responsabilidade da plataforma passa a ser subsidiária a partir do momento em que for notificada extrajudicialmente pela vítima ou seu representante legal e não remover o conteúdo de forma rápida.
 
@@ -49,11 +49,11 @@ Em casos práticos de vazamento de dados pessoais ou acessos não autorizados a 
 
 ## Medidas práticas diante de violações no ambiente digital
 
-Diante de uma situação de violação de direitos na internet, seja por difamação, uso indevido da imagem, vazamento de informações ou fraude, a agilidade no agir é determinante para o êxito da tutela jurídica. O primeiro passo fundamental consiste na preservação adequada das provas digitais. Simples capturas de tela (prints) podem ter seu valor probatório questionado no processo; por isso, recomenda-se a realização de atas notariais em cartório de notas ou a utilização de plataformas de preservação digital registradas em blockchain.
+Diante de uma situação de violação de direitos na internet, seja por difamação, uso indevido da imagem, vazamento de informações ou fraude, a agilidade no agir é determinante para o êxito da tutela jurídica. O primeiro passo fundamental consiste na preservação adequada das provas digitais. Simples capturas de tela (prints) podem ter seu valor probatório questionado no processo; por isso, recomenda-se a realização de atas notariais em cartório de notas ou a utilização de plataformas de preservação digital com hash e carimbo de tempo, que o juiz avalia como qualquer outro meio de prova. Não há lei que dê validade automática a registros em blockchain.
 
-Em seguida, a vítima deve utilizar os canais próprios de denúncia fornecidos pelas próprias plataformas digitais, formalizando também notificações extrajudiciais quando cabíveis, como nas hipóteses de violação da intimidade previstas no artigo 21 do Marco Civil. Paralelamente, nos casos que envolvam a prática de ilícitos penais, é indispensável registrar um Boletim de Ocorrência junto à Polícia Civil, preferencialmente perante uma delegacia especializada em crimes cibernéticos, para que as investigações criminais sejam instauradas de maneira célere.
+Em seguida, a vítima deve utilizar os canais próprios de denúncia fornecidos pelas próprias plataformas digitais, formalizando também notificações extrajudiciais quando cabíveis, como nas hipóteses de violação da intimidade previstas no artigo 21 do Marco Civil. Paralelamente, nos casos que envolvam a prática de ilícitos penais, é indispensável registrar um Boletim de Ocorrência junto à Polícia Civil, se houver uma delegacia especializada em crimes cibernéticos no seu estado, pois nem todos os estados têm uma, para que as investigações criminais sejam instauradas de maneira célere.
 
-Se as providências administrativas não solucionarem o problema ou se for necessária a identificação de autores anônimos por meio do fornecimento dos registros de IP, o caminho adequado é o ajuizamento de uma ação judicial com pedido de tutela de urgência (liminar). O Poder Judiciário poderá determinar a remoção do conteúdo sob pena de multa diária, a preservação dos dados sob pena de desobediência e a condenação dos responsáveis ao pagamento de indenização por danos morais e materiais causados.
+Se as providências administrativas não solucionarem o problema ou se for necessária a identificação de autores anônimos por meio do fornecimento dos registros de IP, o caminho adequado é o ajuizamento de uma ação judicial com pedido de tutela de urgência (liminar). O Poder Judiciário poderá determinar a remoção do conteúdo sob pena de multa diária, a preservação dos dados, por ordem judicial, e a condenação dos responsáveis ao pagamento de indenização por danos morais e materiais causados. Desobedecer a uma ordem judicial é crime, previsto no art. 330 do Código Penal.
 
 ## O que fazer quando o problema acontece
 
@@ -80,12 +80,6 @@ O Marco Civil da Internet representa uma conquista legislativa fundamental para 
 ---
 
 *Este artigo tem caráter informativo e não substitui consulta jurídica personalizada. Para avaliar o seu caso concreto, busque orientação profissional adequada.*
-
----
-
-## Fale Conosco
-
-Se você precisa de orientação jurídica especializada em Direito Digital, entre em contato com o escritório Lisomar Barbosa Advocacia. Estamos prontos para analisar o seu caso e oferecer a melhor solução para a sua situação.
 `;
 
 export default {
