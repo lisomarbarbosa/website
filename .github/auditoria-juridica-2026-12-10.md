@@ -6,16 +6,15 @@
 
 ---
 
-## 📄 alerta-de-golpe-do-whatsapp-o-que-muda-e-quando-chega-ao-brasil.ts
+## 📄 anpd-multa-tiktok-153-milhoes-dados-criancas-adolescentes.ts
 
-**Caminho:** `src/content/blog/alerta-de-golpe-do-whatsapp-o-que-muda-e-quando-chega-ao-brasil.ts`
+**Caminho:** `src/content/blog/anpd-multa-tiktok-153-milhoes-dados-criancas-adolescentes.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Decreto-Lei nº 2.848/1940 (CP) | ✅ Vigente | — |
 
-**Leis detectadas:** 2 | **Problemas:** 0
+**Leis detectadas:** 1 | **Problemas:** 0
 
 ---
 
@@ -24,6 +23,6 @@
 | Métrica | Valor |
 |---|---|
 | Arquivos auditados | 1 |
-| Referências legislativas encontradas | 2 |
+| Referências legislativas encontradas | 1 |
 | Problemas identificados | 0 |
 | Status geral | ✅ Aprovado |
