@@ -6,102 +6,48 @@
 
 ---
 
-## 📄 crimes-digitais-e-os-limites-da-responsabilizacao-penal.ts
+## 📄 contratos-digitais-validade-juridica-assinaturas-direitos.ts
 
-**Caminho:** `src/content/blog/crimes-digitais-e-os-limites-da-responsabilizacao-penal.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-| Lei nº 12.737/2012 (Lei Carolina Dieckmann) | ✅ Vigente | — |
-
-**Leis detectadas:** 3 | **Problemas:** 0
-
----
-
-## 📄 cyberbullying-e-consequencias-juridicas-no-brasil-direitos-e-responsabilidades.ts
-
-**Caminho:** `src/content/blog/cyberbullying-e-consequencias-juridicas-no-brasil-direitos-e-responsabilidades.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-
-**Leis detectadas:** 1 | **Problemas:** 0
-
----
-
-## 📄 estelionato-eletronico-e-direito-penal-direitos-penas-e-como-agir-em-casos-de-fraudes-virtuais.ts
-
-**Caminho:** `src/content/blog/estelionato-eletronico-e-direito-penal-direitos-penas-e-como-agir-em-casos-de-fraudes-virtuais.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-
-**Leis detectadas:** 1 | **Problemas:** 0
-
----
-
-## 📄 fraudes-bancarias-digitais-e-responsabilidade-civil-direitos-do-consumidor.ts
-
-**Caminho:** `src/content/blog/fraudes-bancarias-digitais-e-responsabilidade-civil-direitos-do-consumidor.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-
-**Leis detectadas:** 1 | **Problemas:** 0
-
----
-
-## 📄 fraudes-eletronicas-e-suas-consequencias-no-direito-penal-brasileiro.ts
-
-**Caminho:** `src/content/blog/fraudes-eletronicas-e-suas-consequencias-no-direito-penal-brasileiro.ts`
-
-| Lei / Norma | Status | Observação |
-|---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-| Lei nº 12.737/2012 (Lei Carolina Dieckmann) | ✅ Vigente | — |
-
-**Leis detectadas:** 3 | **Problemas:** 0
-
----
-
-## 📄 inteligencia-artificial-e-responsabilidade-civil-quem-paga-paga-pelo-dano.ts
-
-**Caminho:** `src/content/blog/inteligencia-artificial-e-responsabilidade-civil-quem-paga-paga-pelo-dano.ts`
+**Caminho:** `src/content/blog/contratos-digitais-validade-juridica-assinaturas-direitos.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
 | Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
+| Decreto nº 7.962/2013 (E-commerce) | ✅ Vigente | — |
 | Lei nº 10.406/2002 (Código Civil) | ✅ Vigente | — |
 
 **Leis detectadas:** 4 | **Problemas:** 0
 
 ---
 
-## 📄 invasao-de-dispositivo-informatico-consequencias-juridicas-e-como-se-proteger.ts
+## 📄 criptomoedas-e-regulamentacao-juridica-no-brasil-guia-completo.ts
 
-**Caminho:** `src/content/blog/invasao-de-dispositivo-informatico-consequencias-juridicas-e-como-se-proteger.ts`
+**Caminho:** `src/content/blog/criptomoedas-e-regulamentacao-juridica-no-brasil-guia-completo.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
-| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
-| Lei nº 12.737/2012 (Lei Carolina Dieckmann) | ✅ Vigente | — |
+| — | — | Nenhuma referência legislativa detectada neste arquivo |
 
-**Leis detectadas:** 3 | **Problemas:** 0
+**Leis detectadas:** 0 | **Problemas:** 0
 
 ---
 
-## 📄 marco-civil-da-internet-e-seus-reflexos-praticos-na-protecao-de-direitos-digitais-no-brasil.ts
+## 📄 difamacao-nas-redes-sociais-e-responsabilidade-juridica.ts
 
-**Caminho:** `src/content/blog/marco-civil-da-internet-e-seus-reflexos-praticos-na-protecao-de-direitos-digitais-no-brasil.ts`
+**Caminho:** `src/content/blog/difamacao-nas-redes-sociais-e-responsabilidade-juridica.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| — | — | Nenhuma referência legislativa detectada neste arquivo |
+
+**Leis detectadas:** 0 | **Problemas:** 0
+
+---
+
+## 📄 direito-anonimato-internet-limites.ts
+
+**Caminho:** `src/content/blog/direito-anonimato-internet-limites.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
@@ -112,30 +58,55 @@
 
 ---
 
-## 📄 responsabilidade-dos-provedores-de-internet-no-brasil-guia-juridico.ts
+## 📄 direito-digital-e-responsabilidade-civil-nas-relacoes-online-guia-pratico.ts
 
-**Caminho:** `src/content/blog/responsabilidade-dos-provedores-de-internet-no-brasil-guia-juridico.ts`
+**Caminho:** `src/content/blog/direito-digital-e-responsabilidade-civil-nas-relacoes-online-guia-pratico.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
+| Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
+
+**Leis detectadas:** 2 | **Problemas:** 0
+
+---
+
+## 📄 direito-do-consumidor-compras-online.ts
+
+**Caminho:** `src/content/blog/direito-do-consumidor-compras-online.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
 | Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
 | Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
 | Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
+| Decreto nº 7.962/2013 (E-commerce) | ✅ Vigente | — |
 
-**Leis detectadas:** 3 | **Problemas:** 0
+**Leis detectadas:** 4 | **Problemas:** 0
 
 ---
 
-## 📄 stalking-virtual-consequencias-juridicas-e-como-se-proteger-da-perseguicao-online.ts
+## 📄 golpes-digitais-e-responsabilidade-juridica-das-plataformas-guia-de-direitos.ts
 
-**Caminho:** `src/content/blog/stalking-virtual-consequencias-juridicas-e-como-se-proteger-da-perseguicao-online.ts`
+**Caminho:** `src/content/blog/golpes-digitais-e-responsabilidade-juridica-das-plataformas-guia-de-direitos.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
-| Lei nº 13.709/2018 (LGPD) | ✅ Vigente | — |
 | Lei nº 12.965/2014 (Marco Civil) | ✅ Vigente | — |
 
-**Leis detectadas:** 2 | **Problemas:** 0
+**Leis detectadas:** 1 | **Problemas:** 0
+
+---
+
+## 📄 ofensas-redes-sociais-consequencias-juridicas.ts
+
+**Caminho:** `src/content/blog/ofensas-redes-sociais-consequencias-juridicas.ts`
+
+| Lei / Norma | Status | Observação |
+|---|---|---|
+| — | — | Nenhuma referência legislativa detectada neste arquivo |
+
+**Leis detectadas:** 0 | **Problemas:** 0
 
 ---
 
@@ -143,7 +114,7 @@
 
 | Métrica | Valor |
 |---|---|
-| Arquivos auditados | 10 |
-| Referências legislativas encontradas | 23 |
+| Arquivos auditados | 8 |
+| Referências legislativas encontradas | 13 |
 | Problemas identificados | 0 |
 | Status geral | ✅ Aprovado |
