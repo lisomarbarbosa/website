@@ -13,15 +13,15 @@ export const content = `
 
 A transformação digital alterou profundamente a forma como nos comunicamos, consumimos e compartilhamos informações no ambiente virtual. Nesse cenário de hiperconexão, a Lei Geral de Proteção de Dados Pessoais (LGPD) surge como um divisor de águas na tutela da privacidade e intimidade. Este artigo analisa os impactos da legislação nas relações digitais cotidianas e explica como exercer seus direitos fundamentais na era da informação.
 
-> **Atenção: Vazamento de dados gera dever de indenizar**
+> **Atenção: Vazamento de dados pode gerar direito à indenização**
 >
-> Se os seus dados pessoais foram expostos indevidamente por uma empresa ou serviço digital, você tem direito a explicações imediatas e, dependendo do dano sofrido, à reparação material e moral nos termos da LGPD e do Código de Defesa do Consumidor.
+> Se os seus dados pessoais foram expostos indevidamente por uma empresa ou serviço digital, você tem direito a explicações e, quando houver dano comprovado, à reparação material e moral nos termos da LGPD e do Código de Defesa do Consumidor. A empresa deve comunicar o incidente à ANPD e aos titulares no prazo de 3 dias úteis, conforme a Resolução CD/ANPD 15/2024.
 
 ## O Surgimento da LGPD e a Nova Era da Privacidade Digital
 
 A promulgação da Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), popularmente conhecida como LGPD, marcou um momento histórico para o ordenamento jurídico brasileiro, consolidando o direito à privacidade e à autodeterminação informativa no ambiente cibernético. Com a inclusão da proteção de dados pessoais no rol dos direitos e garantias fundamentais da Constituição Federal de 1988, por meio do Artigo 5º, inciso LXXIX, o cidadão passou a contar com um escudo normativo robusto contra os abusos no tratamento de suas informações. Nas relações digitais contemporâneas, onde cada clique, compra ou cadastro gera uma pegada digital valiosa, a LGPD estabelece regras claras e rígidas sobre como empresas e instituições públicas devem coletar, armazenar, processar e compartilhar esses dados pessoais.
 
-Para compreender o alcance da legislação nas interações virtuais, é indispensável examinar os princípios orientadores insculpidos no Artigo 6º da LGPD, entre os quais se destacam a finalidade, a adequação, a necessidade e a transparência. Isso significa que as plataformas online não podem coletar informações excessivas sob o pretexto genérico de prestar um serviço, devendo limitar o tratamento ao mínimo necessário para a execução do contrato. Além disso, o princípio da transparência exige que os termos de uso e as políticas de privacidade sejam redigidos em linguagem clara, simples e acessível, eliminando cláusulas obscuras que ocultam o real destino e compartilhamento dos dados dos usuários nas redes.
+Para compreender o alcance da legislação nas interações virtuais, é indispensável examinar os princípios orientadores insculpidos no Artigo 6º da LGPD, entre os quais se destacam a finalidade, a adequação, a necessidade e a transparência. Isso significa que as plataformas online não podem coletar informações excessivas sob o pretexto genérico de prestar um serviço, devendo limitar o tratamento ao mínimo necessário para a realização de suas finalidades. Além disso, o princípio da transparência exige que os termos de uso e as políticas de privacidade sejam redigidos em linguagem clara, simples e acessível, eliminando cláusulas obscuras que ocultam o real destino e compartilhamento dos dados dos usuários nas redes.
 
 ## Direitos Fundamentais do Titular de Dados no Ambiente Virtual
 
@@ -33,7 +33,7 @@ Outro pilar essencial na navegação digital é a gestão do consentimento, uma 
 
 Nas relações de consumo cibernéticas, o vazamento de dados pessoais ou o tratamento ilícito de informações sensíveis gera responsabilidade civil para os agentes de tratamento, conforme preconizam os Artigos 42 a 45 da LGPD. Em perfeita harmonia com o Artigo 14 do Código de Defesa do Consumidor, a responsabilidade do fornecedor de produtos ou serviços digitais em casos de falhas de segurança é, em regra, objetiva, não dependendo da comprovação de culpa para a obrigação de reparar o dano causado. Quando uma empresa digital sofre um incidente de segurança que expõe dados bancários, senhas ou documentos de seus clientes, presume-se a falha na prestação do serviço por inobservância do dever de segurança e sigilo.
 
-A jurisprudência dos Tribunais Brasileiros e do Superior Tribunal de Justiça (STJ) tem se consolidado no sentido de reconhecer o direito à indenização por danos morais quando o vazamento atinge dados sensíveis ou acarreta fraudes operacionais e perturbações graves ao consumidor. Embora a mera exposição acidental de dados cadastrais simples por si só nem sempre resulte em dano moral presumido, a exposição que expõe o indivíduo a golpes, phishing ou estigmatização gera o dever inafastável de reparar os prejuízos patrimoniais e extrapatrimoniais. O dever de mitigar o dano obriga a empresa a notificar imediatamente a ANPD e o titular afetado, sob pena de agravamento da sanção.
+A jurisprudência dos Tribunais Brasileiros e do Superior Tribunal de Justiça (STJ) tem se consolidado no sentido de reconhecer o direito à indenização por danos morais quando o vazamento atinge dados sensíveis ou acarreta fraudes operacionais e perturbações graves ao consumidor. Embora a mera exposição acidental de dados cadastrais simples por si só nem sempre resulte em dano moral presumido, a exposição que expõe o indivíduo a golpes, phishing ou estigmatização gera o dever de reparar os prejuízos patrimoniais e extrapatrimoniais, desde que o dano e o nexo causal sejam comprovados, conforme o art. 42 da LGPD. O dever de mitigar o dano obriga a empresa a notificar a ANPD e o titular afetado no prazo de 3 dias úteis, contados do conhecimento de que o incidente afetou dados pessoais, conforme a Resolução CD/ANPD 15/2024, sob pena de agravamento da sanção.
 
 ## O Papel da ANPD e Sanções para o Descumprimento da Lei
 
@@ -72,12 +72,6 @@ Para as empresas, a conformidade com a LGPD deixou de ser uma faculdade burocrá
 ---
 
 *Este artigo tem caráter informativo e não substitui consulta jurídica personalizada. Para avaliar o seu caso concreto, busque orientação profissional adequada.*
-
----
-
-## Fale Conosco
-
-Se você precisa de orientação jurídica especializada em Direito Digital, entre em contato com o escritório Lisomar Barbosa Advocacia. Estamos prontos para analisar o seu caso e oferecer a melhor solução para a sua situação.
 `;
 
 export default {
