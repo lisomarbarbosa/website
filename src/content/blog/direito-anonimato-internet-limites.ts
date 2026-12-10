@@ -15,9 +15,9 @@ O Marco Civil da Internet (Lei nº 12.965/2014) traduziu esse equilíbrio em reg
 
 ## O que é anonimato, pseudonimato e identificação relativa
 
-No dia a dia, as pessoas confundem três conceitos distintos. **Anonimato absoluto** é quando ninguém — nem a plataforma, nem o provedor de internet, nem o Estado — consegue saber quem você é. Na prática, isso quase não existe no Brasil para o usuário comum, porque o acesso à internet exige um contrato com provedor (CPF, endereço, pagamento). **Pseudonimato** é o uso de um apelido, um *username* ou um avatar que não revela o nome civil, mas que está atrelado a um cadastro (e-mail, telefone) e a um endereço IP conhecido pela plataforma. **Identificação relativa** é o estado normal: você tem uma identidade civil, mas exerce seu direito de não a expor publicamente, revelando-a apenas se uma autoridade judicial determinar, diante de indícios de ilicitude.
+No dia a dia, as pessoas confundem três conceitos distintos. **Anonimato absoluto** é quando ninguém, nem a plataforma, nem o provedor de internet, nem o Estado, consegue saber quem você é. Na prática, isso quase não existe no Brasil para o usuário comum, porque o acesso à internet exige um contrato com provedor (CPF, endereço, pagamento). **Pseudonimato** é o uso de um apelido, um *username* ou um avatar que não revela o nome civil, mas que está atrelado a um cadastro (e-mail, telefone) e a um endereço IP conhecido pela plataforma. **Identificação relativa** é o estado normal: você tem uma identidade civil, mas exerce seu direito de não a expor publicamente, revelando-a apenas se uma autoridade judicial determinar, diante de indícios de ilicitude.
 
-A jurisprudência brasileira tem caminhado no sentido de reconhecer que o pseudônimo é uma extensão da personalidade. O Código Civil, em seu artigo 12, protege o nome, a imagem e também o pseudônimo quando este se torna conhecido socialmente. Isso significa que, se alguém cria um perfil falso usando *seu* pseudônimo consolidado — seu nome artístico, seu *handle* profissional —, isso também viola sua identidade e pode gerar dever de indenizar.
+A jurisprudência brasileira tem caminhado no sentido de reconhecer que o pseudônimo é uma extensão da personalidade. O Código Civil, em seu artigo 19, protege o pseudônimo adotado para atividades lícitas, com a mesma proteção que se dá ao nome. Isso significa que, se alguém cria um perfil falso usando *seu* pseudônimo, seu nome artístico ou seu *handle* profissional, isso também viola sua identidade e pode gerar dever de indenizar.
 
 ## Quando o anonimato vira arma: os limites da tolerância
 
@@ -33,9 +33,9 @@ Nesses casos, o direito da vítima à reparação e à cessação da conduta pre
 
 ## O passo a passo prático para a vítima
 
-Se você está sofrendo um ataque anônimo, a primeira atitude deve ser **preservar a prova com valor jurídico**. *Prints* de tela feitos pelo próprio interessado têm valor probante reduzido, pois podem ser contestados. O ideal é registrar a ocorrência em **ata notarial** — um documento público lavrado por um tabelião de notas que atesta o conteúdo da página, a data, a hora, a URL, o código-fonte e os metadados visíveis. A ata notarial tem presunção de veracidade (fé pública) e costuma ser aceita pelos juízes como base para deferir a quebra de sigilo.
+Se você está sofrendo um ataque anônimo, a primeira atitude deve ser **preservar a prova com valor jurídico**. *Prints* de tela feitos pelo próprio interessado têm valor probante reduzido, pois podem ser contestados, conforme o entendimento dos tribunais sobre o tema. O ideal é registrar a ocorrência em **ata notarial**, um documento público lavrado por um tabelião de notas que atesta o conteúdo da página, a data, a hora, a URL, o código-fonte e os metadados visíveis. A ata notarial tem presunção de veracidade (fé pública) e costuma ser aceita pelos juízes como base para deferir a quebra de sigilo.
 
-Em paralelo, faça o **registro de boletim de ocorrência** (pode ser eletrônico na maioria dos estados). O BO formaliza a notícia-crime e permite que a autoridade policial, se entender cabível, requisite a quebra de sigilo no inquérito policial.
+Em paralelo, faça o **registro de boletim de ocorrência** (pode ser eletrônico, conforme o estado). O BO formaliza a notícia-crime e permite que a autoridade policial, se entender cabível, requisite a quebra de sigilo no inquérito policial.
 
 Com a ata notarial e o BO em mãos, procura-se um advogado para ingressar com a medida judicial cabível. Pode ser uma **ação de obrigação de fazer com pedido de tutela de urgência** (para derrubar o conteúdo ofensivo e determinar a preservação dos logs pelo provedor) cumulada com **indenização por danos morais e materiais**. Ou, se houver indícios de crime, uma **queixa-crime** ou representação criminal.
 
@@ -43,11 +43,11 @@ Com a ata notarial e o BO em mãos, procura-se um advogado para ingressar com a 
 
 **Atualização jurídica.** A tese final do STF reconheceu a inconstitucionalidade parcial do art. 19 do Marco Civil e estabeleceu regimes distintos conforme o conteúdo e o serviço. Portanto, não é correto afirmar que toda responsabilização por conteúdo de terceiros dependa de ordem judicial prévia. Para crimes ou atos ilícitos contra a honra, mantém-se a aplicação do art. 19, sem impedir pedidos de remoção por notificação extrajudicial. Para outros crimes ou atos ilícitos, a tese prevê responsabilização solidária nos termos do art. 21, ressalvada a dúvida razoável após diligência qualificada. A responsabilização por circulação massiva dos crimes graves previstos em rol taxativo depende de falha sistêmica; anúncios pagos e disseminação artificial de conteúdo ilícito estão sujeitos a presunção relativa de culpa. Não há responsabilidade objetiva automática, e a conclusão depende das circunstâncias.
 
-Exceção importante: a lei prevê que, no caso de **conteúdo que exponha nudez, sexo ou pornografia não consentida** (*revenge porn*), a plataforma deve remover o material **mediante notificação extrajudicial da vítima ou seu representante legal**, sem necessidade de ordem judicial prévia, sob pena de responder solidariamente pelos danos.
+Exceção importante: a lei prevê que, no caso de **conteúdo que exponha nudez, sexo ou pornografia não consentida** (*revenge porn*), a plataforma deve remover o material **mediante notificação extrajudicial da vítima ou seu representante legal**, sem necessidade de ordem judicial prévia, sob pena de responder subsidiariamente pelos danos, conforme o art. 21 do Marco Civil.
 
 ## A LGPD e o controle dos seus dados de identificação
 
-A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) adiciona outra camada de proteção. Seus dados de identificação — nome, CPF, endereço, IP, geolocalização, identificadores de dispositivo — são **dados pessoais**. O tratamento desses dados por provedores e plataformas precisa de **base legal**.
+A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) adiciona outra camada de proteção. Seus dados de identificação, como nome, CPF, endereço, IP, geolocalização e identificadores de dispositivo, são **dados pessoais**. O tratamento desses dados por provedores e plataformas precisa de **base legal**.
 
 Quando um juiz determina a quebra de sigilo, a base legal é o "cumprimento de obrigação legal ou regulatória" e o "exercício regular de direitos em processo judicial" (artigo 7º, II e VI, da LGPD). Mas isso não dá carta branca: a entrega dos dados deve ser **restrita ao necessário** (princípio da minimização), **segura** e **confidencial**.
 
@@ -62,7 +62,7 @@ Quando um juiz determina a quebra de sigilo, a base legal é o "cumprimento de o
 
 ## Conclusão: a rede não é terra sem lei
 
-O anonimato na internet não é um direito absoluto, nem um cheque em branco para a impunidade. A arquitetura jurídica brasileira — Constituição, Marco Civil, Código Civil, Código Penal, LGPD — foi desenhada para garantir que **quem usa a rede com responsabilidade tenha sua privacidade respeitada**, enquanto **quem a usa para ferir direitos alheios possa ser identificado e responsabilizado**, sempre com o crivo do Poder Judiciário.
+O anonimato na internet não é um direito absoluto, nem um cheque em branco para a impunidade. A arquitetura jurídica brasileira, formada pela Constituição, pelo Marco Civil, pelo Código Civil, pelo Código Penal e pela LGPD, foi desenhada para garantir que **quem usa a rede com responsabilidade tenha sua privacidade respeitada**, enquanto **quem a usa para ferir direitos alheios possa ser identificado e responsabilizado**, sempre com o crivo do Poder Judiciário.
 
 Se você está do lado de quem sofre o ataque, saiba que o caminho existe, é juridicamente sólido e tem funcionado diariamente nos tribunais do país. A tecnologia deixa rastros; o direito sabe como segui-los sem violar a intimidade de inocentes.
 

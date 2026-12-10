@@ -25,7 +25,7 @@ A Lei 14.478/2022 representou avanço significativo na regulação do setor. Seu
 - **Prevenção à lavagem de dinheiro**, com obrigações de identificação dos clientes, monitoramento de transações e comunicação de operações suspeitas ao COAF;
 - **Proteção ao consumidor**, com vedação a práticas abusivas e exigência de transparência nas informações prestadas aos usuários.
 
-A regulamentação detalhada foi delegada ao Banco Central, que publicou as resoluções definindo os requisitos para autorização e funcionamento das exchanges. Empresas que operam sem autorização ficam sujeitas a sanções administrativas e penais.
+A regulamentação detalhada foi delegada ao Banco Central, que publicou as resoluções definindo os requisitos para autorização e funcionamento das exchanges. Empresas que operam sem autorização ficam sujeitas a sanções administrativas. Não há um tipo penal específico para operar sem autorização do Banco Central; a responsabilidade penal depende do enquadramento da conduta em outro crime, como o estelionato ou a fraude com ativos virtuais do art. 171-A do Código Penal.
 
 ## Obrigações das exchanges
 
@@ -39,13 +39,13 @@ As exchanges autorizadas a funcionar no Brasil devem cumprir um conjunto de obri
 - Comunicar previamente qualquer alteração relevante nos termos de uso.
 
 **Perante o regulador:**
-- Manter cadastro atualizado dos clientes (KYC — *Know Your Customer*);
+- Manter cadastro atualizado dos clientes (KYC, Know Your Customer);
 - Registrar e monitorar transações acima dos valores definidos pelo Banco Central;
 - Comunicar operações suspeitas ao Conselho de Controle de Atividades Financeiras (COAF);
 - Manter capital mínimo compatível com o volume de negócios;
 - Submeter-se a auditorias e inspeções periódicas.
 
-O descumprimento dessas obrigações pode gerar responsabilidade civil perante os clientes prejudicados, além de sanções administrativas e criminais para os administradores da empresa.
+Essa lista mistura obrigações da lei, das resoluções do Banco Central e de boas práticas, sem que cada item tenha a mesma origem normativa. O descumprimento dessas obrigações pode gerar responsabilidade civil perante os clientes prejudicados, além de sanções administrativas e criminais para os administradores da empresa.
 
 ## Proteção ao consumidor no mercado de criptoativos
 
@@ -56,7 +56,7 @@ A relação entre o investidor pessoa física e a exchange é uma relação de c
 - Responsabilidade objetiva da exchange por danos causados por falhas na prestação do serviço;
 - Direito de arrependimento nas contratações feitas fora do estabelecimento comercial.
 
-A **omissão de informações relevantes sobre os riscos de volatilidade** dos criptoativos já foi objeto de condenação judicial. Exchanges que não alertam adequadamente os usuários sobre a possibilidade de perda total do investimento podem ser responsabilizadas pelos danos sofridos.
+Exchanges que não alertam adequadamente os usuários sobre a possibilidade de perda total do investimento podem ser responsabilizadas pelos danos sofridos.
 
 Da mesma forma, falhas de segurança que resultem no furto de criptoativos dos clientes configuram defeito na prestação do serviço, gerando dever de indenização pela exchange, independentemente de culpa.
 
@@ -65,7 +65,7 @@ Da mesma forma, falhas de segurança que resultem no furto de criptoativos dos c
 A Receita Federal do Brasil trata os criptoativos como bens sujeitos ao regime de ganho de capital, e não como moeda. As regras principais são:
 
 **Declaração de bens:**
-Quem possui criptoativos em valor superior a R$ 5.000,00 deve declará-los na ficha de bens e direitos da declaração anual do Imposto de Renda, informando a quantidade e o custo de aquisição.
+Quem possui criptoativos em valor superior a R$ 5.000,00 por espécie deve declará-los na ficha de bens e direitos da declaração anual do Imposto de Renda, informando a quantidade e o custo de aquisição. O limite vale por espécie de criptoativo, e não pelo total da carteira. A regra, que antes estava na IN RFB 1.888/2019, passou a ser tratada pela DeCripto, da IN RFB 2.291/2025, que substituiu a norma anterior a partir de 01 de julho de 2026.
 
 **Imposto sobre ganho de capital:**
 - Vendas mensais de até R$ 35.000,00: isentas de imposto;
@@ -74,10 +74,14 @@ Quem possui criptoativos em valor superior a R$ 5.000,00 deve declará-los na fi
 - Vendas entre R$ 10.000.000,01 e R$ 30.000.000,00: alíquota de 20%;
 - Vendas acima de R$ 30.000.000,00: alíquota de 22,5%.
 
+A Medida Provisória 1.303/2025, que acabaria com a isenção de R$ 35 mil e unificaria a alíquota em 17,5%, perdeu a validade em outubro de 2025 e nunca entrou em vigor para os criptoativos. Por isso, a tabela progressiva com a isenção continua valendo em 2026.
+
 O imposto deve ser pago até o último dia útil do mês seguinte ao da operação, por meio de DARF.
 
 **Declaração de ativos no exterior:**
-Criptoativos mantidos em exchanges estrangeiras ou em carteiras próprias com saldo superior a R$ 6.000,00 devem ser informados na declaração de capitais brasileiros no exterior (CBE), quando ultrapassarem o limite estabelecido pelo Banco Central.
+Criptoativos mantidos em exchanges estrangeiras ou em carteiras próprias devem ser informados na declaração de capitais brasileiros no exterior (CBE), quando ultrapassarem o limite estabelecido pelo Banco Central. A declaração anual é obrigatória quando os capitais brasileiros no exterior totalizam valor igual ou superior a US$ 1 milhão, ou o equivalente em outras moedas, em 31 de dezembro. A declaração trimestral é obrigatória quando o total alcança US$ 100 milhões.
+
+Os ganhos com criptoativos no exterior seguem a Lei 14.754/2023: são tratados como aplicações financeiras no exterior, tributadas a 15% ao ano, sem a isenção de R$ 35 mil por mês, que vale só para as operações no Brasil.
 
 A omissão ou erro na declaração pode resultar em multa, lançamento de ofício e, em casos de omissão dolosa, configurar crime contra a ordem tributária.
 
@@ -92,7 +96,7 @@ As exchanges são consideradas **pessoas obrigadas** pela Lei 9.613/1998 (Lei de
 - Comunicar ao COAF operações suspeitas ou que ultrapassem os limites estabelecidos;
 - Abster-se de informar ao cliente sobre comunicações feitas ao COAF.
 
-O cliente que utiliza criptoativos para dissimular a origem ilícita de valores comete o crime previsto no artigo 1º da Lei 9.613/1998, com pena de reclusão de 3 a 10 anos e multa. A utilização de criptoativos não impede a identificação das transações pelas autoridades, já que a blockchain é um registro público e imutável.
+O cliente que utiliza criptoativos para dissimular a origem ilícita de valores comete o crime previsto no artigo 1º da Lei 9.613/1998, com pena de reclusão de 3 a 10 anos e multa. A utilização de criptoativos não impede a identificação das transações pelas autoridades, já que as blockchains públicas, como a do Bitcoin, são registros públicos em que as transações podem ser rastreadas. Nem toda blockchain é pública, e existem criptoativos com foco em privacidade.
 
 ## Golpes e fraudes com criptomoedas
 
@@ -102,13 +106,13 @@ O crescimento do mercado atraiu uma série de golpes que prejudicam investidores
 Prometem rentabilidade fixa e elevada, captando recursos de novos investidores para pagar os anteriores. Quando o fluxo de entrada diminui, o esquema colapsa. Os promotores podem responder pelos crimes de estelionato, gestão fraudulenta e lavagem de dinheiro.
 
 **Phishing e invasão de contas:**
-Mensagens falsas que simulam comunicações legítimas de exchanges para obter credenciais de acesso. A exchange que não adota medidas adequadas de segurança pode ser responsabilizada subsidiariamente.
+Mensagens falsas que simulam comunicações legítimas de exchanges para obter credenciais de acesso. A exchange que não adota medidas adequadas de segurança pode ser responsabilizada, em regra de forma objetiva e direta, como fornecedora do serviço, e não subsidiariamente. A responsabilidade subsidiária depende do caso concreto e da participação da exchange na cadeia do golpe.
 
 **Rug pull:**
 Projetos que captam investimentos e, em seguida, os desenvolvedores desaparecem com os recursos. Pode configurar estelionato e outros crimes contra o patrimônio.
 
 **Falsas exchanges:**
-Plataformas que fingem ser exchanges legítimas, recebem depósitos e bloqueiam saques. Operar exchange sem autorização do Banco Central é crime, além de configurar estelionato.
+Plataformas que fingem ser exchanges legítimas, recebem depósitos e bloqueiam saques. Operar exchange sem autorização do Banco Central gera sanções administrativas, e o estelionato depende de fraude concreta contra a vítima, pois não há um tipo penal específico para a operação sem autorização.
 
 Em todos esses casos, a vítima deve registrar boletim de ocorrência, preservar todas as provas disponíveis (capturas de tela, comprovantes de transferência, comunicações) e buscar orientação jurídica para avaliar as possibilidades de recuperação dos valores e responsabilização dos autores.
 
@@ -140,7 +144,7 @@ Nos casos de fraude evidente, o registro de boletim de ocorrência e eventual re
 
 O Brasil avançou significativamente na regulação das criptomoedas com o Marco Legal de 2022, mas o setor ainda apresenta riscos relevantes para os investidores. A ausência de garantia pelo Fundo Garantidor de Créditos (FGC), a volatilidade dos ativos e a presença de agentes mal-intencionados exigem cautela redobrada.
 
-Conhecer os direitos assegurados pela legislação — especialmente pelo CDC, pela Lei 14.478/2022 e pelas normas do Banco Central — é o primeiro passo para se proteger e, quando necessário, buscar reparação judicial pelos danos sofridos.
+Conhecer os direitos assegurados pela legislação, especialmente pelo CDC, pela Lei 14.478/2022 e pelas normas do Banco Central, é o primeiro passo para se proteger e, quando necessário, buscar reparação judicial pelos danos sofridos.
 
 ---
 
