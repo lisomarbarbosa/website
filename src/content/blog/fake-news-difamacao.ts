@@ -51,6 +51,8 @@ O Marco Civil da Internet permite solicitar remoção diretamente às plataforma
 - Descreva claramente por que o conteúdo é ilícito
 - Anexe documentos comprobatórios
 
+Vale lembrar: após a tese final do STF (Tema 987), a notificação extrajudicial gera o dever de remover para crimes e atos ilícitos em geral, mas, para ofensas à honra, a responsabilização do provedor ainda exige ordem judicial, embora a plataforma possa remover o conteúdo por conta própria.
+
 ### 4. Medida Judicial Urgente
 
 Se o conteúdo não for removido, procure um advogado para:
@@ -68,7 +70,7 @@ Após a remoção, você pode buscar:
 
 ### Danos Morais
 
-Compensação pelo sofrimento psicológico, constrangimento, humilhação e abalo à reputação. Valores variam de R$ 5 mil a mais de R$ 100 mil, dependendo da gravidade, repercussão e capacidade econômica do ofensor.
+Compensação pelo sofrimento psicológico, constrangimento, humilhação e abalo à reputação. O valor é fixado pelo juiz caso a caso, conforme a gravidade, a repercussão e a capacidade econômica do ofensor, sem uma tabela fixa em lei.
 
 ### Danos Materiais
 

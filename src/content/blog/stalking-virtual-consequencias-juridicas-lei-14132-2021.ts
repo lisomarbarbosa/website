@@ -13,21 +13,21 @@ A tutela jurídica contra o stalking virtual encontra sua raiz na **Constituiç�
 
 ### 2.1 Tipificação
 
-A **Lei nº 14.132/2021** inseriu o Art. 147-A no Código Penal: *"Perseguir alguém, reiteradamente e por qualquer meio, ameaçando-lhe a integridade física ou psicológica, restringindo-lhe a capacidade de locomoção ou, de qualquer forma, invadindo ou perturbando sua esfera de liberdade ou privacidade — pena de reclusão de 6 meses a 2 anos, e multa."*
+A **Lei nº 14.132/2021** inseriu o Art. 147-A no Código Penal: *"Perseguir alguém, reiteradamente e por qualquer meio, ameaçando-lhe a integridade física ou psicológica, restringindo-lhe a capacidade de locomoção ou, de qualquer forma, invadindo ou perturbando sua esfera de liberdade ou privacidade. Pena: reclusão de 6 meses a 2 anos, e multa."*
 
 A expressão **"por qualquer meio"** abrange o ambiente virtual: mensagens instantâneas (WhatsApp, Telegram), redes sociais, e-mails, criação de perfis falsos, monitoramento por *spyware*, geolocalização não consentida e *doxxing*.
 
 ### 2.2 Causas de Aumento de Pena (§ 1º)
 
-A pena é aumentada de **metade** se o crime é cometido: contra criança, adolescente ou idoso; mediante concurso de 2 ou mais pessoas (incluindo *raids* organizados, bots de assédio em massa); ou com emprego de arma.
+A pena é aumentada de **metade** se o crime é cometido: contra criança, adolescente ou idoso; contra mulher por razões da condição de sexo feminino, nos termos do § 2º-A do art. 121 do Código Penal; mediante concurso de 2 ou mais pessoas (incluindo *raids* organizados, bots de assédio em massa); ou com emprego de arma.
 
 ### 2.3 Concurso de Crimes
 
-O stalking virtual frequentemente ocorre com: Ameaça (Art. 147 CP), Crimes contra a Honra (Arts. 138-140 CP), Invasão de Dispositivo Informático (Art. 154-A CP), Registro Não Autorizado da Intimidade Sexual (Art. 216-B CP) e Descumprimento de Medida Protetiva (Art. 24-A CP).
+O stalking virtual frequentemente ocorre com: Ameaça (Art. 147 CP), Crimes contra a Honra (Arts. 138-140 CP), Invasão de Dispositivo Informático (Art. 154-A CP), Registro Não Autorizado da Intimidade Sexual (Art. 216-B CP) e Descumprimento de Medida Protetiva (Art. 24-A da Lei Maria da Penha).
 
 ## 3. Responsabilidade Civil e Tutela Inibitória
 
-O dano moral no stalking virtual é **presumido (*in re ipsa*)**. O sofrimento psíquico, a angústia, o medo fundado e a restrição da liberdade digital são inerentes à conduta persecutória. São cabíveis tutelas inibitórias (CPC Arts. 297, 300, 497): proibição de contato virtual, remoção de conteúdos, bloqueio de contas e preservação de *logs* para perícia.
+O dano moral no stalking virtual pode ser presumido em casos de violência contra a mulher no âmbito doméstico e familiar, conforme o Tema 983 do STJ. O sofrimento psíquico, a angústia, o medo fundado e a restrição da liberdade digital são inerentes à conduta persecutória. São cabíveis tutelas inibitórias (CPC Arts. 297, 300, 497): proibição de contato virtual, remoção de conteúdos, bloqueio de contas e preservação de *logs* para perícia.
 
 ## 4. Marco Civil e LGPD: Deveres das Plataformas
 
@@ -37,11 +37,11 @@ A **LGPD (Arts. 46 e 48)** impõe às plataformas o dever de segurança. Vazamen
 
 ## 5. Lei Maria da Penha: Violência Doméstica e Virtual
 
-Quando o stalking ocorre em contexto de violência doméstica, aplicam-se as **Medidas Protetivas de Urgência (Art. 22 da Lei 11.340/2006)**, incluindo proibição de contato por qualquer meio eletrônico. O descumprimento é crime autônomo (Art. 24-A CP), com pena de detenção de 3 meses a 2 anos, ação pública incondicionada.
+Quando o stalking ocorre em contexto de violência doméstica, aplicam-se as **Medidas Protetivas de Urgência (Art. 22 da Lei 11.340/2006)**, incluindo proibição de contato por qualquer meio eletrônico. O descumprimento é crime autônomo (Art. 24-A da Lei Maria da Penha, Lei 11.340/2006), com pena de reclusão de 2 a 5 anos e multa, desde a Lei 14.994/2024, ação pública incondicionada.
 
 ## 6. Como Agir em Caso de Stalking Virtual
 
-1. **Preserve as provas:** Prints com data/hora, gravação de tela em vídeo, ata notarial para prova pré-constituída (CPC Art. 381).
+1. **Preserve as provas:** Prints com data/hora, gravação de tela em vídeo, ata notarial para prova pré-constituída (CPC Art. 384).
 2. **Boletim de Ocorrência:** Registre na Delegacia de Crimes Cibernéticos com **representação** expressa (prazo de 6 meses do Art. 38 CPP).
 3. **Medidas Cautelares (CPC Art. 294):** Bloqueio de perfis, preservação de logs, proibição de contato por ordem judicial.
 4. **Ação de Indenização:** Por danos morais (*in re ipsa*) e materiais (tratamento psicológico, gastos com segurança).

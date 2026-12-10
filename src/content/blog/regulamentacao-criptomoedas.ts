@@ -1,5 +1,5 @@
 export const content = `
-# Regulamentação de Criptomoedas no Brasil: O Que Mudou em 2024
+# Regulamentação de Criptomoedas no Brasil: O Que Mudou
 
 A nova legislação brasileira sobre criptoativos trouxe segurança jurídica para investidores e empresas do setor. Entenda as principais mudanças, obrigações e como se adequar ao novo marco regulatório.
 
@@ -7,7 +7,7 @@ A nova legislação brasileira sobre criptoativos trouxe segurança jurídica pa
 
 ### Lei 14.478/2022
 
-Sancionada em dezembro de 2022 e regulamentada em 2024, estabelece regras para prestadores de serviços de ativos virtuais (VASPs) no Brasil.
+Sancionada em 21 de dezembro de 2022, estabelece regras para prestadores de serviços de ativos virtuais (VASPs) no Brasil. O Decreto 11.563/2023 atribuiu ao Banco Central a regulação e a supervisão do setor, e a regulamentação do Banco Central só veio com as Resoluções BCB 519, 520 e 521, de 10 de novembro de 2025, em vigor desde 2 de fevereiro de 2026. Em 2024 houve apenas consultas públicas.
 
 **Principais objetivos:**
 - Proteção aos investidores
@@ -29,23 +29,22 @@ Sancionada em dezembro de 2022 e regulamentada em 2024, estabelece regras para p
 
 Exchanges e demais prestadores de serviços de criptoativos precisam de autorização do Banco Central para funcionar no Brasil.
 
-> **Prazo de adequação:** Empresas já em funcionamento tiveram até junho de 2024 para solicitar autorização. Novas empresas devem obtê-la antes de iniciar operações.
+> **Prazo de adequação:** Empresas já em atividade devem pedir autorização ao Banco Central até 30 de outubro de 2026. Novas empresas devem obtê-la antes de iniciar operações.
 
 ### 2. Segregação Patrimonial
 
 Os ativos dos clientes devem ser separados do patrimônio da exchange:
 - Criptomoedas dos clientes não podem ser usadas pela exchange
-- Em caso de falência, os ativos dos clientes são protegidos
+- A segregação é exigida pela Resolução BCB 520/2025, em vigor desde 2 de fevereiro de 2026, mas a proteção dos ativos dos clientes na falência ainda depende de lei
 - Reduz risco de perda total em casos como FTX
 
 ### 3. Padrões de Segurança
 
 Empresas devem implementar:
 - Políticas de segurança cibernética
-- Custódia segura (cold wallets para maioria dos ativos)
+- Custódia segura, com controles de segurança adequados ao risco
 - Auditorias de segurança periódicas
 - Planos de continuidade de negócios
-- Seguros contra perdas e roubos
 
 ### 4. Transparência e Governança
 - Publicação de demonstrações financeiras auditadas
@@ -56,7 +55,7 @@ Empresas devem implementar:
 ### 5. Prevenção à Lavagem de Dinheiro
 
 Exchanges devem seguir regras rigorosas de compliance:
-- Verificação de identidade (KYC — Know Your Customer)
+- Verificação de identidade (KYC, Know Your Customer)
 - Monitoramento de transações suspeitas
 - Comunicação ao COAF de operações atípicas
 - Manutenção de registros por no mínimo 5 anos
@@ -77,11 +76,11 @@ Ganhos obtidos com venda de criptomoedas são tributados como ganho de capital:
 
 ### Declaração Obrigatória
 
-Operações com criptoativos devem ser informadas à Receita Federal através da Instrução Normativa RFB nº 1.888/2019.
+Operações com criptoativos devem ser informadas à Receita Federal pela Declaração de Criptoativos, DeCripto, instituída pela Instrução Normativa RFB nº 2.291/2025. A antiga IN RFB 1.888/2019 foi revogada, com efeitos a partir de 1º de julho de 2026.
 
 ## Conclusão
 
-A regulamentação traz mais segurança e maturidade ao mercado de criptoativos no Brasil. Para investidores e empresas, é fundamental entender as novas regras para operar em conformidade, evitar sanções e aproveitar as oportunidades do setor com mais confiança. Se você tem dúvidas sobre como a nova regulamentação afeta seus investimentos ou negócios, entre em contato para uma consultoria especializada.
+A regulamentação traz mais segurança e maturidade ao mercado de criptoativos no Brasil. Para investidores e empresas, é fundamental entender as novas regras para operar em conformidade, evitar sanções e aproveitar as oportunidades do setor com mais confiança.
 
 ---
 

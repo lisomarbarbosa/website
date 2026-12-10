@@ -13,7 +13,7 @@ A LGPD (Lei 13.709/2018) garante aos cidadãos brasileiros direitos amplos sobre
 
 Você pode solicitar a confirmação de que uma empresa possui seus dados e exigir acesso a todas as informações armazenadas sobre você.
 
-**Como exercer:** Envie um e-mail formal ao controlador dos dados (geralmente o DPO — Data Protection Officer) solicitando relatório completo.
+**Como exercer:** Envie um e-mail formal ao controlador dos dados (geralmente o DPO, Data Protection Officer) solicitando relatório completo.
 
 ### 2. Direito de Correção
 
@@ -25,7 +25,9 @@ Dados incompletos, desatualizados ou inexatos devem ser corrigidos mediante sua 
 
 Você pode solicitar a eliminação de dados pessoais desnecessários, excessivos ou tratados em desconformidade com a LGPD.
 
-**Exceções:** Dados necessários para cumprimento de obrigação legal, exercício regular de direitos ou estudos por órgão de pesquisa podem não ser excluídos.
+**Exceções:** Os dados podem ser conservados após o término do tratamento só nas hipóteses do art. 16 da LGPD: cumprimento de obrigação legal ou regulatória, estudo por órgão de pesquisa, transferência a terceiro e uso exclusivo do controlador, com dados anonimizados.
+
+Não confunda esse direito de eliminação com o chamado direito ao esquecimento: o STF decidiu que é incompatível com a Constituição impedir a divulgação de fatos verídicos obtidos licitamente (Tema 786).
 
 ### 4. Direito de Portabilidade
 
@@ -41,7 +43,7 @@ Você pode retirar o consentimento dado anteriormente para o tratamento de dados
 
 ### 6. Direito de Oposição
 
-Opor-se ao tratamento de dados quando este for realizado sem consentimento, com base em legítimo interesse do controlador.
+Opor-se ao tratamento de dados quando este for realizado com fundamento em uma das hipóteses de dispensa de consentimento, em caso de descumprimento da lei (art. 18, § 2º, da LGPD).
 
 ### 7. Direito de Informação
 

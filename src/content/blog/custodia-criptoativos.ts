@@ -59,7 +59,7 @@ Em caso de golpes ou roubos, a ação legal é possível, mas a recuperação do
 
 ## Conclusão
 
-A custódia segura de criptoativos é um pilar fundamental para qualquer investidor no mercado digital. Ao adotar as melhores práticas de segurança e entender os aspectos legais, você protege seu patrimônio e garante tranquilidade em suas operações. Lembre-se que a responsabilidade pela segurança de seus ativos digitais é primariamente sua. Para dúvidas sobre a custódia de seus criptoativos ou para um planejamento jurídico completo, entre em contato.
+A custódia segura de criptoativos é um pilar fundamental para qualquer investidor no mercado digital. Ao adotar as melhores práticas de segurança e entender os aspectos legais, você protege seu patrimônio e garante tranquilidade em suas operações. Lembre-se que a responsabilidade pela segurança de seus ativos digitais é primariamente sua.
 
 ---
 
