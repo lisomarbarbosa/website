@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'mercado-bitcoin-admite-dados-clientes-atingidos-hack',
+    title: 'Mercado Bitcoin admite que hack atingiu dados de clientes: o que fazer agora',
+    excerpt: 'Depois de 38 dias dizendo que nenhum dado pessoal tinha vazado, o Mercado Bitcoin admitiu que o ataque de novembro atingiu dados de identificação e dados financeiros de clientes. Entenda o prazo da LGPD e como se proteger.',
+    date: '2026-12-11',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1762340277075-a669833a035d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTI1NTYyfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'anpd-multa-tiktok-153-milhoes-dados-criancas-adolescentes',
     title: 'ANPD multa o TikTok em R$ 153,7 milhões: o que muda para você e para os seus filhos',
     excerpt: 'A maior multa da história da LGPD foi para o TikTok: R$ 153,7 milhões por usar dados de crianças e adolescentes sem base legal. Entenda o que a ANPD decidiu e o que você pode fazer.',
