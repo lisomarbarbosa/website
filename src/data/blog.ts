@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'detran-rj-acesso-nao-autorizado-identificacao-civil-o-que-fazer',
+    title: 'Detran RJ confirma acesso não autorizado a dados de Identificação Civil: o que fazer agora',
+    excerpt: 'O Detran RJ confirmou acesso não autorizado a registros de Identificação Civil, comunicou a ANPD e acionou a Polícia Civil. Entenda o prazo de três dias úteis da LGPD, o que ainda falta saber e como se proteger de golpes.',
+    date: '2026-12-12',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'mercado-bitcoin-admite-dados-clientes-atingidos-hack',
     title: 'Mercado Bitcoin admite que hack atingiu dados de clientes: o que fazer agora',
     excerpt: 'Depois de 38 dias dizendo que nenhum dado pessoal tinha vazado, o Mercado Bitcoin admitiu que o ataque de novembro atingiu dados de identificação e dados financeiros de clientes. Entenda o prazo da LGPD e como se proteger.',
