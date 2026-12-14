@@ -11,6 +11,26 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'nubank-condenado-ressarcir-vitima-golpe-falso-advogado',
+    title: 'Nubank é condenado a ressarcir vítima do golpe do falso advogado: alerta genérico não basta',
+    excerpt: 'A Justiça de Goiás condenou o Nubank a restituir R$ 4.744,84 a consumidora de 64 anos vítima do golpe do falso advogado, porque o banco detectou operações fora do perfil e não impediu. Entenda por que alerta genérico e reconhecimento facial não bastaram.',
+    date: '2026-12-14',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&auto=format&fit=crop&q=80',
+  },
+
+  {
+    slug: 'ataque-hacker-caixa-desvio-140-milhoes-pix-o-que-fazer',
+    title: 'Ataque hacker à Caixa desvia cerca de R$ 140 milhões via Pix: o que fazer agora',
+    excerpt: 'Reportagem do UOL aponta desvio de cerca de R$ 140 milhões de uma conta interna da Caixa via Pix, com recuperação de cerca de 90% do valor. A Caixa afirma não haver registro de perda ou vazamento de dados de clientes. Entenda seus direitos e como se proteger.',
+    date: '2026-12-13',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'detran-rj-acesso-nao-autorizado-identificacao-civil-o-que-fazer',
     title: 'Detran RJ confirma acesso não autorizado a dados de Identificação Civil: o que fazer agora',
     excerpt: 'O Detran RJ confirmou acesso não autorizado a registros de Identificação Civil, comunicou a ANPD e acionou a Polícia Civil. Entenda o prazo de três dias úteis da LGPD, o que ainda falta saber e como se proteger de golpes.',
