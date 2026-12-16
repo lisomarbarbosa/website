@@ -61,18 +61,22 @@ const items = posts
       <pubDate>${pubDate}</pubDate>
       <description>${escapeXml(post.excerpt)}</description>
       <category>${escapeXml(post.category)}</category>
-      <media:content url="${escapeXml(post.image)}" medium="image" />
+      <enclosure url="${escapeXml(post.image)}" type="image/jpeg" length="0" />
+      <media:content url="${escapeXml(post.image)}" medium="image" type="image/jpeg" />
+      <media:thumbnail url="${escapeXml(post.image)}" />
     </item>`;
   })
   .join('\n');
 
 const rss = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Lisomar Barbosa Advocacia — Direito Digital</title>
     <link>${SITE_URL}/</link>
     <description>Conteúdos jurídicos sobre Direito Digital, LGPD, privacidade, tecnologia e direitos online.</description>
     <language>pt-BR</language>
+    <atom:link href="${SITE_URL}/rss.xml" rel="self" type="application/rss+xml" />
+    <image><url>${SITE_URL}/logo.png</url><title>Lisomar Barbosa Advocacia</title><link>${SITE_URL}/</link></image>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${items}
   </channel>

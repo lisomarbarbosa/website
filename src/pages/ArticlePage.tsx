@@ -262,6 +262,9 @@ const ArticlePage = () => {
         <meta property="og:image" content={post.image} />
         <meta property="og:title" content={post.title} />
         <meta property="og:description" content={post.excerpt} />
+        <meta property="article:published_time" content={post.date} />
+        <meta property="article:author" content="Lisomar Barbosa" />
+        <meta property="article:section" content={post.category} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={post.title} />
         <meta name="twitter:description" content={post.excerpt} />
