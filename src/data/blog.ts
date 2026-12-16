@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'extensoes-maliciosas-firefox-banco-brasil-suporte-falso',
+    title: '19 extensões maliciosas do Firefox roubavam senha de clientes do Banco do Brasil: suporte que manda instalar é golpe',
+    excerpt: 'Relatório da Socket encontrou 19 extensões maliciosas na loja oficial do Firefox roubando senha, cookies de sessão e códigos de clientes empresariais do Banco do Brasil, com tela falsa dentro do site verdadeiro. O banco afirma que nunca manda instalar extensão. Entenda o golpe e o que fazer se a empresa instalou.',
+    date: '2026-12-16',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?w=1200&auto=format&fit=crop&q=80',
+  },
+
+  {
     slug: 'comandos-ocultos-ia-peticoes-tribunais-punem',
     title: 'Comandos ocultos para IA em petições já rendem multa: tribunais punem a frase que o juiz não vê',
     excerpt: 'Levantamento encontrou 31 decisões sobre comandos ocultos para IA em petições, com 21 condenações, multas e ofícios para OAB e Ministério Público. Entenda como funciona a frase invisível, quando ela é fraude e quando é só erro técnico.',
