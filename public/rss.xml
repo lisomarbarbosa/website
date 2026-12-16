@@ -1,11 +1,112 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Lisomar Barbosa Advocacia — Direito Digital</title>
     <link>https://www.lisomarbarbosa.adv.br/</link>
     <description>Conteúdos jurídicos sobre Direito Digital, LGPD, privacidade, tecnologia e direitos online.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:49:32 GMT</lastBuildDate>
+    <atom:link href="https://www.lisomarbarbosa.adv.br/rss.xml" rel="self" type="application/rss+xml" />
+    <image><url>https://www.lisomarbarbosa.adv.br/logo.png</url><title>Lisomar Barbosa Advocacia</title><link>https://www.lisomarbarbosa.adv.br/</link></image>
+    <lastBuildDate>Wed, 16 Dec 2026 15:15:13 GMT</lastBuildDate>
+    <item>
+      <title>Comandos ocultos para IA em petições já rendem multa: tribunais punem a frase que o juiz não vê</title>
+      <link>https://www.lisomarbarbosa.adv.br/artigos/comandos-ocultos-ia-peticoes-tribunais-punem</link>
+      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/comandos-ocultos-ia-peticoes-tribunais-punem</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Levantamento encontrou 31 decisões sobre comandos ocultos para IA em petições, com 21 condenações, multas e ofícios para OAB e Ministério Público. Entenda como funciona a frase invisível, quando ela é fraude e quando é só erro técnico.</description>
+      <category>Direito Digital</category>
+      <enclosure url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+    </item>
+    <item>
+      <title>Nubank é condenado a ressarcir vítima do golpe do falso advogado: alerta genérico não basta</title>
+      <link>https://www.lisomarbarbosa.adv.br/artigos/nubank-condenado-ressarcir-vitima-golpe-falso-advogado</link>
+      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/nubank-condenado-ressarcir-vitima-golpe-falso-advogado</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <description>A Justiça de Goiás condenou o Nubank a restituir R$ 4.744,84 a consumidora de 64 anos vítima do golpe do falso advogado, porque o banco detectou operações fora do perfil e não impediu. Entenda por que alerta genérico e reconhecimento facial não bastaram.</description>
+      <category>Direito Digital</category>
+      <enclosure url="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&amp;auto=format&amp;fit=crop&amp;q=80" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&amp;auto=format&amp;fit=crop&amp;q=80" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&amp;auto=format&amp;fit=crop&amp;q=80" />
+    </item>
+    <item>
+      <title>Ataque hacker à Caixa desvia cerca de R$ 140 milhões via Pix: o que fazer agora</title>
+      <link>https://www.lisomarbarbosa.adv.br/artigos/ataque-hacker-caixa-desvio-140-milhoes-pix-o-que-fazer</link>
+      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/ataque-hacker-caixa-desvio-140-milhoes-pix-o-que-fazer</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Reportagem do UOL aponta desvio de cerca de R$ 140 milhões de uma conta interna da Caixa via Pix, com recuperação de cerca de 90% do valor. A Caixa afirma não haver registro de perda ou vazamento de dados de clientes. Entenda seus direitos e como se proteger.</description>
+      <category>Direito Digital</category>
+      <enclosure url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+    </item>
+    <item>
+      <title>Detran RJ confirma acesso não autorizado a dados de Identificação Civil: o que fazer agora</title>
+      <link>https://www.lisomarbarbosa.adv.br/artigos/detran-rj-acesso-nao-autorizado-identificacao-civil-o-que-fazer</link>
+      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/detran-rj-acesso-nao-autorizado-identificacao-civil-o-que-fazer</guid>
+      <pubDate>Sat, 12 Dec 2026 15:00:00 GMT</pubDate>
+      <description>O Detran RJ confirmou acesso não autorizado a registros de Identificação Civil, comunicou a ANPD e acionou a Polícia Civil. Entenda o prazo de três dias úteis da LGPD, o que ainda falta saber e como se proteger de golpes.</description>
+      <category>Direito Digital</category>
+      <enclosure url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+    </item>
+    <item>
+      <title>Mercado Bitcoin admite que hack atingiu dados de clientes: o que fazer agora</title>
+      <link>https://www.lisomarbarbosa.adv.br/artigos/mercado-bitcoin-admite-dados-clientes-atingidos-hack</link>
+      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/mercado-bitcoin-admite-dados-clientes-atingidos-hack</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Depois de 38 dias dizendo que nenhum dado pessoal tinha vazado, o Mercado Bitcoin admitiu que o ataque de novembro atingiu dados de identificação e dados financeiros de clientes. Entenda o prazo da LGPD e como se proteger.</description>
+      <category>Direito Digital</category>
+      <enclosure url="https://images.unsplash.com/photo-1762340277075-a669833a035d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTI1NTYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1762340277075-a669833a035d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTI1NTYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1762340277075-a669833a035d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTI1NTYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+    </item>
+    <item>
+      <title>ANPD multa o TikTok em R$ 153,7 milhões: o que muda para você e para os seus filhos</title>
+      <link>https://www.lisomarbarbosa.adv.br/artigos/anpd-multa-tiktok-153-milhoes-dados-criancas-adolescentes</link>
+      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/anpd-multa-tiktok-153-milhoes-dados-criancas-adolescentes</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <description>A maior multa da história da LGPD foi para o TikTok: R$ 153,7 milhões por usar dados de crianças e adolescentes sem base legal. Entenda o que a ANPD decidiu e o que você pode fazer.</description>
+      <category>Direito Digital</category>
+      <enclosure url="https://images.pexels.com/photos/6255944/pexels-photo-6255944.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260&amp;h=750&amp;dpr=1" type="image/jpeg" length="0" />
+      <media:content url="https://images.pexels.com/photos/6255944/pexels-photo-6255944.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260&amp;h=750&amp;dpr=1" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.pexels.com/photos/6255944/pexels-photo-6255944.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260&amp;h=750&amp;dpr=1" />
+    </item>
+    <item>
+      <title>Alerta de Golpe do WhatsApp: O Que Muda, Quando Chega ao Brasil e Como se Proteger</title>
+      <link>https://www.lisomarbarbosa.adv.br/artigos/alerta-de-golpe-do-whatsapp-o-que-muda-e-quando-chega-ao-brasil</link>
+      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/alerta-de-golpe-do-whatsapp-o-que-muda-e-quando-chega-ao-brasil</guid>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+      <description>O WhatsApp lançou um alerta que pausa conversas suspeitas de desconhecidos. O Brasil ainda não está na lista. Entenda o que o recurso faz, quando ele chega e o que você já pode ativar hoje.</description>
+      <category>Direito Digital</category>
+      <enclosure url="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+    </item>
+    <item>
+      <title>Golpe do Falso Promotor no WhatsApp: Como Funciona e Como se Proteger</title>
+      <link>https://www.lisomarbarbosa.adv.br/artigos/golpe-do-falso-promotor-no-whatsapp-operacao-persona</link>
+      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/golpe-do-falso-promotor-no-whatsapp-operacao-persona</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Uma mensagem no WhatsApp com a foto de um promotor de verdade ameaça prisão e cobra Pix para resolver. Entenda o golpe desmontado pela Operação Persona e como se proteger.</description>
+      <category>Direito Digital</category>
+      <enclosure url="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+    </item>
+    <item>
+      <title>Golpe da Falsa Central de Atendimento do Banco por Telefone e WhatsApp</title>
+      <link>https://www.lisomarbarbosa.adv.br/artigos/golpe-da-falsa-central-de-atendimento-do-banco-por-telefone-e-whatsapp</link>
+      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/golpe-da-falsa-central-de-atendimento-do-banco-por-telefone-e-whatsapp</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+      <description>O telefone toca, a voz diz que é do banco e a conta está em risco. Entenda como funciona o golpe da falsa central de atendimento, o que o banco nunca pede, como pedir a devolução pelo MED e quais são os seus direitos.</description>
+      <category>Direito Digital</category>
+      <enclosure url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+    </item>
     <item>
       <title>Assinaturas Eletrônicas e Validade dos Negócios Jurídicos no Brasil</title>
       <link>https://www.lisomarbarbosa.adv.br/artigos/assinaturas-eletronicas-e-validade-dos-negocios-juridicos-no-brasil</link>
@@ -13,7 +114,9 @@
       <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
       <description>Entenda as diferenças entre assinatura simples, avançada e qualificada e garanta a validade jurídica dos seus contratos digitais segundo a Lei 14.063/2020.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Remoção de Conteúdo Online e Responsabilidade das Plataformas: Guia Jurídico</title>
@@ -22,7 +125,9 @@
       <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
       <description>Saiba como remover conteúdos ofensivos na internet, a responsabilidade das redes sociais e os caminhos legais segundo o Marco Civil da Internet e a LGPD.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1691415721029-88422e242cfd?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDAyNTkyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1691415721029-88422e242cfd?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDAyNTkyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1691415721029-88422e242cfd?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDAyNTkyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1691415721029-88422e242cfd?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDAyNTkyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade Civil por Danos na Internet: Guia Completo Sobre Seus Direitos</title>
@@ -31,7 +136,9 @@
       <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
       <description>Entenda como funciona a responsabilidade civil por danos morais e materiais na internet, o papel do Marco Civil, LGPD e como buscar a devida reparação judicial.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Provas digitais: importância, validade e boas práticas no processo judicial</title>
@@ -40,7 +147,9 @@
       <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
       <description>Entenda como as provas digitais são reguladas, admitidas e preservadas no Brasil, com base no CPC, Marco Civil, LGPD e jurisprudência dos tribunais superiores.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1791940279125-0dc93cab782c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjkxNzc4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1791940279125-0dc93cab782c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjkxNzc4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1791940279125-0dc93cab782c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjkxNzc4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1791940279125-0dc93cab782c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjkxNzc4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade por publicação de conteúdo ilícito na internet</title>
@@ -49,7 +158,9 @@
       <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
       <description>Entenda quem responde por conteúdos ilegais online, quais leis se aplicam e como proteger seus direitos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1645562249772-970ddfe33cd9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjEzMzIxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1645562249772-970ddfe33cd9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjEzMzIxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1645562249772-970ddfe33cd9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjEzMzIxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1645562249772-970ddfe33cd9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjEzMzIxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>E-commerce e o Direito de Arrependimento: Guia Jurídico Completo do Consumidor</title>
@@ -58,7 +169,9 @@
       <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
       <description>Compreenda o direito de arrependimento em compras online segundo o CDC, Decreto do E-commerce e jurisprudência do STJ. Conheça seus direitos e deveres.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDk5MTM2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDk5MTM2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDk5MTM2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDk5MTM2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Ofensas nas Redes Sociais: Limites da Liberdade de Expressão e Consequências Jurídicas</title>
@@ -67,7 +180,9 @@
       <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda os impactos jurídicos de ofensas na internet, a diferença entre crimes contra a honra, indenizações por danos morais e a correta preservação de provas segundo o Direito Digital.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1645570990200-2701a49d45ca?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTg4Mjk4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1645570990200-2701a49d45ca?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTg4Mjk4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1645570990200-2701a49d45ca?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTg4Mjk4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1645570990200-2701a49d45ca?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTg4Mjk4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade dos provedores de internet no Brasil: regras, exceções e o Marco Civil</title>
@@ -76,7 +191,9 @@
       <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
       <description>Compreenda a responsabilidade dos provedores de internet e redes sociais no Brasil segundo o Marco Civil, CDC e LGPD. Saiba quando cabe indenização e remoção.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1790746442371-81ac708d5325?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTcxNjA4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1790746442371-81ac708d5325?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTcxNjA4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1790746442371-81ac708d5325?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTcxNjA4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1790746442371-81ac708d5325?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTcxNjA4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Inteligência Artificial e Responsabilidade Civil: Quem Responde pelos Danos?</title>
@@ -85,7 +202,9 @@
       <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda como a legislação brasileira trata a responsabilidade civil por danos de inteligência artificial, do CDC à LGPD e o novo marco regulatório.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Estelionato Eletrônico e o Direito Penal: Penas, Proteção e Direitos da Vítima</title>
@@ -94,7 +213,9 @@
       <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda a tipificação do estelionato eletrônico pela Lei 14.155/2021, a responsabilidade dos bancos, o mecanismo de devolução do Pix e como agir em casos de fraudes na internet.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1636081891531-f5379c90433a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1ODE4NTM0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1636081891531-f5379c90433a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1ODE4NTM0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1636081891531-f5379c90433a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1ODE4NTM0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1636081891531-f5379c90433a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1ODE4NTM0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Ataques virtuais e responsabilidade civil por danos causados</title>
@@ -103,7 +224,9 @@
       <pubDate>Thu, 26 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda como a lei brasileira trata a responsabilidade civil por danos decorrentes de ataques cibernéticos e quais medidas proteger seus direitos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1678809768466-43d610e470b1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NzMzMDgzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1678809768466-43d610e470b1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NzMzMDgzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1678809768466-43d610e470b1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NzMzMDgzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1678809768466-43d610e470b1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NzMzMDgzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Guia do Direito do Consumidor nas Compras pela Internet: Seus Direitos Protegidos</title>
@@ -112,7 +235,9 @@
       <pubDate>Wed, 25 Nov 2026 15:00:00 GMT</pubDate>
       <description>Conheça os seus direitos em compras online: arrependimento, atraso na entrega, trocas e LGPD. Artigo completo da advogada especialista Lisomar Barbosa.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1720962158924-6b1d12429ffd?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NjMxNTU0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1720962158924-6b1d12429ffd?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NjMxNTU0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1720962158924-6b1d12429ffd?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NjMxNTU0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1720962158924-6b1d12429ffd?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NjMxNTU0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Direito do Consumidor nas Compras pela Internet: Guia Completo e Prático</title>
@@ -121,7 +246,9 @@
       <pubDate>Tue, 24 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda os seus direitos essenciais no e-commerce: prazo de arrependimento de 7 dias, entrega, garantia, proteção de dados e como agir em casos de fraudes.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1677442135131-4d7c123aef1c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NTYyNTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1677442135131-4d7c123aef1c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NTYyNTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1677442135131-4d7c123aef1c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NTYyNTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1677442135131-4d7c123aef1c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NTYyNTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>E-commerce e Direito de Arrependimento: Guia Prático para Consumidores e Lojas Virtuais</title>
@@ -130,7 +257,9 @@
       <pubDate>Tue, 24 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda como funciona o direito de arrependimento em compras online segundo o CDC e o Decreto do E-commerce. Saiba prazos, regras de frete e devoluções.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1585804934223-63b7cd6262c4?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NTQ4MzQ1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1585804934223-63b7cd6262c4?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NTQ4MzQ1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1585804934223-63b7cd6262c4?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NTQ4MzQ1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1585804934223-63b7cd6262c4?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NTQ4MzQ1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Fraudes Bancárias Digitais e Responsabilidade Civil: Seus Direitos e Como Agir</title>
@@ -139,7 +268,9 @@
       <pubDate>Tue, 24 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda a responsabilidade civil dos bancos em fraudes bancárias digitais, o entendimento do STJ, CDC e LGPD, e saiba como reaver valores subtraídos em golpes.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Monitoramento de empregados e proteção de dados: limites legais e a LGPD</title>
@@ -148,7 +279,9 @@
       <pubDate>Mon, 23 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda os limites do monitoramento de empregados pelo empregador à luz da LGPD, da CLT e da Constituição Federal. Saiba o que é permitido e evite processos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1666037813276-dc0046b1d219?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDY0MDE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1666037813276-dc0046b1d219?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDY0MDE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1666037813276-dc0046b1d219?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDY0MDE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1666037813276-dc0046b1d219?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDY0MDE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade por Publicação de Conteúdo Ilícito na Internet: Guia Jurídico Completo</title>
@@ -157,7 +290,9 @@
       <pubDate>Sun, 22 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda como funciona a responsabilidade civil e penal por conteúdos ilícitos na internet, os direitos da vítima e o regramento do Marco Civil da Internet e da LGPD.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1618060932014-4deda4932554?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1Mzc5NzE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1618060932014-4deda4932554?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1Mzc5NzE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1618060932014-4deda4932554?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1Mzc5NzE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1618060932014-4deda4932554?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1Mzc5NzE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Fraudes Eletrônicas e o Direito Penal: Entenda os Golpes Virtuais e Suas Consequências Jurídicas</title>
@@ -166,7 +301,9 @@
       <pubDate>Sun, 22 Nov 2026 15:00:00 GMT</pubDate>
       <description>Saiba como o Direito Penal pune fraudes eletrônicas, a aplicação da Lei 14.155/2021, o estelionato virtual e a responsabilidade das instituições financeiras na visão da advogada Lisomar Barbosa.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1623132908722-1dabfa33efdb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MzYzNzIxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1623132908722-1dabfa33efdb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MzYzNzIxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1623132908722-1dabfa33efdb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MzYzNzIxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1623132908722-1dabfa33efdb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MzYzNzIxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade dos Marketplaces no Código de Defesa do Consumidor</title>
@@ -175,7 +312,9 @@
       <pubDate>Sat, 21 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda quando as plataformas de e-commerce respondem por defeitos, atrasos e fraudes em vendas de terceiros, segundo a lei e o STJ.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1758525589668-6fe313595396?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MjkyNDY4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1758525589668-6fe313595396?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MjkyNDY4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1758525589668-6fe313595396?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MjkyNDY4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1758525589668-6fe313595396?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MjkyNDY4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade Civil no Direito Digital: Guia Completo para Garantir Seus Direitos Online</title>
@@ -184,7 +323,9 @@
       <pubDate>Sat, 21 Nov 2026 15:00:00 GMT</pubDate>
       <description>Descubra como funciona a responsabilidade civil no meio digital, os direitos dos usuários e a aplicação do Marco Civil da Internet, LGPD e CDC nas relações online.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1767481732759-ac03db215634?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1Mjc2OTIxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1767481732759-ac03db215634?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1Mjc2OTIxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1767481732759-ac03db215634?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1Mjc2OTIxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1767481732759-ac03db215634?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1Mjc2OTIxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Revenge Porn e Tutela Jurídica: Como a Lei Protege as Vítimas no Brasil</title>
@@ -193,7 +334,9 @@
       <pubDate>Fri, 20 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda os direitos das vítimas de revenge porn, as leis aplicáveis como Marco Civil e Código Penal, e os passos práticos para remover vídeos e obter reparação.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1757466762489-52fea38071ad?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MjEwOTcxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1757466762489-52fea38071ad?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MjEwOTcxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1757466762489-52fea38071ad?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MjEwOTcxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1757466762489-52fea38071ad?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MjEwOTcxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Calúnia e Injúria no Ambiente Digital: Aspectos Jurídicos e Produção de Provas</title>
@@ -202,7 +345,9 @@
       <pubDate>Fri, 20 Nov 2026 15:00:00 GMT</pubDate>
       <description>Guia completo sobre crimes de calúnia e injúria na internet, causas de aumento de pena, remoção de conteúdo e indenização por danos morais.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTkzMjY0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTkzMjY0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTkzMjY0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTkzMjY0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Regulamentação das Criptomoedas no Brasil: Direitos, Deveres e Segurança Jurídica dos Ativos Virtuais</title>
@@ -211,7 +356,9 @@
       <pubDate>Thu, 19 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda o Marco Legal das Criptomoedas no Brasil (Lei 14.478/2022), as regras da Receita Federal, direitos do investidor e como se proteger de fraudes no mercado de criptoativos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1762340277075-a669833a035d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTI1NTYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1762340277075-a669833a035d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTI1NTYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1762340277075-a669833a035d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTI1NTYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1762340277075-a669833a035d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTI1NTYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Ofensas nas Redes Sociais: Responsabilidade Civil e Criminal na Era Digital</title>
@@ -220,7 +367,9 @@
       <pubDate>Thu, 19 Nov 2026 15:00:00 GMT</pubDate>
       <description>Descubra as consequências jurídicas das ofensas na internet, como identificar agressores, aplicar o Marco Civil e o Código Penal, e como produzir provas válidas.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTA4Mzg4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTA4Mzg4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTA4Mzg4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTA4Mzg4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Contratos digitais: validade jurídica e principais cuidados</title>
@@ -229,7 +378,9 @@
       <pubDate>Wed, 18 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda a validade dos contratos eletrônicos no Brasil, legislação aplicável e boas práticas para evitar riscos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1782330300444-4acba20c673e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MDIxMTg4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1782330300444-4acba20c673e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MDIxMTg4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1782330300444-4acba20c673e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MDIxMTg4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1782330300444-4acba20c673e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MDIxMTg4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Golpes digitais e responsabilidade jurídica das plataformas</title>
@@ -238,7 +389,9 @@
       <pubDate>Tue, 17 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda os tipos de golpes online, a responsabilidade das plataformas e como proteger seus direitos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1762267683517-6e9bc20675e9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0OTUzMDE5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1762267683517-6e9bc20675e9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0OTUzMDE5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1762267683517-6e9bc20675e9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0OTUzMDE5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1762267683517-6e9bc20675e9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0OTUzMDE5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Marco Civil da Internet: Entenda os Reflexos Práticos e Seus Direitos Digitais</title>
@@ -247,7 +400,9 @@
       <pubDate>Tue, 17 Nov 2026 15:00:00 GMT</pubDate>
       <description>Descubra como o Marco Civil da Internet afeta sua rotina online, a responsabilidade das redes sociais, privacidade e remoção de conteúdo de forma clara.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1593407088324-762bb4a610e8?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0OTM2NTUwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1593407088324-762bb4a610e8?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0OTM2NTUwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1593407088324-762bb4a610e8?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0OTM2NTUwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1593407088324-762bb4a610e8?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0OTM2NTUwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Invasão de Dispositivo Informático: Crimes, Direitos das Vítimas e Consequências Jurídicas</title>
@@ -256,7 +411,9 @@
       <pubDate>Mon, 16 Nov 2026 15:00:00 GMT</pubDate>
       <description>Descubra o que caracteriza o crime de invasão de dispositivo informático no Brasil, as penalidades legais, a responsabilidade de empresas e como agir caso seja vítima.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODcwODE2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODcwODE2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODcwODE2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODcwODE2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Monitoramento de Empregados e LGPD: Limites Éticos e Jurídicos no Trabalho</title>
@@ -265,7 +422,9 @@
       <pubDate>Mon, 16 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda os limites legais do monitoramento de empregados pela LGPD e CLT. Descubra os direitos do trabalhador e as obrigações das empresas no ambiente corporativo.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1575925241243-c92143b66005?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODUyMjI3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1575925241243-c92143b66005?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODUyMjI3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1575925241243-c92143b66005?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODUyMjI3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1575925241243-c92143b66005?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODUyMjI3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Ofensas nas Redes Sociais e Suas Consequências Jurídicas</title>
@@ -274,7 +433,9 @@
       <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda os crimes contra a honra na internet, a reparação por danos morais e os passos jurídicos para responsabilizar infratores no ambiente digital.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1790746442364-1bb1046166a1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NzcxMzE4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1790746442364-1bb1046166a1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NzcxMzE4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1790746442364-1bb1046166a1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NzcxMzE4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1790746442364-1bb1046166a1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NzcxMzE4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Crimes contra a Honra na Internet: Calúnia, Difamação e Injúria no Ambiente Digital</title>
@@ -283,7 +444,9 @@
       <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda como o Direito Digital pune a calúnia, difamação e injúria na internet, as causas de aumento de pena e como produzir provas digitais válidas para defender sua honra.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NzU2NTQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NzU2NTQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NzU2NTQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NzU2NTQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Criptomoedas e regulamentação jurídica no Brasil: panorama atual</title>
@@ -292,7 +455,9 @@
       <pubDate>Sat, 14 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda como a legislação brasileira trata criptoativos, obrigações de exchanges, tributação e proteção ao consumidor.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1782330389364-889dca412416?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjgyNTg3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1782330389364-889dca412416?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjgyNTg3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1782330389364-889dca412416?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjgyNTg3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1782330389364-889dca412416?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjgyNTg3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Fraudes Eletrônicas e Consequências no Direito Penal Brasileiro</title>
@@ -301,7 +466,9 @@
       <pubDate>Sat, 14 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda os tipos de fraudes digitais, a legislação aplicável e como proteger seus direitos e agir judicialmente.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1670392206557-1aede9bfd387?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjY3ODI4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1670392206557-1aede9bfd387?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjY3ODI4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1670392206557-1aede9bfd387?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjY3ODI4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1670392206557-1aede9bfd387?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjY3ODI4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Contratos Digitais e Sua Validade Jurídica no Brasil</title>
@@ -310,7 +477,9 @@
       <pubDate>Fri, 13 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda como funcionam os contratos digitais, os tipos de assinaturas eletrônicas, os requisitos de validade e como proteger seu negócio segundo a legislação brasileira.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1771789642845-bc6dd4d8f50e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjAyODU4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1771789642845-bc6dd4d8f50e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjAyODU4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1771789642845-bc6dd4d8f50e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjAyODU4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1771789642845-bc6dd4d8f50e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjAyODU4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Provas Digitais no Processo Judicial: Validade, Cadeia de Custódia e Aspectos Legais</title>
@@ -319,7 +488,9 @@
       <pubDate>Fri, 13 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda o papel das provas digitais nos processos judiciais, seus requisitos de validade jurídica, a relevância da cadeia de custódia e como preservá-las adequadamente.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1736196073961-877792084e15?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NTg1OTYwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1736196073961-877792084e15?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NTg1OTYwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1736196073961-877792084e15?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NTg1OTYwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1736196073961-877792084e15?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NTg1OTYwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Ataques virtuais e responsabilidade civil: saiba seus direitos e como obter indenização</title>
@@ -328,7 +499,9 @@
       <pubDate>Wed, 11 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda como funciona a responsabilidade civil em incidentes de segurança, vazamentos de dados e fraudes virtuais, além dos caminhos legais para obter ressarcimento.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NDMwODU0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NDMwODU0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NDMwODU0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NDMwODU0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Contratos de Software e Licenças de Uso: Guia Jurídico Prático e Proteção Legal</title>
@@ -337,7 +510,9 @@
       <pubDate>Wed, 11 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda os aspectos jurídicos dos contratos de software, licenças EULA, SaaS e direitos de autor. Proteja sua empresa e seus direitos com nosso guia completo.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1764432340198-c997e41fd8c7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NDEyNTEzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1764432340198-c997e41fd8c7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NDEyNTEzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1764432340198-c997e41fd8c7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NDEyNTEzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1764432340198-c997e41fd8c7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NDEyNTEzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Monitoramento de empregados e proteção de dados: limites legais e boas práticas</title>
@@ -346,7 +521,9 @@
       <pubDate>Tue, 10 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda os limites legais do monitoramento no trabalho e como a LGPD protege a privacidade dos colaboradores.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1633185075416-c9ef98858411?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MzQzMzA4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1633185075416-c9ef98858411?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MzQzMzA4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1633185075416-c9ef98858411?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MzQzMzA4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1633185075416-c9ef98858411?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MzQzMzA4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Golpes Digitais e Responsabilidade Jurídica das Plataformas: Direitos e Dever de Segurança</title>
@@ -355,7 +532,9 @@
       <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda a responsabilidade jurídica de bancos, redes sociais e marketplaces em golpes digitais. Saiba o que diz a lei e como buscar a devida reparação judicial.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1780723877280-753ce010ca3a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MjY2MjMyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1780723877280-753ce010ca3a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MjY2MjMyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1780723877280-753ce010ca3a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MjY2MjMyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1780723877280-753ce010ca3a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MjY2MjMyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Assinaturas Eletrônicas e Validade Jurídica nos Negócios Digitais</title>
@@ -364,7 +543,9 @@
       <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda como funcionam as assinaturas eletrônicas no Brasil, as diferenças entre modalidades e o que a legislação exige para a validade plena dos seus contratos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1757466762489-52fea38071ad?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MjQ4OTUwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1757466762489-52fea38071ad?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MjQ4OTUwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1757466762489-52fea38071ad?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MjQ4OTUwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1757466762489-52fea38071ad?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MjQ4OTUwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Remoção de Conteúdo Online e Responsabilidade das Plataformas: Guia Jurídico Completo</title>
@@ -373,7 +554,9 @@
       <pubDate>Sun, 08 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda a legislação brasileira sobre a remoção de conteúdos ofensivos na internet, a responsabilidade das redes sociais e os direitos previstos no Marco Civil da Internet e na LGPD.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1670392205249-f7144f72b8eb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MTYzMTU1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1670392205249-f7144f72b8eb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MTYzMTU1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1670392205249-f7144f72b8eb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MTYzMTU1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1670392205249-f7144f72b8eb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MTYzMTU1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Preservação de Provas Digitais em Conflitos Jurídicos: Guia Prático</title>
@@ -382,7 +565,9 @@
       <pubDate>Sun, 08 Nov 2026 15:00:00 GMT</pubDate>
       <description>Aprenda como preservar prints, e-mails e áudios com validade jurídica perante os tribunais. Entenda a importância da cadeia de custódia e as regras da LGPD e Marco Civil.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1718241905916-1f9786324de9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MTQ5NDYwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1718241905916-1f9786324de9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MTQ5NDYwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1718241905916-1f9786324de9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MTQ5NDYwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1718241905916-1f9786324de9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MTQ5NDYwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade de Marketplaces nas Relações de Consumo: Direitos e Deveres das Plataformas</title>
@@ -391,7 +576,9 @@
       <pubDate>Sat, 07 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda a responsabilidade jurídica dos marketplaces em falhas na entrega, defeitos e fraudes, conforme o Código de Defesa do Consumidor e a jurisprudência.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1575925241243-c92143b66005?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MDc2MDU5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1575925241243-c92143b66005?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MDc2MDU5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1575925241243-c92143b66005?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MDc2MDU5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1575925241243-c92143b66005?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MDc2MDU5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Contratos de software e licenças de uso: o que você precisa saber</title>
@@ -400,7 +587,9 @@
       <pubDate>Sat, 07 Nov 2026 15:00:00 GMT</pubDate>
       <description>Guia completo sobre cláusulas essenciais, direitos do consumidor, LGPD e boas práticas na contratação de software.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MDYyNjU2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MDYyNjU2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MDYyNjU2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MDYyNjU2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Crimes contra a honra praticados pela internet: legislação, provas e reparação</title>
@@ -409,7 +598,9 @@
       <pubDate>Fri, 06 Nov 2026 15:00:00 GMT</pubDate>
       <description>Guia jurídico completo sobre calúnia, difamação e injúria na internet. Saiba como identificar os crimes, coletar provas válidas e acionar a Justiça.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTk2MDAzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTk2MDAzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTk2MDAzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTk2MDAzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade dos provedores de internet no Brasil: direitos e deveres</title>
@@ -418,7 +609,9 @@
       <pubDate>Fri, 06 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda a responsabilidade civil e penal dos provedores de conexão e de aplicações, com base no Marco Civil, CDC e LGPD.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1718241905450-a26e6c964239?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTc5OTk0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1718241905450-a26e6c964239?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTc5OTk0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1718241905450-a26e6c964239?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTc5OTk0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1718241905450-a26e6c964239?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTc5OTk0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade de Marketplaces nas Relações de Consumo: Guia Completo</title>
@@ -427,7 +620,9 @@
       <pubDate>Thu, 05 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda quando os marketplaces respondem por falhas de entrega, produtos com defeito e golpes online, segundo o CDC e as decisões do STJ.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1763568258143-904ea924ac53?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTEyMzgyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1763568258143-904ea924ac53?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTEyMzgyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1763568258143-904ea924ac53?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTEyMzgyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1763568258143-904ea924ac53?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTEyMzgyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Invasão de Dispositivo Informático: Entenda o Crime e Suas Consequências Jurídicas</title>
@@ -436,7 +631,9 @@
       <pubDate>Wed, 04 Nov 2026 15:00:00 GMT</pubDate>
       <description>Descubra o que caracteriza o crime de invasão de dispositivo informático, as leis aplicáveis como a Lei Carolina Dieckmann e o que fazer se você for vítima de ataques cibernéticos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1641580550451-3a452effc5b7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzODI0NjkwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1641580550451-3a452effc5b7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzODI0NjkwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1641580550451-3a452effc5b7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzODI0NjkwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1641580550451-3a452effc5b7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzODI0NjkwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Remoção de conteúdo online e responsabilidade das plataformas: guia prático</title>
@@ -445,7 +642,9 @@
       <pubDate>Wed, 04 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda como funciona a remoção de conteúdos ilícitos, os deveres das plataformas e os direitos dos usuários segundo o Marco Civil, LGPD e CDC.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1756908992154-c8a89f5e517f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzODA4MTEwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1756908992154-c8a89f5e517f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzODA4MTEwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1756908992154-c8a89f5e517f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzODA4MTEwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1756908992154-c8a89f5e517f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzODA4MTEwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade por Conteúdo Ilícito na Internet: Regras, Plataformas e Reparação de Danos</title>
@@ -454,7 +653,9 @@
       <pubDate>Tue, 03 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda quem responde pela publicação de conteúdo ilícito na internet. Conheça as regras do Marco Civil, as exceções para remoção e como buscar indenização civil.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1606606767399-01e271823a2e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNzM3MzUyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1606606767399-01e271823a2e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNzM3MzUyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1606606767399-01e271823a2e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNzM3MzUyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1606606767399-01e271823a2e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNzM3MzUyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Remoção de Conteúdo Online e Responsabilidade das Plataformas: Guia Completo</title>
@@ -463,7 +664,9 @@
       <pubDate>Mon, 02 Nov 2026 15:00:00 GMT</pubDate>
       <description>Guia prático e jurídico sobre remoção de conteúdo ilícito na internet, responsabilidade das plataformas, Marco Civil da Internet, LGPD e jurisprudência atual.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1614064548306-51cd89c21764?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNjU4ODAzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1614064548306-51cd89c21764?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNjU4ODAzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1614064548306-51cd89c21764?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNjU4ODAzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1614064548306-51cd89c21764?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNjU4ODAzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Invasão de Dispositivo Informático: Aspectos Legais, Crimes e Consequências Jurídicas</title>
@@ -472,7 +675,9 @@
       <pubDate>Mon, 02 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda o crime de invasão de dispositivo informático (Art. 154-A do CP), suas consequências penais e cíveis, e como se proteger juridicamente no ambiente digital.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1595896424050-f70867364590?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNjQyMjE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1595896424050-f70867364590?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNjQyMjE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1595896424050-f70867364590?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNjQyMjE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1595896424050-f70867364590?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNjQyMjE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>E-Commerce e Direito de Arrependimento: Guia Prático dos Seus Direitos</title>
@@ -481,7 +686,9 @@
       <pubDate>Sun, 01 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda como funciona o direito de arrependimento em compras online, prazos de 7 dias, regras de frete de devolução e o que diz a jurisprudência.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNTU4NzgxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNTU4NzgxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNTU4NzgxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNTU4NzgxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Invasão de Dispositivo Informático: Consequências Jurídicas e Direitos da Vítima</title>
@@ -490,7 +697,9 @@
       <pubDate>Sun, 01 Nov 2026 15:00:00 GMT</pubDate>
       <description>Descubra o que é a invasão de dispositivo informático segundo o Artigo 154-A do Código Penal, as sanções aplicáveis, a responsabilidade civil e como agir ao ser vítima de crimes cibernéticos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1667372335962-5fd503a8ae5b?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNTQ0NzA5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1667372335962-5fd503a8ae5b?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNTQ0NzA5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1667372335962-5fd503a8ae5b?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNTQ0NzA5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1667372335962-5fd503a8ae5b?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNTQ0NzA5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade dos Marketplaces nas Relações de Consumo</title>
@@ -499,7 +708,9 @@
       <pubDate>Sat, 31 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda a responsabilidade civil e a solidariedade dos marketplaces em falhas de entrega, fraudes e defeitos de produtos no e-commerce.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNDcwMTY4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNDcwMTY4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNDcwMTY4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNDcwMTY4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Invasão de Dispositivo Informático: Crime, Direitos e Consequências Jurídicas</title>
@@ -508,7 +719,9 @@
       <pubDate>Sat, 31 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda o crime de invasão de dispositivo informático (Art. 154-A do CP), reparações cíveis, LGPD e o passo a passo para proteger seus direitos digitais em caso de ataques cibernéticos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1636054354111-620bb6a7d982?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNDU2NTgyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1636054354111-620bb6a7d982?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNDU2NTgyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1636054354111-620bb6a7d982?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNDU2NTgyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1636054354111-620bb6a7d982?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNDU2NTgyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade Civil por Danos na Internet: Direitos e Indenizações</title>
@@ -517,7 +730,9 @@
       <pubDate>Fri, 30 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda a responsabilidade civil por danos na internet, saiba como obter indenizações por calúnia, golpes e vazamento de dados, e aprenda a produzir provas válidas.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzg2NjQzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzg2NjQzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzg2NjQzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzg2NjQzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>E‑commerce e Direito de Arrependimento: Guia Completo para Consumidores e Lojistas</title>
@@ -526,7 +741,9 @@
       <pubDate>Fri, 30 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como funciona o direito de arrependimento nas compras online, prazos, devoluções, reembolsos e obrigações das plataformas segundo CDC, LGPD e jurisprudência.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1601571047421-64e17b56cbbd?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzcyMjI3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1601571047421-64e17b56cbbd?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzcyMjI3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1601571047421-64e17b56cbbd?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzcyMjI3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1601571047421-64e17b56cbbd?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzcyMjI3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Remoção de Conteúdo Online e Responsabilidade das Plataformas no Brasil</title>
@@ -535,7 +752,9 @@
       <pubDate>Thu, 29 Oct 2026 15:00:00 GMT</pubDate>
       <description>Guia completo sobre como remover publicações ofensivas e a responsabilidade civil das redes sociais segundo o Marco Civil da Internet e LGPD.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1678811326980-ea1b88cd9e8c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzAyMDI4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1678811326980-ea1b88cd9e8c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzAyMDI4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1678811326980-ea1b88cd9e8c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzAyMDI4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1678811326980-ea1b88cd9e8c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzAyMDI4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade por Conteúdo Ilícito na Internet: Direitos e Deveres</title>
@@ -544,7 +763,9 @@
       <pubDate>Thu, 29 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda quem responde pela publicação de conteúdo ilícito na internet, o papel das plataformas e como agir diante de ofensas, vazamentos e fake news.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1571818684035-c1afe7eab7f5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMjg2MjA1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1571818684035-c1afe7eab7f5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMjg2MjA1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1571818684035-c1afe7eab7f5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMjg2MjA1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1571818684035-c1afe7eab7f5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMjg2MjA1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Cyberbullying e Consequências Jurídicas no Brasil: Direitos, Penas e Como Agir</title>
@@ -553,7 +774,9 @@
       <pubDate>Wed, 28 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda as leis brasileiras sobre cyberbullying, a recente Lei 14.811/2024, as penas criminais, a reparação por danos morais e os passos jurídicos para vítimas e famílias.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1608742213509-815b97c30b36?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMjE1MDUzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1608742213509-815b97c30b36?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMjE1MDUzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1608742213509-815b97c30b36?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMjE1MDUzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1608742213509-815b97c30b36?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMjE1MDUzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Marco Civil da Internet: Seus Reflexos Práticos e Direitos Digitais</title>
@@ -562,7 +785,9 @@
       <pubDate>Wed, 28 Oct 2026 15:00:00 GMT</pubDate>
       <description>Compreenda o Marco Civil da Internet (Lei 12.965/14): neutralidade de rede, responsabilidade de plataformas, guarda de logs e proteção à privacidade.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1694340016914-e684a924f5b3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTk5NDEzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1694340016914-e684a924f5b3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTk5NDEzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1694340016914-e684a924f5b3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTk5NDEzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1694340016914-e684a924f5b3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTk5NDEzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Contratos de Software e Licenças de Uso: Guia Jurídico Completo para Empresas e Usuários</title>
@@ -571,7 +796,9 @@
       <pubDate>Tue, 27 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda as regras essenciais dos contratos de software, licenças de uso, SaaS e LGPD no Direito Digital brasileiro com a advogada especialista Lisomar Barbosa.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1589225992735-1c7ff828fedc?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTI4MzkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1589225992735-1c7ff828fedc?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTI4MzkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1589225992735-1c7ff828fedc?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTI4MzkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1589225992735-1c7ff828fedc?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTI4MzkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade Civil por Danos na Internet: Guia Completo dos Seus Direitos</title>
@@ -580,7 +807,9 @@
       <pubDate>Tue, 27 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como funciona a indenização por danos morais e materiais na internet segundo o Marco Civil, o Código Civil e o CDC. Saiba como agir e se proteger.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1589225992720-bae0fde0c592?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTEwMTM1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1589225992720-bae0fde0c592?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTEwMTM1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1589225992720-bae0fde0c592?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTEwMTM1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1589225992720-bae0fde0c592?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTEwMTM1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Contratos Digitais e sua Validade Jurídica: Guia Prático e Legal</title>
@@ -589,7 +818,9 @@
       <pubDate>Mon, 26 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda os requisitos legais para a validade dos contratos digitais, os tipos de assinatura eletrônica segundo a legislação e como proteger seus acordos virtuais.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1643302528919-2fa617888ab1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMDQzNzM2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1643302528919-2fa617888ab1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMDQzNzM2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1643302528919-2fa617888ab1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMDQzNzM2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1643302528919-2fa617888ab1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMDQzNzM2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Validade Jurídica das Assinaturas Eletrônicas em Contratos e Negócios</title>
@@ -598,7 +829,9 @@
       <pubDate>Mon, 26 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como funcionam as assinaturas eletrônicas no Brasil, os tipos previstos na Lei 14.063/2020 e como garantir a validade dos seus contratos digitais.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1694283798186-90d1459eef3f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMDI2Njc5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1694283798186-90d1459eef3f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMDI2Njc5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1694283798186-90d1459eef3f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMDI2Njc5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1694283798186-90d1459eef3f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMDI2Njc5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Fraudes Eletrônicas e o Direito Penal: Crimes, Riscos e Responsabilidades</title>
@@ -607,7 +840,9 @@
       <pubDate>Sun, 25 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como o Direito Penal brasileiro pune fraudes eletrônicas, quais são os crimes virtuais mais comuns e como buscar a reparação de prejuízos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1571818684035-c1afe7eab7f5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyOTQ5MDAyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1571818684035-c1afe7eab7f5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyOTQ5MDAyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1571818684035-c1afe7eab7f5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyOTQ5MDAyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1571818684035-c1afe7eab7f5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyOTQ5MDAyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>NFTs e Propriedade Intelectual: Guia Jurídico para o Mercado Digital</title>
@@ -616,7 +851,9 @@
       <pubDate>Sat, 24 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda o impacto dos NFTs nos direitos autorais no Brasil. Análise da Lei 9.610/98, CDC e LGPD com orientações práticas para criadores e investidores.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1692607431230-5fabd2b717cb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyODYxNzIyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1692607431230-5fabd2b717cb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyODYxNzIyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1692607431230-5fabd2b717cb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyODYxNzIyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1692607431230-5fabd2b717cb?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyODYxNzIyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Assédio digital e responsabilidade jurídica das plataformas</title>
@@ -625,7 +862,9 @@
       <pubDate>Sat, 24 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda os direitos das vítimas, a legislação aplicável e como responsabilizar plataformas por falhas na moderação de conteúdo abusivo.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1780723877285-5f8ae020f727?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyODQ1MjAxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1780723877285-5f8ae020f727?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyODQ1MjAxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1780723877285-5f8ae020f727?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyODQ1MjAxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1780723877285-5f8ae020f727?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyODQ1MjAxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Golpes digitais e a responsabilidade jurídica das plataformas de internet</title>
@@ -634,7 +873,9 @@
       <pubDate>Fri, 23 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda quando redes sociais, bancos e plataformas digitais devem indenizar vítimas de fraudes e golpes virtuais segundo a legislação e jurisprudência brasileira.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1542903660-eedba2cda473?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNzc4NzY5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1542903660-eedba2cda473?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNzc4NzY5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1542903660-eedba2cda473?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNzc4NzY5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1542903660-eedba2cda473?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNzc4NzY5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Revenge Porn e Tutela Jurídica da Vítima: Guia Completo sobre Direitos e Proteção Digital</title>
@@ -643,7 +884,9 @@
       <pubDate>Fri, 23 Oct 2026 15:00:00 GMT</pubDate>
       <description>Compreenda o enquadramento penal do vazamento de fotos e vídeos íntimos, como exigir a remoção de conteúdos na internet e buscar reparações financeiras pelos danos sofridos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1581193633211-42cf83aaa734?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNzYwOTI3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1581193633211-42cf83aaa734?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNzYwOTI3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1581193633211-42cf83aaa734?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNzYwOTI3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1581193633211-42cf83aaa734?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNzYwOTI3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Monitoramento de Empregados e Proteção de Dados: Limites Legais e LGPD</title>
@@ -652,7 +895,9 @@
       <pubDate>Thu, 22 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda os limites legais do monitoramento de empregados segundo a LGPD e CLT, direitos do trabalhador e como evitar abusos na fiscalização empresarial corporativa.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1579803167387-e9e0d40a9586?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNjc2MDI2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1579803167387-e9e0d40a9586?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNjc2MDI2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1579803167387-e9e0d40a9586?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNjc2MDI2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1579803167387-e9e0d40a9586?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNjc2MDI2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Provas digitais: importância e admissibilidade nos processos judiciais</title>
@@ -661,7 +906,9 @@
       <pubDate>Wed, 21 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como as provas digitais são tratadas pela legislação brasileira, quais critérios garantem sua validade e como advogados podem coletá-las e preservá-las com segurança.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1618058313199-9037610ec161?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNjA2OTE2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1618058313199-9037610ec161?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNjA2OTE2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1618058313199-9037610ec161?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNjA2OTE2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1618058313199-9037610ec161?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNjA2OTE2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Responsabilidade de marketplaces nas relações de consumo</title>
@@ -670,7 +917,9 @@
       <pubDate>Wed, 21 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como a legislação brasileira define a responsabilidade de marketplaces e quais direitos o consumidor possui ao comprar em plataformas digitais.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1782700573234-6ca95532a555?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNTg5NTQwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1782700573234-6ca95532a555?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNTg5NTQwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1782700573234-6ca95532a555?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNTg5NTQwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1782700573234-6ca95532a555?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNTg5NTQwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>O Marco Civil da Internet na Prática: Direitos, Deveres e Responsabilidades Digitais</title>
@@ -679,7 +928,9 @@
       <pubDate>Tue, 20 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda os reflexos práticos do Marco Civil da Internet no Brasil, a responsabilidade de redes sociais, remoção de conteúdos, guarda de logs e a proteção dos seus direitos digitais.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1537430548591-5006ebd2d8a1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNTAyOTA2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1537430548591-5006ebd2d8a1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNTAyOTA2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1537430548591-5006ebd2d8a1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNTAyOTA2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1537430548591-5006ebd2d8a1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNTAyOTA2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Preservação de Provas Digitais em Conflitos Jurídicos: Guia Prático e Legal</title>
@@ -688,7 +939,9 @@
       <pubDate>Mon, 19 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como preservar mensagens, e-mails e prints de forma válida perante a Justiça. Conheça as exigências legais, ata notarial, LGPD e cadeia de custódia.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1542024477705-da3c99571800?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNDIzNDMwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1542024477705-da3c99571800?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNDIzNDMwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1542024477705-da3c99571800?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNDIzNDMwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1542024477705-da3c99571800?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNDIzNDMwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Deepfake: responsabilidade civil e penal no Brasil</title>
@@ -697,7 +950,9 @@
       <pubDate>Sun, 18 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como a legislação brasileira trata a criação e disseminação de deepfakes, seus impactos nos direitos de imagem, privacidade e as sanções civis e penais aplicáveis.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1561148272-d0ef93ca98aa?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMzQzMDEwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1561148272-d0ef93ca98aa?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMzQzMDEwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1561148272-d0ef93ca98aa?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMzQzMDEwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1561148272-d0ef93ca98aa?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMzQzMDEwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Contratos digitais: validade jurídica e cuidados essenciais</title>
@@ -706,7 +961,9 @@
       <pubDate>Sun, 18 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda a validade dos contratos eletrônicos no Brasil, legislação aplicável e boas práticas para evitar riscos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1782221175646-9cbc0ef819fe?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMzI2NjgxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1782221175646-9cbc0ef819fe?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMzI2NjgxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1782221175646-9cbc0ef819fe?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMzI2NjgxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1782221175646-9cbc0ef819fe?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMzI2NjgxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Ataques Virtuais e Responsabilidade Civil: Guia dos Seus Direitos</title>
@@ -715,7 +972,9 @@
       <pubDate>Sat, 17 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como funciona a responsabilidade civil em ataques virtuais e vazamentos de dados no Brasil, e saiba como buscar indenização por danos morais e materiais.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMjU1ODM2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMjU1ODM2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMjU1ODM2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1569087682520-45253cc2e0ee?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMjU1ODM2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>NFTs e Propriedade Intelectual: Protegendo Direitos Autorais na Era Digital</title>
@@ -724,7 +983,9 @@
       <pubDate>Sat, 17 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda a relação jurídica entre NFTs, blockchain e direitos autorais no Brasil. Saiba o que você realmente adquire ao comprar um token não fungível no mercado digital.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1619551964399-dad708b59b8b?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMjM4NDc0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1619551964399-dad708b59b8b?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMjM4NDc0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1619551964399-dad708b59b8b?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMjM4NDc0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1619551964399-dad708b59b8b?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMjM4NDc0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Contratos de Software e Licenças de Uso: Guia Jurídico Prático</title>
@@ -733,7 +994,9 @@
       <pubDate>Fri, 16 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda as cláusulas essenciais, aspectos legais e riscos envolvidos nos contratos de software e licenças de uso segundo a legislação brasileira.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1607944023727-62f96d76b2d9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMTczMDEzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1607944023727-62f96d76b2d9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMTczMDEzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1607944023727-62f96d76b2d9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMTczMDEzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1607944023727-62f96d76b2d9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMTczMDEzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Revenge Porn e Tutela Jurídica da Vítima: Proteção, Direitos e Medidas Cabíveis</title>
@@ -742,7 +1005,9 @@
       <pubDate>Fri, 16 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como a legislação brasileira protege vítimas de revenge porn, quais são os crimes praticados, o papel do Marco Civil e como agir rapidamente para remover conteúdos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1771789642871-389d3ec88440?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMTU2Mjc3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1771789642871-389d3ec88440?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMTU2Mjc3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1771789642871-389d3ec88440?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMTU2Mjc3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1771789642871-389d3ec88440?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMTU2Mjc3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Revenge porn: como a lei protege a vítima e quais são os passos para buscar justiça</title>
@@ -751,7 +1016,9 @@
       <pubDate>Wed, 14 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda o que caracteriza o revenge porn, a tutela jurídica disponível e como agir para garantir seus direitos e obter reparação.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMDAxODE1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMDAxODE1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMDAxODE1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMDAxODE1fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Golpes digitais e responsabilidade das plataformas: o que você precisa saber</title>
@@ -760,7 +1027,9 @@
       <pubDate>Mon, 12 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como os golpes digitais funcionam, quais são as responsabilidades das plataformas e como se proteger conforme o CDC, LGPD e Marco Civil.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1616854675471-17b4fb2771b9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxODI2MTE5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1616854675471-17b4fb2771b9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxODI2MTE5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1616854675471-17b4fb2771b9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxODI2MTE5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1616854675471-17b4fb2771b9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxODI2MTE5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Estelionato Eletrônico e Direito Penal: Tipificação, Penas e Recuperação de Valores</title>
@@ -769,7 +1038,9 @@
       <pubDate>Sun, 11 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda o estelionato eletrônico no Direito Penal: as penas do Art. 171 § 2º-A, a jurisprudência, a responsabilidade dos bancos e como reaver prejuízos.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1790172068601-c192a0c1c0b5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNzQ0MDg0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1790172068601-c192a0c1c0b5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNzQ0MDg0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1790172068601-c192a0c1c0b5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNzQ0MDg0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1790172068601-c192a0c1c0b5?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNzQ0MDg0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Direito ao esquecimento na internet: limites e como exercer seus direitos</title>
@@ -778,7 +1049,9 @@
       <pubDate>Sun, 11 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda o direito ao esquecimento, sua base legal na LGPD e Marco Civil, os limites da remoção de conteúdo e como agir para proteger sua reputação online.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1645562249772-970ddfe33cd9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNzMwMjE0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1645562249772-970ddfe33cd9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNzMwMjE0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1645562249772-970ddfe33cd9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNzMwMjE0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1645562249772-970ddfe33cd9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNzMwMjE0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Stalking virtual: entenda as consequências jurídicas e como se proteger</title>
@@ -787,7 +1060,9 @@
       <pubDate>Sat, 10 Oct 2026 15:00:00 GMT</pubDate>
       <description>Artigo completo sobre stalking virtual, legislação aplicável, direitos da vítima e passos práticos para denunciar e prevenir.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1658909896496-3a9c405ca472?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNjU1ODI5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1658909896496-3a9c405ca472?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNjU1ODI5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1658909896496-3a9c405ca472?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNjU1ODI5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1658909896496-3a9c405ca472?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNjU1ODI5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Direito ao anonimato na internet: fundamentos, limites e proteção prática</title>
@@ -796,7 +1071,9 @@
       <pubDate>Sat, 10 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como a legislação brasileira garante o anonimato online, quais são suas exceções e como proteger sua identidade digital.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1643302528971-ecbe713ffb20?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNjQyMDUxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1643302528971-ecbe713ffb20?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNjQyMDUxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1643302528971-ecbe713ffb20?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNjQyMDUxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1643302528971-ecbe713ffb20?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNjQyMDUxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Estelionato eletrônico: análise penal e proteção ao consumidor</title>
@@ -805,7 +1082,9 @@
       <pubDate>Fri, 09 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda a tipificação, as modalidades e as defesas jurídicas contra o estelionato praticado por meios eletrônicos, com base no Código Penal, CDC, LGPD e jurisprudência atual.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1762267683517-6e9bc20675e9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNTczMjUyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1762267683517-6e9bc20675e9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNTczMjUyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1762267683517-6e9bc20675e9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNTczMjUyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1762267683517-6e9bc20675e9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNTczMjUyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Monitoramento de empregados e proteção de dados: direitos e limites legais</title>
@@ -814,7 +1093,9 @@
       <pubDate>Thu, 08 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como a LGPD, o CDC e o Marco Civil regulam o monitoramento no trabalho e quais cuidados a empresa deve tomar para evitar sanções.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1790746442364-1bb1046166a1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNDcyNzg5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1790746442364-1bb1046166a1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNDcyNzg5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1790746442364-1bb1046166a1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNDcyNzg5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1790746442364-1bb1046166a1?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNDcyNzg5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Marco Civil da Internet: reflexos práticos para usuários e empresas</title>
@@ -823,88 +1104,9 @@
       <pubDate>Wed, 07 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda como o Marco Civil da Internet impacta direitos, responsabilidades e a proteção de dados no dia a dia digital.</description>
       <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1652532466485-b4dba5ac64b2?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNDAyMjEyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
-    </item>
-    <item>
-      <title>Monitoramento de Empregados e Proteção de Dados: Limites Trabalhistas e a LGPD</title>
-      <link>https://www.lisomarbarbosa.adv.br/artigos/monitoramento-de-empregados-e-protecao-de-dados-limites-trabalhistas-e-a-lgpd</link>
-      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/monitoramento-de-empregados-e-protecao-de-dados-limites-trabalhistas-e-a-lgpd</guid>
-      <pubDate>Tue, 06 Oct 2026 15:00:00 GMT</pubDate>
-      <description>Entenda como a LGPD e a CLT regulam a vigilância no trabalho, protegendo a privacidade do empregado sem anular o poder diretivo do empregador.</description>
-      <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1555949963-aa79dcee981c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxMjk4MjE3fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
-    </item>
-    <item>
-      <title>Phishing e engenharia social: aspectos jurídicos e proteção do consumidor</title>
-      <link>https://www.lisomarbarbosa.adv.br/artigos/phishing-e-engenharia-social-aspectos-juridicos-e-protecao-do-consumidor</link>
-      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/phishing-e-engenharia-social-aspectos-juridicos-e-protecao-do-consumidor</guid>
-      <pubDate>Sun, 04 Oct 2026 15:00:00 GMT</pubDate>
-      <description>Entenda como a lei brasileira tipifica phishing, quais direitos você tem e como se proteger contra golpes de engenharia social.</description>
-      <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1768861812598-33dfaec89765?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxMTIxNjc0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
-    </item>
-    <item>
-      <title>Criptomoedas e Regulamentação Jurídica no Brasil: O Guia Completo para Investidores</title>
-      <link>https://www.lisomarbarbosa.adv.br/artigos/criptomoedas-e-regulamentacao-juridica-no-brasil-o-guia-completo-para-investidores</link>
-      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/criptomoedas-e-regulamentacao-juridica-no-brasil-o-guia-completo-para-investidores</guid>
-      <pubDate>Sat, 03 Oct 2026 15:00:00 GMT</pubDate>
-      <description>Entenda as leis de criptomoedas no Brasil, o Marco Legal (Lei 14.478/2022), regulação da Receita Federal, CDC, LGPD e como proteger seus investimentos.</description>
-      <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1585079374502-415f8516dcc3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxMDQ5NDY2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
-    </item>
-    <item>
-      <title>Cyberbullying no Brasil: aspectos legais e proteção das vítimas</title>
-      <link>https://www.lisomarbarbosa.adv.br/artigos/cyberbullying-no-brasil-aspectos-legais-e-protecao-das-vitimas</link>
-      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/cyberbullying-no-brasil-aspectos-legais-e-protecao-das-vitimas</guid>
-      <pubDate>Sat, 03 Oct 2026 15:00:00 GMT</pubDate>
-      <description>Entenda as consequências jurídicas do cyberbullying, leis aplicáveis e como proteger seus direitos online.</description>
-      <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1758399743449-e87b218fa63c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxMDMzMDE5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
-    </item>
-    <item>
-      <title>Fraudes bancárias digitais: responsabilidade civil e como se proteger</title>
-      <link>https://www.lisomarbarbosa.adv.br/artigos/fraudes-bancarias-digitais-responsabilidade-civil-e-como-se-proteger</link>
-      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/fraudes-bancarias-digitais-responsabilidade-civil-e-como-se-proteger</guid>
-      <pubDate>Fri, 02 Oct 2026 15:00:00 GMT</pubDate>
-      <description>Entenda como funcionam as fraudes bancárias digitais, quem pode ser responsabilizado e quais medidas tomar para se proteger.</description>
-      <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1581087724694-14c17b0c17fc?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwOTY3NDUyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
-    </item>
-    <item>
-      <title>Responsabilidade civil por danos causados na internet: guia prático</title>
-      <link>https://www.lisomarbarbosa.adv.br/artigos/responsabilidade-civil-por-danos-causados-na-internet-guia-pratico</link>
-      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/responsabilidade-civil-por-danos-causados-na-internet-guia-pratico</guid>
-      <pubDate>Wed, 30 Sep 2026 15:00:00 GMT</pubDate>
-      <description>Entenda como a legislação brasileira responsabiliza provedores, plataformas e usuários por danos online, com exemplos de jurisprudência e passos para proteger seus direitos.</description>
-      <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1773245148743-c13c3b42095e?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwNzk0NjQwfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
-    </item>
-    <item>
-      <title>Stalking virtual: direitos, legislação e como se proteger</title>
-      <link>https://www.lisomarbarbosa.adv.br/artigos/stalking-virtual-direitos-legislacao-e-como-se-proteger</link>
-      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/stalking-virtual-direitos-legislacao-e-como-se-proteger</guid>
-      <pubDate>Wed, 30 Sep 2026 15:00:00 GMT</pubDate>
-      <description>Entenda o que configura stalking online, as penas previstas no Código Penal e na LGPD, e passos práticos para denunciar e se proteger.</description>
-      <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1787676205159-aed31d4e142b?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwNzc5NDA5fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
-    </item>
-    <item>
-      <title>Fraudes eletrônicas: como o Direito Penal protege vítimas e responsabiliza autores</title>
-      <link>https://www.lisomarbarbosa.adv.br/artigos/fraudes-eletronicas-como-o-direito-penal-protege-vitimas-e-responsabiliza-autores</link>
-      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/fraudes-eletronicas-como-o-direito-penal-protege-vitimas-e-responsabiliza-autores</guid>
-      <pubDate>Sun, 27 Sep 2026 15:00:00 GMT</pubDate>
-      <description>Entenda os tipos de fraudes eletrônicas, as penas previstas no Código Penal e as medidas de prevenção e ação para quem foi vítima.</description>
-      <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1760548425298-22aa4b60fc16?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwNTE2Mzg4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
-    </item>
-    <item>
-      <title>Provas digitais: relevância e cuidados em processos judiciais</title>
-      <link>https://www.lisomarbarbosa.adv.br/artigos/provas-digitais-relevancia-e-cuidados-em-processos-judiciais</link>
-      <guid isPermaLink="true">https://www.lisomarbarbosa.adv.br/artigos/provas-digitais-relevancia-e-cuidados-em-processos-judiciais</guid>
-      <pubDate>Sat, 26 Sep 2026 15:00:00 GMT</pubDate>
-      <description>Entenda como as provas digitais são admitidas, preservadas e valorizadas nos tribunais brasileiros, com base na LGPD, Marco Civil e jurisprudência.</description>
-      <category>Direito Digital</category>
-      <media:content url="https://images.unsplash.com/photo-1618385455730-2571c38966b7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwNDQ0MDM4fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" />
+      <enclosure url="https://images.unsplash.com/photo-1652532466485-b4dba5ac64b2?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNDAyMjEyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1652532466485-b4dba5ac64b2?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNDAyMjEyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1652532466485-b4dba5ac64b2?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNDAyMjEyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
   </channel>
 </rss>
