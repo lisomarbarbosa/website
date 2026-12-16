@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'comandos-ocultos-ia-peticoes-tribunais-punem',
+    title: 'Comandos ocultos para IA em petições já rendem multa: tribunais punem a frase que o juiz não vê',
+    excerpt: 'Levantamento encontrou 31 decisões sobre comandos ocultos para IA em petições, com 21 condenações, multas e ofícios para OAB e Ministério Público. Entenda como funciona a frase invisível, quando ela é fraude e quando é só erro técnico.',
+    date: '2026-12-15',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'nubank-condenado-ressarcir-vitima-golpe-falso-advogado',
     title: 'Nubank é condenado a ressarcir vítima do golpe do falso advogado: alerta genérico não basta',
     excerpt: 'A Justiça de Goiás condenou o Nubank a restituir R$ 4.744,84 a consumidora de 64 anos vítima do golpe do falso advogado, porque o banco detectou operações fora do perfil e não impediu. Entenda por que alerta genérico e reconhecimento facial não bastaram.',
