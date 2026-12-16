@@ -6,15 +6,15 @@
 
 ---
 
-## 📄 comandos-ocultos-ia-peticoes-tribunais-punem.ts
+## 📄 extensoes-maliciosas-firefox-banco-brasil-suporte-falso.ts
 
-**Caminho:** `src/content/blog/comandos-ocultos-ia-peticoes-tribunais-punem.ts`
+**Caminho:** `src/content/blog/extensoes-maliciosas-firefox-banco-brasil-suporte-falso.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
-| — | — | Nenhuma referência legislativa detectada neste arquivo |
+| Lei nº 8.078/1990 (CDC) | ✅ Vigente | — |
 
-**Leis detectadas:** 0 | **Problemas:** 0
+**Leis detectadas:** 1 | **Problemas:** 0
 
 ---
 
@@ -23,6 +23,6 @@
 | Métrica | Valor |
 |---|---|
 | Arquivos auditados | 1 |
-| Referências legislativas encontradas | 0 |
+| Referências legislativas encontradas | 1 |
 | Problemas identificados | 0 |
 | Status geral | ✅ Aprovado |
