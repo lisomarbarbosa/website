@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'marco-legal-ia-urgencia-camara-pl-2338-o-que-muda',
+    title: 'Câmara aprova urgência do Marco Legal da IA por 298 a 154: o que muda para quem usa inteligência artificial',
+    excerpt: 'A Câmara aprovou a urgência do PL 2.338/2023, o Marco Legal da IA, por 298 votos a 154, sem aprovar ainda o conteúdo da lei. Entenda o que prevê o texto do Senado, o que já vale pela LGPD e o que acompanhar no parecer do relator.',
+    date: '2026-12-17',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'extensoes-maliciosas-firefox-banco-brasil-suporte-falso',
     title: '19 extensões maliciosas do Firefox roubavam senha de clientes do Banco do Brasil: suporte que manda instalar é golpe',
     excerpt: 'Relatório da Socket encontrou 19 extensões maliciosas na loja oficial do Firefox roubando senha, cookies de sessão e códigos de clientes empresariais do Banco do Brasil, com tela falsa dentro do site verdadeiro. O banco afirma que nunca manda instalar extensão. Entenda o golpe e o que fazer se a empresa instalou.',
