@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'operacao-kryptonita-pf-criptoativos-54-milhoes-rendimento',
+    title: 'Operação Kryptonita: PF investiga esquema com criptoativos que movimentou cerca de R$ 54 milhões',
+    excerpt: 'A Polícia Federal deflagrou a Operação Kryptonita contra suspeitas de fraudes financeiras, lavagem de dinheiro e evasão de divisas com criptoativos. A estrutura investigada movimentou cerca de R$ 54 milhões, com promessa de administração profissional e rendimentos elevados. Entenda o sinal da carteira que só recebia e o que diz a lei.',
+    date: '2026-12-18',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'marco-legal-ia-urgencia-camara-pl-2338-o-que-muda',
     title: 'Câmara aprova urgência do Marco Legal da IA por 298 a 154: o que muda para quem usa inteligência artificial',
     excerpt: 'A Câmara aprovou a urgência do PL 2.338/2023, o Marco Legal da IA, por 298 votos a 154, sem aprovar ainda o conteúdo da lei. Entenda o que prevê o texto do Senado, o que já vale pela LGPD e o que acompanhar no parecer do relator.',
