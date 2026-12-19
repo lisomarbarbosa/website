@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'golpe-falsa-taxa-embarque-gol-whatsapp-dados-vazados',
+    title: 'Golpe da falsa taxa de embarque usa dados reais de passageiros no WhatsApp: como se proteger',
+    excerpt: 'Criminosos usam dados reais de reservas para cobrar uma falsa taxa de embarque de cerca de R$ 50 pelo WhatsApp, com prazo de duas horas e ameaça de bloqueio do voo. A Gol esclareceu que não cobra taxa por aplicativo de conversa. Entenda como o golpe funciona, o que diz a LGPD e o que fazer se você já pagou o Pix.',
+    date: '2026-12-19',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'operacao-kryptonita-pf-criptoativos-54-milhoes-rendimento',
     title: 'Operação Kryptonita: PF investiga esquema com criptoativos que movimentou cerca de R$ 54 milhões',
     excerpt: 'A Polícia Federal deflagrou a Operação Kryptonita contra suspeitas de fraudes financeiras, lavagem de dinheiro e evasão de divisas com criptoativos. A estrutura investigada movimentou cerca de R$ 54 milhões, com promessa de administração profissional e rendimentos elevados. Entenda o sinal da carteira que só recebia e o que diz a lei.',
