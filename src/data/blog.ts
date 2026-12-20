@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'pl-4932-segregacao-patrimonial-criptoativos-sancao',
+    title: 'Senado aprova separar o dinheiro do cliente nas corretoras de cripto: PL 4.932/2023 vai à sanção',
+    excerpt: 'O Senado aprovou o PL 4.932/2023, que separa o dinheiro e os criptoativos dos clientes do patrimônio das corretoras, e enviou o texto à sanção presidencial. Ainda não é lei. Entenda o que muda na falência, a conta individualizada, os derivativos e por que segregação não é garantia tipo FGC.',
+    date: '2026-12-20',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'golpe-falsa-taxa-embarque-gol-whatsapp-dados-vazados',
     title: 'Golpe da falsa taxa de embarque usa dados reais de passageiros no WhatsApp: como se proteger',
     excerpt: 'Criminosos usam dados reais de reservas para cobrar uma falsa taxa de embarque de cerca de R$ 50 pelo WhatsApp, com prazo de duas horas e ameaça de bloqueio do voo. A Gol esclareceu que não cobra taxa por aplicativo de conversa. Entenda como o golpe funciona, o que diz a LGPD e o que fazer se você já pagou o Pix.',
