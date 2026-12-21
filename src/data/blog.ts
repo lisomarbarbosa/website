@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'marco-legal-ia-votacao-hoje-texto-mudou-81-por-cento',
+    title: 'Marco Legal da IA: votação adiada para fevereiro com texto 81% diferente do Senado',
+    excerpt: 'A Câmara adiou para o início de fevereiro de 2027 a votação do PL 2.338/2023, Marco Legal da IA. Análise do ITS-Rio aponta que 81% do texto aprovado pelo Senado foi alterado ou suprimido no substitutivo da Câmara, com multa de até 2% do faturamento global sem teto e prazo de adaptação de 12 meses. Ainda não é lei.',
+    date: '2026-12-21',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'pl-4932-segregacao-patrimonial-criptoativos-sancao',
     title: 'Senado aprova separar o dinheiro do cliente nas corretoras de cripto: PL 4.932/2023 vai à sanção',
     excerpt: 'O Senado aprovou o PL 4.932/2023, que separa o dinheiro e os criptoativos dos clientes do patrimônio das corretoras, e enviou o texto à sanção presidencial. Ainda não é lei. Entenda o que muda na falência, a conta individualizada, os derivativos e por que segregação não é garantia tipo FGC.',
