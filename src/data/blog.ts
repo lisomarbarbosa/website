@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'concurso-anpd-primeiro-edital-50-vagas-o-que-muda',
+    title: 'Primeiro concurso da ANPD: edital com 50 vagas e salário de R$ 17.726,42 muda o jogo da LGPD',
+    excerpt: 'A ANPD publicou em 21 de dezembro de 2026 o edital do primeiro concurso da sua história: 50 vagas imediatas de Especialista em Regulação de Proteção de Dados, remuneração inicial de R$ 17.726,42, inscrições de 28 de dezembro a 25 de janeiro no Cebraspe e provas em 18 de abril de 2027. Entenda o que muda para empresas e titulares.',
+    date: '2026-12-22',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'marco-legal-ia-votacao-hoje-texto-mudou-81-por-cento',
     title: 'Marco Legal da IA: votação adiada para fevereiro com texto 81% diferente do Senado',
     excerpt: 'A Câmara adiou para o início de fevereiro de 2027 a votação do PL 2.338/2023, Marco Legal da IA. Análise do ITS-Rio aponta que 81% do texto aprovado pelo Senado foi alterado ou suprimido no substitutivo da Câmara, com multa de até 2% do faturamento global sem teto e prazo de adaptação de 12 meses. Ainda não é lei.',
