@@ -6,7 +6,7 @@ export const organizationSchema = {
   "@id": `${SITE_URL}/#legalservice`,
   name: "Lisomar Barbosa Advocacia",
   alternateName: "Lisomar Barbosa | Direito Digital",
-  url: SITE_URL,
+  url: `${SITE_URL}/`,
   logo: `${SITE_URL}/favicon.png`,
   image: `${SITE_URL}/og.webp`,
   description:
@@ -72,12 +72,12 @@ export function buildArticleSchema({
     author: {
       "@type": "Person",
       name: "Lisomar Barbosa",
-      url: SITE_URL,
+      url: `${SITE_URL}/`,
     },
     publisher: {
       "@type": "Organization",
       name: "Lisomar Barbosa Advocacia",
-      url: SITE_URL,
+      url: `${SITE_URL}/`,
       logo: {
         "@type": "ImageObject",
         url: `${SITE_URL}/favicon.png`,

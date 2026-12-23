@@ -53,13 +53,24 @@ function page({ title, description, url, image, type, date, bodyHtml, schema }) 
   setMeta('property', 'og:title', title);
   setMeta('property', 'og:description', description);
   setMeta('property', 'og:url', url);
-  if (image) setMeta('property', 'og:image', image);
+  if (image) {
+    setMeta('property', 'og:image', image);
+    setMeta('property', 'og:image:secure_url', image);
+    if (!image.includes('/og.webp')) {
+      html = html.replace(/<meta\s+property="og:image:(?:type|width|height)"[\s\S]*?\/>\s*/g, '');
+    }
+  }
   setMeta('name', 'twitter:title', title);
   setMeta('name', 'twitter:description', description);
   if (image) setMeta('name', 'twitter:image', image);
+  const canonical = `<link rel="canonical" href="${url}" />`;
+  html = /<link\s+rel="canonical"[\s\S]*?\/>/.test(html)
+    ? html.replace(/<link\s+rel="canonical"[\s\S]*?\/>/, canonical)
+    : html.replace('</head>', `${canonical}\n</head>`);
+  if (!/<meta\s+name="robots"/.test(html)) {
+    html = html.replace('</head>', '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />\n</head>');
+  }
   const extra = [
-    `<link rel="canonical" href="${url}" />`,
-    '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />',
     date ? `<meta property="article:published_time" content="${date}" />` : '',
     schema ? `<script type="application/ld+json">${JSON.stringify(schema)}</script>` : '',
   ].filter(Boolean).join('\n');
@@ -78,13 +89,23 @@ for (const post of posts) {
     if (m) content = m[1].replace(/\\`/g, '`').replace(/\\\$\{/g, '${');
   }
   const url = `${SITE}/artigos/${post.slug}`;
-  const body = `<main><article><h1>${esc(post.title)}</h1><p>${esc(post.excerpt)}</p>${mdToHtml(content)}<p><a href="${SITE}/blog">Todos os artigos</a> · <a href="${SITE}/">Lisomar Barbosa, Direito Digital</a></p></article></main>`;
+  const contentWithoutDuplicateTitle = content.replace(/^\s*#\s+[^\n]+\n+/, '');
+  const related = posts
+    .filter(p => p.slug !== post.slug && p.category === post.category)
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .slice(0, 3);
+  const relatedHtml = related.length
+    ? `<nav aria-label="Artigos relacionados"><h2>Artigos relacionados</h2><ul>${related.map(p => `<li><a href="${SITE}/artigos/${p.slug}">${esc(p.title)}</a></li>`).join('')}</ul></nav>`
+    : '';
+  const body = `<main><article><h1>${esc(post.title)}</h1><p>${esc(post.excerpt)}</p>${mdToHtml(contentWithoutDuplicateTitle)}${relatedHtml}<p><a href="${SITE}/blog">Todos os artigos</a> · <a href="${SITE}/">Lisomar Barbosa, Direito Digital</a></p></article></main>`;
   const schema = {
-    '@context': 'https://schema.org', '@type': 'Article', headline: post.title,
-    description: post.excerpt, image: post.image, datePublished: post.date,
-    author: { '@type': 'Person', name: 'Lisomar Barbosa' },
-    publisher: { '@type': 'Organization', name: 'Lisomar Barbosa Advocacia' },
-    mainEntityOfPage: url,
+    '@context': 'https://schema.org', '@type': 'Article', '@id': `${url}#article`,
+    headline: post.title, description: post.excerpt, image: [post.image],
+    datePublished: post.date, dateModified: post.date, inLanguage: 'pt-BR',
+    author: { '@type': 'Person', name: 'Lisomar Barbosa', url: `${SITE}/` },
+    publisher: { '@type': 'Organization', name: 'Lisomar Barbosa Advocacia', url: `${SITE}/`,
+      logo: { '@type': 'ImageObject', url: `${SITE}/favicon.png` } },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
   };
   const dir = path.join(DIST, 'artigos', post.slug);
   fs.mkdirSync(dir, { recursive: true });
@@ -102,6 +123,23 @@ fs.writeFileSync(path.join(DIST, 'blog', 'index.html'), page({
   title: 'Blog de Direito Digital | Lisomar Barbosa',
   description: 'Artigos sobre LGPD, golpes digitais, crimes cibernéticos, criptoativos e recuperação de redes sociais.',
   url: `${SITE}/blog`, type: 'website', bodyHtml: blogBody,
+  schema: {
+    '@context': 'https://schema.org', '@type': 'Blog', '@id': `${SITE}/blog#blog`,
+    name: 'Blog de Direito Digital | Lisomar Barbosa', url: `${SITE}/blog`,
+    description: 'Artigos sobre LGPD, golpes digitais, crimes cibernéticos, criptoativos e recuperação de redes sociais.',
+    inLanguage: 'pt-BR',
+    publisher: { '@type': 'Organization', name: 'Lisomar Barbosa Advocacia', url: `${SITE}/` },
+  },
 }));
 
-console.log(`Prerender: ${count} artigos + blog em HTML estatico`);
+// Home com conteudo e links internos legiveis sem JavaScript.
+// O React substitui este bloco ao carregar, sem mudar o visual final.
+const latest = [...posts].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 10);
+const homeBody = `<main><h1>Lisomar Barbosa, Advocacia em Direito Digital e Proteção de Dados</h1><p>Advocacia especializada em Direito Digital, LGPD, proteção de dados, crimes cibernéticos e consultoria estratégica.</p><p><a href="${SITE}/blog">Blog de Direito Digital</a></p><h2>Artigos recentes</h2><ul>${latest.map(p => `<li><a href="${SITE}/artigos/${p.slug}">${esc(p.title)}</a></li>`).join('')}</ul></main>`;
+fs.writeFileSync(path.join(DIST, 'index.html'), page({
+  title: 'Lisomar Barbosa | Advocacia em Direito Digital e Proteção de Dados',
+  description: 'Advocacia especializada em Direito Digital, LGPD, proteção de dados, crimes cibernéticos e consultoria estratégica. Atuação moderna e tecnológica.',
+  url: `${SITE}/`, image: `${SITE}/og.webp?v=4`, type: 'website', bodyHtml: homeBody,
+}));
+
+console.log(`Prerender: ${count} artigos + blog + home em HTML estatico`);

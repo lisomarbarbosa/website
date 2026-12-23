@@ -2,6 +2,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "framework": "vite",
+  "trailingSlash": false,
   "headers": [
     {
       "source": "/sitemap.xml",
@@ -17,6 +18,19 @@
     {
       "source": "/((?!sitemap\\.xml$).*)",
       "destination": "/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "lisomarbarbosa.adv.br"
+        }
+      ],
+      "destination": "https://www.lisomarbarbosa.adv.br/:path*",
+      "permanent": true
     }
   ]
 }
