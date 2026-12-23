@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'clickbus-neon-vazamento-dados-cpf-pix-o-que-fazer',
+    title: 'ClickBus e Neon no mesmo dia: o que vazou, o que não vazou e como não cair no golpe seguinte',
+    excerpt: 'Em 22 de dezembro de 2026, a ClickBus confirmou ataque com nome, e-mail, CPF e, para uma parcela menor, dados de reembolso e parte do cartão, sem número completo nem CVV, e a passagem continua válida. No mesmo dia, o Banco Central avisou que dados de 471.843 chaves Pix da Neon ficaram expostos, sem senhas nem saldos. Entenda o risco e o que fazer.',
+    date: '2026-12-23',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'concurso-anpd-primeiro-edital-50-vagas-o-que-muda',
     title: 'Primeiro concurso da ANPD: edital com 50 vagas e salário de R$ 17.726,42 muda o jogo da LGPD',
     excerpt: 'A ANPD publicou em 21 de dezembro de 2026 o edital do primeiro concurso da sua história: 50 vagas imediatas de Especialista em Regulação de Proteção de Dados, remuneração inicial de R$ 17.726,42, inscrições de 28 de dezembro a 25 de janeiro no Cebraspe e provas em 18 de abril de 2027. Entenda o que muda para empresas e titulares.',
