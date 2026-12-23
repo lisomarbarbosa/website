@@ -20,23 +20,33 @@ if (missingContent.length > 0) {
   throw new Error(`Published articles are missing content modules: ${missingContent.join(', ')}`);
 }
 
+const articleDates = new Map(
+  [...blogData.matchAll(/\{\s*slug:\s*'([^']+)'[\s\S]*?date:\s*'([^']+)'/g)]
+    .map(([, slug, date]) => [slug, date])
+);
+const latestArticleDate = [...articleDates.values()].sort().at(-1);
 const urls = [
-  BASE_URL,
-  `${BASE_URL}/blog`,
-  `${BASE_URL}/lgpd`,
-  `${BASE_URL}/termos-de-uso`,
-  `${BASE_URL}/politica-de-privacidade`,
-  ...blogSlugs.map(slug => `${BASE_URL}/artigos/${slug}`)
+  { loc: `${BASE_URL}/`, lastmod: latestArticleDate, changefreq: 'weekly', priority: '1.0' },
+  { loc: `${BASE_URL}/blog`, lastmod: latestArticleDate, changefreq: 'daily', priority: '0.9' },
+  { loc: `${BASE_URL}/lgpd`, lastmod: '2026-12-05', changefreq: 'monthly', priority: '0.5' },
+  { loc: `${BASE_URL}/termos-de-uso`, lastmod: '2026-12-05', changefreq: 'monthly', priority: '0.5' },
+  { loc: `${BASE_URL}/politica-de-privacidade`, lastmod: '2026-12-05', changefreq: 'monthly', priority: '0.5' },
+  ...blogSlugs.map(slug => ({
+    loc: `${BASE_URL}/artigos/${slug}`,
+    lastmod: articleDates.get(slug),
+    changefreq: 'monthly',
+    priority: '0.8',
+  }))
 ];
 
 // Cria sitemap XML
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(url => `  <url>
-    <loc>${url}</loc>
-    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>${url.loc}</loc>
+    <lastmod>${url.lastmod}</lastmod>
+    <changefreq>${url.changefreq}</changefreq>
+    <priority>${url.priority}</priority>
   </url>`).join('\n')}
 </urlset>`;
 

@@ -44,10 +44,11 @@ function extractText(children: React.ReactNode): string {
 }
 
 const articleComponents: Components = {
+  // O titulo da pagina ja e o unico H1. O H1 repetido no Markdown vira H2.
   h1: ({ children }) => (
-    <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground mb-6 leading-tight">
+    <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-foreground mt-10 mb-6 leading-tight">
       {children}
-    </h1>
+    </h2>
   ),
 
   h2: ({ children }) => {

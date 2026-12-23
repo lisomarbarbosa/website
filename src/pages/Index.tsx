@@ -18,12 +18,12 @@ const Index = () => {
       <Helmet>
         <title>Lisomar Barbosa | Direito Digital e Proteção de Dados</title>
         <meta name="description" content="Advogado especialista em Direito Digital, LGPD e Proteção de Dados. Remoção de conteúdo, reputação online e segurança digital em Belém e online." />
-        <link rel="canonical" href="https://www.lisomarbarbosa.adv.br" />
+        <link rel="canonical" href="https://www.lisomarbarbosa.adv.br/" />
         <meta name="robots" content="index, follow" />
 
         <meta property="og:site_name" content="Lisomar Barbosa | Direito Digital" />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://www.lisomarbarbosa.adv.br" />
+        <meta property="og:url" content="https://www.lisomarbarbosa.adv.br/" />
         <meta property="og:image" content="https://www.lisomarbarbosa.adv.br/og.webp" />
         <meta property="og:title" content="Lisomar Barbosa | Direito Digital e Proteção de Dados" />
         <meta property="og:description" content="Advogado especialista em Direito Digital, LGPD e Proteção de Dados. Remoção de conteúdo, reputação online e segurança digital em Belém e online." />
