@@ -11,6 +11,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'ransomware-radioterapia-unicamp-sessoes-remarcadas-lgpd',
+    title: 'Ransomware trava radioterapia da Unicamp e remarca sessões: sem vazamento, o dano já aconteceu',
+    excerpt: 'Um ransomware atingiu em 20 de dezembro de 2026 um computador ligado ao sistema de radioterapia do Hospital da Mulher da Unicamp, em Campinas, e sessões marcadas de 21 a 23 de dezembro foram remarcadas. Segundo a Unicamp, o sistema foi restaurado com cópias de segurança, sem perda definitiva nem vazamento de dados e sem prejuízo ao planejamento clínico. Entenda o que a LGPD exige quando o dado de saúde trava.',
+    date: '2026-12-24',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&ixlib=rb-4.1.0&q=80&w=1080',
+  },
+
+  {
     slug: 'clickbus-neon-vazamento-dados-cpf-pix-o-que-fazer',
     title: 'ClickBus e Neon no mesmo dia: o que vazou, o que não vazou e como não cair no golpe seguinte',
     excerpt: 'Em 22 de dezembro de 2026, a ClickBus confirmou ataque com nome, e-mail, CPF e, para uma parcela menor, dados de reembolso e parte do cartão, sem número completo nem CVV, e a passagem continua válida. No mesmo dia, o Banco Central avisou que dados de 471.843 chaves Pix da Neon ficaram expostos, sem senhas nem saldos. Entenda o risco e o que fazer.',
