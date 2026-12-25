@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Falsa central do banco">
+  <title>Falsa central do banco</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#131720"/>
+      <stop offset="1" stop-color="#311D4D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+    <circle cx="35" cy="106" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="953" cy="404" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="591" cy="230" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="597" cy="98" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="875" cy="22" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="369" cy="370" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1079" cy="362" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="877" cy="338" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="979" cy="240" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="137" cy="300" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="671" cy="442" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="5" cy="592" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="907" cy="442" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="673" cy="230" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="551" cy="2" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="941" cy="320" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="851" cy="312" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1001" cy="538" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="415" cy="392" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1093" cy="466" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="683" cy="372" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="465" cy="12" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="151" cy="452" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="365" cy="98" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="579" cy="316" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="121" cy="522" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1119" cy="432" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="757" cy="548" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1051" cy="434" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="689" cy="164" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="119" cy="536" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="557" cy="514" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="163" cy="436" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1033" cy="410" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1167" cy="16" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="69" cy="40" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="955" cy="204" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="401" cy="96" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="55" cy="478" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="301" cy="626" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1027" cy="346" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="489" cy="414" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="847" cy="22" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="773" cy="100" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="427" cy="534" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="465" cy="492" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="135" cy="306" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="797" cy="522" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="755" cy="390" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="633" cy="218" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="975" cy="398" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="725" cy="110" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="539" cy="322" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="689" cy="326" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="583" cy="530" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="957" cy="364" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="35" cy="616" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="265" cy="276" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1151" cy="338" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="485" cy="234" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1035" cy="340" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="129" cy="70" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="631" cy="54" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="189" cy="180" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="707" cy="450" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="169" cy="236" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="495" cy="604" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="517" cy="344" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="635" cy="4" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="225" cy="472" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="951" cy="368" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="109" cy="542" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="355" cy="506" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="313" cy="356" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="495" cy="158" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="229" cy="304" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="523" cy="444" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="945" cy="94" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="359" cy="64" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="269" cy="596" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="99" cy="488" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="793" cy="184" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="303" cy="0" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="965" cy="38" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="843" cy="270" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="737" cy="6" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="151" cy="170" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="653" cy="256" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="739" cy="508" r="2" fill="#B886EA" opacity="0.27"/>
+  <circle cx="377" cy="476" r="4" fill="#B886EA" opacity="0.27"/>
+  <circle cx="930" cy="290" r="150" fill="none" stroke="#B886EA" stroke-width="10"/>
+  <rect x="882" y="185" width="96" height="210" rx="22" fill="none" stroke="#B886EA" stroke-width="12"/>
+  <line x1="882" y1="220" x2="978" y2="220" stroke="#B886EA" stroke-width="8"/>
+  <circle cx="930" cy="372" r="10" fill="#B886EA"/>
+    <text x="70" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="bold" fill="#B886EA">DIREITO DIGITAL</text>
+  <text x="70" y="214" font-family="DejaVu Sans, Arial, sans-serif" font-size="64" font-weight="bold" fill="#FFFFFF">Falsa central do</text>
+  <text x="70" y="292" font-family="DejaVu Sans, Arial, sans-serif" font-size="64" font-weight="bold" fill="#FFFFFF">banco</text>
+  <text x="70" y="570" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" fill="#C8D2E1">lisomarbarbosa.adv.br</text>
+  <rect y="616" width="1200" height="14" fill="#B886EA"/>
+</svg>
