@@ -101,7 +101,7 @@ const BlogPage = () => {
                         <img
                           src={article.image}
                           alt={article.title}
-                          className="w-full h-full object-cover group-hover:scale-110 transition-smooth duration-700"
+                          className={`w-full h-full transition-smooth duration-700 ${article.image.endsWith(".svg") ? "object-contain bg-[#131720]" : "object-cover group-hover:scale-110"}`}
                           loading="lazy"
                           width={800}
                           height={192}
