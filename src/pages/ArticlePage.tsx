@@ -313,7 +313,7 @@ const ArticlePage = () => {
                   <img
                     src={post.image}
                     alt={post.title}
-                    className="w-full h-[280px] md:h-[420px] object-cover rounded-2xl border border-border/40"
+                    className={`w-full h-[280px] md:h-[420px] rounded-2xl border border-border/40 ${post.image.endsWith(".svg") ? "object-contain bg-[#131720]" : "object-cover"}`}
                     loading="lazy"
                     width={1200}
                     height={630}
