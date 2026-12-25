@@ -17,7 +17,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-24',
     readTime: '13 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/ransomware-radioterapia-unicamp-sessoes-remarcadas-lgpd.svg',
   },
 
   {
@@ -27,7 +27,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-23',
     readTime: '13 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/clickbus-neon-vazamento-dados-cpf-pix-o-que-fazer.svg',
   },
 
   {
@@ -37,7 +37,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-22',
     readTime: '13 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/concurso-anpd-primeiro-edital-50-vagas-o-que-muda.svg',
   },
 
   {
@@ -77,7 +77,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-18',
     readTime: '13 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/operacao-kryptonita-pf-criptoativos-54-milhoes-rendimento.svg',
   },
 
   {
@@ -87,7 +87,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-17',
     readTime: '13 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/marco-legal-ia-urgencia-camara-pl-2338-o-que-muda.svg',
   },
 
   {
@@ -107,7 +107,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-15',
     readTime: '13 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/comandos-ocultos-ia-peticoes-tribunais-punem.svg',
   },
 
   {
@@ -137,7 +137,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-12',
     readTime: '13 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/detran-rj-acesso-nao-autorizado-identificacao-civil-o-que-fazer.svg',
   },
 
   {
@@ -169,7 +169,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '13 min',
     category: 'Direito Digital',
     image:
-'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080',
+'https://www.lisomarbarbosa.adv.br/og/alerta-de-golpe-do-whatsapp-o-que-muda-e-quando-chega-ao-brasil.svg',
   },
 
   {
@@ -190,7 +190,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-12-08',
     readTime: '13 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/golpe-da-falsa-central-de-atendimento-do-banco-por-telefone-e-whatsapp.svg',
   },
 
 
@@ -216,7 +216,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-11-28',
     readTime: '10 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/inteligencia-artificial-e-responsabilidade-civil-quem-responde-pelos-danos.svg',
   },
 
 
@@ -244,7 +244,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-11-24',
     readTime: '9 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/fraudes-bancarias-digitais-e-responsabilidade-civil-seus-direitos-e-como-agir.svg',
   },
 
 
@@ -286,7 +286,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-11-16',
     readTime: '10 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODcwODE2fA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/invasao-de-dispositivo-informatico-crimes-direitos-das-vitimas-e-consequencias-juridicas.svg',
   },
 
 
@@ -376,7 +376,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-30',
     readTime: '10 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzg2NjQzfA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/responsabilidade-civil-por-danos-na-internet-direitos-e-indenizacoes.svg',
   },
 
   {
@@ -642,7 +642,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-09-16',
     readTime: '9 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NTgxNTczfA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/assedio-digital-e-responsabilidade-das-plataformas-guia-juridico.svg',
   },
 
 
@@ -861,7 +861,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-08-29',
     readTime: '9 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1540569876033-6e5d046a1d77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTY0MjA0fA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/revenge-porn-e-tutela-juridica-da-vitima-seus-direitos-e-como-agir.svg',
   },
 ];
 // trigger build Fri Sep 4 00:46:25 UTC 2026

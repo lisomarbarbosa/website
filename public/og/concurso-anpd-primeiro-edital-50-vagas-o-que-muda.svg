@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Concurso da ANPD">
+  <title>Concurso da ANPD</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#131720"/>
+      <stop offset="1" stop-color="#311D4D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+    <circle cx="808" cy="321" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="502" cy="109" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="100" cy="571" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="226" cy="119" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="16" cy="357" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="446" cy="163" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="924" cy="287" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="618" cy="259" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="504" cy="83" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="438" cy="507" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="452" cy="197" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1026" cy="297" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="480" cy="67" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="638" cy="475" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="284" cy="505" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="282" cy="571" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="552" cy="5" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="182" cy="267" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="756" cy="407" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="2" cy="73" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="528" cy="227" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="222" cy="417" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1164" cy="421" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="138" cy="83" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="24" cy="283" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="678" cy="231" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="612" cy="261" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="946" cy="69" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="688" cy="407" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="782" cy="117" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1180" cy="111" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="778" cy="265" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="216" cy="583" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="262" cy="247" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="852" cy="495" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1138" cy="197" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="848" cy="461" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="14" cy="335" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="972" cy="241" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="650" cy="599" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="328" cy="281" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="438" cy="285" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="212" cy="601" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="866" cy="391" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="384" cy="511" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1038" cy="183" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="316" cy="289" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1066" cy="207" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="424" cy="337" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="646" cy="293" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="404" cy="327" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="450" cy="473" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="768" cy="301" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1166" cy="387" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1148" cy="429" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1178" cy="611" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="360" cy="1" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1078" cy="447" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="676" cy="419" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="450" cy="127" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="400" cy="441" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="926" cy="367" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="76" cy="117" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="938" cy="165" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="840" cy="449" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="54" cy="111" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1188" cy="587" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="946" cy="281" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="112" cy="373" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="30" cy="249" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="300" cy="349" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1082" cy="93" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="648" cy="111" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="230" cy="597" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1028" cy="119" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="754" cy="433" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="48" cy="629" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="190" cy="81" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="940" cy="495" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1082" cy="437" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="952" cy="197" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="678" cy="247" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="532" cy="257" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="34" cy="161" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="80" cy="39" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1086" cy="73" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="140" cy="301" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="122" cy="425" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="1192" cy="271" r="3" fill="#B886EA" opacity="0.27"/>
+  <circle cx="342" cy="195" r="5" fill="#B886EA" opacity="0.27"/>
+  <circle cx="930" cy="290" r="150" fill="none" stroke="#B886EA" stroke-width="10"/>
+  <polygon points="930,185 1015,225 1015,315 930,400 845,315 845,225" fill="none" stroke="#B886EA" stroke-width="12"/>
+  <polyline points="890,290 920,328 978,248" fill="none" stroke="#B886EA" stroke-width="14"/>
+    <text x="70" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="bold" fill="#B886EA">DIREITO DIGITAL</text>
+  <text x="70" y="214" font-family="DejaVu Sans, Arial, sans-serif" font-size="64" font-weight="bold" fill="#FFFFFF">Concurso da ANPD</text>
+  <text x="70" y="570" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" fill="#C8D2E1">lisomarbarbosa.adv.br</text>
+  <rect y="616" width="1200" height="14" fill="#B886EA"/>
+</svg>

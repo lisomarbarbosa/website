@@ -54,6 +54,14 @@ const items = posts
     const link = `${SITE_URL}/artigos/${post.slug}`;
     const pubDate = new Date(`${post.date}T12:00:00-03:00`).toUTCString();
 
+    const imageType = post.image.endsWith('.svg')
+      ? 'image/svg+xml'
+      : post.image.endsWith('.png')
+        ? 'image/png'
+        : post.image.endsWith('.webp')
+          ? 'image/webp'
+          : 'image/jpeg';
+
     return `    <item>
       <title>${escapeXml(post.title)}</title>
       <link>${link}</link>
@@ -61,8 +69,8 @@ const items = posts
       <pubDate>${pubDate}</pubDate>
       <description>${escapeXml(post.excerpt)}</description>
       <category>${escapeXml(post.category)}</category>
-      <enclosure url="${escapeXml(post.image)}" type="image/jpeg" length="0" />
-      <media:content url="${escapeXml(post.image)}" medium="image" type="image/jpeg" />
+      <enclosure url="${escapeXml(post.image)}" type="${imageType}" length="0" />
+      <media:content url="${escapeXml(post.image)}" medium="image" type="${imageType}" />
       <media:thumbnail url="${escapeXml(post.image)}" />
     </item>`;
   })

@@ -7,7 +7,7 @@
     <language>pt-BR</language>
     <atom:link href="https://www.lisomarbarbosa.adv.br/rss.xml" rel="self" type="application/rss+xml" />
     <image><url>https://www.lisomarbarbosa.adv.br/logo.png</url><title>Lisomar Barbosa Advocacia</title><link>https://www.lisomarbarbosa.adv.br/</link></image>
-    <lastBuildDate>Fri, 25 Dec 2026 12:53:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:25:50 GMT</lastBuildDate>
     <item>
       <title>Ransomware trava radioterapia da Unicamp e remarca sessões: sem vazamento, o dano já aconteceu</title>
       <link>https://www.lisomarbarbosa.adv.br/artigos/ransomware-radioterapia-unicamp-sessoes-remarcadas-lgpd</link>
@@ -15,9 +15,9 @@
       <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
       <description>Um ransomware atingiu em 20 de dezembro de 2026 um computador ligado ao sistema de radioterapia do Hospital da Mulher da Unicamp, em Campinas, e sessões marcadas de 21 a 23 de dezembro foram remarcadas. Segundo a Unicamp, o sistema foi restaurado com cópias de segurança, sem perda definitiva nem vazamento de dados e sem prejuízo ao planejamento clínico. Entenda o que a LGPD exige quando o dado de saúde trava.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/ransomware-radioterapia-unicamp-sessoes-remarcadas-lgpd.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/ransomware-radioterapia-unicamp-sessoes-remarcadas-lgpd.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/ransomware-radioterapia-unicamp-sessoes-remarcadas-lgpd.svg" />
     </item>
     <item>
       <title>ClickBus e Neon no mesmo dia: o que vazou, o que não vazou e como não cair no golpe seguinte</title>
@@ -26,9 +26,9 @@
       <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
       <description>Em 22 de dezembro de 2026, a ClickBus confirmou ataque com nome, e-mail, CPF e, para uma parcela menor, dados de reembolso e parte do cartão, sem número completo nem CVV, e a passagem continua válida. No mesmo dia, o Banco Central avisou que dados de 471.843 chaves Pix da Neon ficaram expostos, sem senhas nem saldos. Entenda o risco e o que fazer.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/clickbus-neon-vazamento-dados-cpf-pix-o-que-fazer.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/clickbus-neon-vazamento-dados-cpf-pix-o-que-fazer.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/clickbus-neon-vazamento-dados-cpf-pix-o-que-fazer.svg" />
     </item>
     <item>
       <title>Primeiro concurso da ANPD: edital com 50 vagas e salário de R$ 17.726,42 muda o jogo da LGPD</title>
@@ -37,9 +37,9 @@
       <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
       <description>A ANPD publicou em 21 de dezembro de 2026 o edital do primeiro concurso da sua história: 50 vagas imediatas de Especialista em Regulação de Proteção de Dados, remuneração inicial de R$ 17.726,42, inscrições de 28 de dezembro a 25 de janeiro no Cebraspe e provas em 18 de abril de 2027. Entenda o que muda para empresas e titulares.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/concurso-anpd-primeiro-edital-50-vagas-o-que-muda.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/concurso-anpd-primeiro-edital-50-vagas-o-que-muda.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/concurso-anpd-primeiro-edital-50-vagas-o-que-muda.svg" />
     </item>
     <item>
       <title>Marco Legal da IA: votação adiada para fevereiro com texto 81% diferente do Senado</title>
@@ -81,9 +81,9 @@
       <pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate>
       <description>A Polícia Federal deflagrou a Operação Kryptonita contra suspeitas de fraudes financeiras, lavagem de dinheiro e evasão de divisas com criptoativos. A estrutura investigada movimentou cerca de R$ 54 milhões, com promessa de administração profissional e rendimentos elevados. Entenda o sinal da carteira que só recebia e o que diz a lei.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/operacao-kryptonita-pf-criptoativos-54-milhoes-rendimento.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/operacao-kryptonita-pf-criptoativos-54-milhoes-rendimento.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/operacao-kryptonita-pf-criptoativos-54-milhoes-rendimento.svg" />
     </item>
     <item>
       <title>Câmara aprova urgência do Marco Legal da IA por 298 a 154: o que muda para quem usa inteligência artificial</title>
@@ -92,9 +92,9 @@
       <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
       <description>A Câmara aprovou a urgência do PL 2.338/2023, o Marco Legal da IA, por 298 votos a 154, sem aprovar ainda o conteúdo da lei. Entenda o que prevê o texto do Senado, o que já vale pela LGPD e o que acompanhar no parecer do relator.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/marco-legal-ia-urgencia-camara-pl-2338-o-que-muda.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/marco-legal-ia-urgencia-camara-pl-2338-o-que-muda.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/marco-legal-ia-urgencia-camara-pl-2338-o-que-muda.svg" />
     </item>
     <item>
       <title>19 extensões maliciosas do Firefox roubavam senha de clientes do Banco do Brasil: suporte que manda instalar é golpe</title>
@@ -114,9 +114,9 @@
       <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
       <description>Levantamento encontrou 31 decisões sobre comandos ocultos para IA em petições, com 21 condenações, multas e ofícios para OAB e Ministério Público. Entenda como funciona a frase invisível, quando ela é fraude e quando é só erro técnico.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/comandos-ocultos-ia-peticoes-tribunais-punem.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/comandos-ocultos-ia-peticoes-tribunais-punem.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/comandos-ocultos-ia-peticoes-tribunais-punem.svg" />
     </item>
     <item>
       <title>Nubank é condenado a ressarcir vítima do golpe do falso advogado: alerta genérico não basta</title>
@@ -147,9 +147,9 @@
       <pubDate>Sat, 12 Dec 2026 15:00:00 GMT</pubDate>
       <description>O Detran RJ confirmou acesso não autorizado a registros de Identificação Civil, comunicou a ANPD e acionou a Polícia Civil. Entenda o prazo de três dias úteis da LGPD, o que ainda falta saber e como se proteger de golpes.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/detran-rj-acesso-nao-autorizado-identificacao-civil-o-que-fazer.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/detran-rj-acesso-nao-autorizado-identificacao-civil-o-que-fazer.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/detran-rj-acesso-nao-autorizado-identificacao-civil-o-que-fazer.svg" />
     </item>
     <item>
       <title>Mercado Bitcoin admite que hack atingiu dados de clientes: o que fazer agora</title>
@@ -180,9 +180,9 @@
       <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
       <description>O WhatsApp lançou um alerta que pausa conversas suspeitas de desconhecidos. O Brasil ainda não está na lista. Entenda o que o recurso faz, quando ele chega e o que você já pode ativar hoje.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/alerta-de-golpe-do-whatsapp-o-que-muda-e-quando-chega-ao-brasil.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/alerta-de-golpe-do-whatsapp-o-que-muda-e-quando-chega-ao-brasil.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/alerta-de-golpe-do-whatsapp-o-que-muda-e-quando-chega-ao-brasil.svg" />
     </item>
     <item>
       <title>Golpe do Falso Promotor no WhatsApp: Como Funciona e Como se Proteger</title>
@@ -202,9 +202,9 @@
       <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
       <description>O telefone toca, a voz diz que é do banco e a conta está em risco. Entenda como funciona o golpe da falsa central de atendimento, o que o banco nunca pede, como pedir a devolução pelo MED e quais são os seus direitos.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/golpe-da-falsa-central-de-atendimento-do-banco-por-telefone-e-whatsapp.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/golpe-da-falsa-central-de-atendimento-do-banco-por-telefone-e-whatsapp.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/golpe-da-falsa-central-de-atendimento-do-banco-por-telefone-e-whatsapp.svg" />
     </item>
     <item>
       <title>Inteligência Artificial e Responsabilidade Civil: Quem Responde pelos Danos?</title>
@@ -213,9 +213,9 @@
       <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda como a legislação brasileira trata a responsabilidade civil por danos de inteligência artificial, do CDC à LGPD e o novo marco regulatório.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/inteligencia-artificial-e-responsabilidade-civil-quem-responde-pelos-danos.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/inteligencia-artificial-e-responsabilidade-civil-quem-responde-pelos-danos.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/inteligencia-artificial-e-responsabilidade-civil-quem-responde-pelos-danos.svg" />
     </item>
     <item>
       <title>Direito do Consumidor nas Compras pela Internet: Guia Completo e Prático</title>
@@ -235,9 +235,9 @@
       <pubDate>Tue, 24 Nov 2026 15:00:00 GMT</pubDate>
       <description>Entenda a responsabilidade civil dos bancos em fraudes bancárias digitais, o entendimento do STJ, CDC e LGPD, e saiba como reaver valores subtraídos em golpes.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/fraudes-bancarias-digitais-e-responsabilidade-civil-seus-direitos-e-como-agir.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/fraudes-bancarias-digitais-e-responsabilidade-civil-seus-direitos-e-como-agir.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/fraudes-bancarias-digitais-e-responsabilidade-civil-seus-direitos-e-como-agir.svg" />
     </item>
     <item>
       <title>Marco Civil da Internet: Entenda os Reflexos Práticos e Seus Direitos Digitais</title>
@@ -257,9 +257,9 @@
       <pubDate>Mon, 16 Nov 2026 15:00:00 GMT</pubDate>
       <description>Descubra o que caracteriza o crime de invasão de dispositivo informático no Brasil, as penalidades legais, a responsabilidade de empresas e como agir caso seja vítima.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODcwODE2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODcwODE2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODcwODE2fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/invasao-de-dispositivo-informatico-crimes-direitos-das-vitimas-e-consequencias-juridicas.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/invasao-de-dispositivo-informatico-crimes-direitos-das-vitimas-e-consequencias-juridicas.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/invasao-de-dispositivo-informatico-crimes-direitos-das-vitimas-e-consequencias-juridicas.svg" />
     </item>
     <item>
       <title>Ofensas nas Redes Sociais e Suas Consequências Jurídicas</title>
@@ -301,9 +301,9 @@
       <pubDate>Fri, 30 Oct 2026 15:00:00 GMT</pubDate>
       <description>Entenda a responsabilidade civil por danos na internet, saiba como obter indenizações por calúnia, golpes e vazamento de dados, e aprenda a produzir provas válidas.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzg2NjQzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzg2NjQzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMzg2NjQzfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/responsabilidade-civil-por-danos-na-internet-direitos-e-indenizacoes.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/responsabilidade-civil-por-danos-na-internet-direitos-e-indenizacoes.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/responsabilidade-civil-por-danos-na-internet-direitos-e-indenizacoes.svg" />
     </item>
     <item>
       <title>E‑commerce e Direito de Arrependimento: Guia Completo para Consumidores e Lojistas</title>
@@ -510,9 +510,9 @@
       <pubDate>Wed, 16 Sep 2026 15:00:00 GMT</pubDate>
       <description>Entenda como o direito brasileiro trata o assédio digital e a responsabilidade civil das redes sociais. Saiba como remover conteúdos e agir perante a lei.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1555949963-aa79dcee981c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NTgxNTczfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1555949963-aa79dcee981c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NTgxNTczfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1555949963-aa79dcee981c?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NTgxNTczfA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/assedio-digital-e-responsabilidade-das-plataformas-guia-juridico.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/assedio-digital-e-responsabilidade-das-plataformas-guia-juridico.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/assedio-digital-e-responsabilidade-das-plataformas-guia-juridico.svg" />
     </item>
     <item>
       <title>Liberdade de Expressão na Internet e Seus Limites Jurídicos</title>
@@ -631,9 +631,9 @@
       <pubDate>Sat, 29 Aug 2026 15:00:00 GMT</pubDate>
       <description>Entenda o enquadramento legal do revenge porn no Brasil, as penalidades para os agressores e as medidas jurídicas urgentes para proteger as vítimas.</description>
       <category>Direito Digital</category>
-      <enclosure url="https://images.unsplash.com/photo-1540569876033-6e5d046a1d77?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTY0MjA0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1540569876033-6e5d046a1d77?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTY0MjA0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1540569876033-6e5d046a1d77?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTY0MjA0fA&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+      <enclosure url="https://www.lisomarbarbosa.adv.br/og/revenge-porn-e-tutela-juridica-da-vitima-seus-direitos-e-como-agir.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://www.lisomarbarbosa.adv.br/og/revenge-porn-e-tutela-juridica-da-vitima-seus-direitos-e-como-agir.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://www.lisomarbarbosa.adv.br/og/revenge-porn-e-tutela-juridica-da-vitima-seus-direitos-e-como-agir.svg" />
     </item>
     <item>
       <title>Difamação nas redes sociais e responsabilidade jurídica</title>
