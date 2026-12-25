@@ -193,85 +193,21 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'assinaturas-eletronicas-e-validade-dos-negocios-juridicos-no-brasil',
-    title: 'Assinaturas Eletrônicas e Validade dos Negócios Jurídicos no Brasil',
-    excerpt: 'Entenda as diferenças entre assinatura simples, avançada e qualificada e garanta a validade jurídica dos seus contratos digitais segundo a Lei 14.063/2020.',
-    date: '2026-12-04',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDIwOTcyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-juridico',
-    title: 'Remoção de Conteúdo Online e Responsabilidade das Plataformas: Guia Jurídico',
-    excerpt: 'Saiba como remover conteúdos ofensivos na internet, a responsabilidade das redes sociais e os caminhos legais segundo o Marco Civil da Internet e a LGPD.',
-    date: '2026-12-04',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1691415721029-88422e242cfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2NDAyNTkyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-civil-por-danos-na-internet-guia-completo-sobre-seus-direitos',
-    title: 'Responsabilidade Civil por Danos na Internet: Guia Completo Sobre Seus Direitos',
-    excerpt: 'Entenda como funciona a responsabilidade civil por danos morais e materiais na internet, o papel do Marco Civil, LGPD e como buscar a devida reparação judicial.',
-    date: '2026-12-03',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MzE1MDYyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'provas-digitais-importancia-validade-e-boas-praticas-no-processo-judicial',
-    title: 'Provas digitais: importância, validade e boas práticas no processo judicial',
-    excerpt: 'Entenda como as provas digitais são reguladas, admitidas e preservadas no Brasil, com base no CPC, Marco Civil, LGPD e jurisprudência dos tribunais superiores.',
-    date: '2026-12-03',
-    readTime: '11 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1791940279125-0dc93cab782c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjkxNzc4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-por-publicacao-de-conteudo-ilicito-na-internet',
-    title: 'Responsabilidade por publicação de conteúdo ilícito na internet',
-    excerpt: 'Entenda quem responde por conteúdos ilegais online, quais leis se aplicam e como proteger seus direitos.',
-    date: '2026-12-02',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1645562249772-970ddfe33cd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MjEzMzIxfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'e-commerce-e-o-direito-de-arrependimento-guia-juridico-completo-do-consumidor',
-    title: 'E-commerce e o Direito de Arrependimento: Guia Jurídico Completo do Consumidor',
-    excerpt: 'Compreenda o direito de arrependimento em compras online segundo o CDC, Decreto do E-commerce e jurisprudência do STJ. Conheça seus direitos e deveres.',
-    date: '2026-12-01',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk2MDk5MTM2fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'ofensas-nas-redes-sociais-limites-da-liberdade-de-expressao-e-consequencias-juridicas',
-    title: 'Ofensas nas Redes Sociais: Limites da Liberdade de Expressão e Consequências Jurídicas',
-    excerpt: 'Entenda os impactos jurídicos de ofensas na internet, a diferença entre crimes contra a honra, indenizações por danos morais e a correta preservação de provas segundo o Direito Digital.',
-    date: '2026-11-29',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1645570990200-2701a49d45ca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTg4Mjk4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-dos-provedores-de-internet-no-brasil-regras-excecoes-e-o-marco-civil',
-    title: 'Responsabilidade dos provedores de internet no Brasil: regras, exceções e o Marco Civil',
-    excerpt: 'Compreenda a responsabilidade dos provedores de internet e redes sociais no Brasil segundo o Marco Civil, CDC e LGPD. Saiba quando cabe indenização e remoção.',
-    date: '2026-11-29',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1790746442371-81ac708d5325?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTcxNjA4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
+
+
+
+
 
   {
     slug: 'inteligencia-artificial-e-responsabilidade-civil-quem-responde-pelos-danos',
@@ -283,35 +219,11 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1OTAxOTkzfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'estelionato-eletronico-e-o-direito-penal-penas-protecao-e-direitos-da-vitima',
-    title: 'Estelionato Eletrônico e o Direito Penal: Penas, Proteção e Direitos da Vítima',
-    excerpt: 'Entenda a tipificação do estelionato eletrônico pela Lei 14.155/2021, a responsabilidade dos bancos, o mecanismo de devolução do Pix e como agir em casos de fraudes na internet.',
-    date: '2026-11-27',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1636081891531-f5379c90433a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1ODE4NTM0fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'ataques-virtuais-e-responsabilidade-civil-por-danos-causados',
-    title: 'Ataques virtuais e responsabilidade civil por danos causados',
-    excerpt: 'Entenda como a lei brasileira trata a responsabilidade civil por danos decorrentes de ataques cibernéticos e quais medidas proteger seus direitos.',
-    date: '2026-11-26',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1678809768466-43d610e470b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NzMzMDgzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'guia-do-direito-do-consumidor-nas-compras-pela-internet-seus-direitos-protegidos',
-    title: 'Guia do Direito do Consumidor nas Compras pela Internet: Seus Direitos Protegidos',
-    excerpt: 'Conheça os seus direitos em compras online: arrependimento, atraso na entrega, trocas e LGPD. Artigo completo da advogada especialista Lisomar Barbosa.',
-    date: '2026-11-25',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1720962158924-6b1d12429ffd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NjMxNTU0fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
 
   {
     slug: 'direito-do-consumidor-nas-compras-pela-internet-guia-completo-e-pratico',
@@ -323,15 +235,7 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1677442135131-4d7c123aef1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NTYyNTkzfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'e-commerce-e-direito-de-arrependimento-guia-pratico-para-consumidores-e-lojas-virtuais',
-    title: 'E-commerce e Direito de Arrependimento: Guia Prático para Consumidores e Lojas Virtuais',
-    excerpt: 'Entenda como funciona o direito de arrependimento em compras online segundo o CDC e o Decreto do E-commerce. Saiba prazos, regras de frete e devoluções.',
-    date: '2026-11-24',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1585804934223-63b7cd6262c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NTQ4MzQ1fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
 
   {
     slug: 'fraudes-bancarias-digitais-e-responsabilidade-civil-seus-direitos-e-como-agir',
@@ -343,115 +247,27 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1607292803026-3b9d9b3d0fe7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDgzNzQxfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'monitoramento-de-empregados-e-protecao-de-dados-limites-legais-e-a-lgpd',
-    title: 'Monitoramento de empregados e proteção de dados: limites legais e a LGPD',
-    excerpt: 'Entenda os limites do monitoramento de empregados pelo empregador à luz da LGPD, da CLT e da Constituição Federal. Saiba o que é permitido e evite processos.',
-    date: '2026-11-23',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1666037813276-dc0046b1d219?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1NDY0MDE3fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-por-publicacao-de-conteudo-ilicito-na-internet-guia-juridico-completo',
-    title: 'Responsabilidade por Publicação de Conteúdo Ilícito na Internet: Guia Jurídico Completo',
-    excerpt: 'Entenda como funciona a responsabilidade civil e penal por conteúdos ilícitos na internet, os direitos da vítima e o regramento do Marco Civil da Internet e da LGPD.',
-    date: '2026-11-22',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1618060932014-4deda4932554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1Mzc5NzE3fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'fraudes-eletronicas-e-o-direito-penal-entenda-os-golpes-virtuais-e-suas-consequencias-juridicas',
-    title: 'Fraudes Eletrônicas e o Direito Penal: Entenda os Golpes Virtuais e Suas Consequências Jurídicas',
-    excerpt: 'Saiba como o Direito Penal pune fraudes eletrônicas, a aplicação da Lei 14.155/2021, o estelionato virtual e a responsabilidade das instituições financeiras na visão da advogada Lisomar Barbosa.',
-    date: '2026-11-22',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1623132908722-1dabfa33efdb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MzYzNzIxfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-dos-marketplaces-no-codigo-de-defesa-do-consumidor',
-    title: 'Responsabilidade dos Marketplaces no Código de Defesa do Consumidor',
-    excerpt: 'Entenda quando as plataformas de e-commerce respondem por defeitos, atrasos e fraudes em vendas de terceiros, segundo a lei e o STJ.',
-    date: '2026-11-21',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1758525589668-6fe313595396?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MjkyNDY4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-civil-no-direito-digital-guia-completo-para-garantir-seus-direitos-online',
-    title: 'Responsabilidade Civil no Direito Digital: Guia Completo para Garantir Seus Direitos Online',
-    excerpt: 'Descubra como funciona a responsabilidade civil no meio digital, os direitos dos usuários e a aplicação do Marco Civil da Internet, LGPD e CDC nas relações online.',
-    date: '2026-11-21',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1767481732759-ac03db215634?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1Mjc2OTIxfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'revenge-porn-e-tutela-juridica-como-a-lei-protege-as-vitimas-no-brasil',
-    title: 'Revenge Porn e Tutela Jurídica: Como a Lei Protege as Vítimas no Brasil',
-    excerpt: 'Entenda os direitos das vítimas de revenge porn, as leis aplicáveis como Marco Civil e Código Penal, e os passos práticos para remover vídeos e obter reparação.',
-    date: '2026-11-20',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1757466762489-52fea38071ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MjEwOTcxfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'calunia-e-injuria-no-ambiente-digital-aspectos-juridicos-e-producao-de-provas',
-    title: 'Calúnia e Injúria no Ambiente Digital: Aspectos Jurídicos e Produção de Provas',
-    excerpt: 'Guia completo sobre crimes de calúnia e injúria na internet, causas de aumento de pena, remoção de conteúdo e indenização por danos morais.',
-    date: '2026-11-20',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1642060590674-0298cdeeea2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTkzMjY0fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'regulamentacao-das-criptomoedas-no-brasil-direitos-deveres-e-seguranca-juridica-dos-ativos-virtuais',
-    title: 'Regulamentação das Criptomoedas no Brasil: Direitos, Deveres e Segurança Jurídica dos Ativos Virtuais',
-    excerpt: 'Entenda o Marco Legal das Criptomoedas no Brasil (Lei 14.478/2022), as regras da Receita Federal, direitos do investidor e como se proteger de fraudes no mercado de criptoativos.',
-    date: '2026-11-19',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1762340277075-a669833a035d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTI1NTYyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'ofensas-nas-redes-sociais-responsabilidade-civil-e-criminal-na-era-digital',
-    title: 'Ofensas nas Redes Sociais: Responsabilidade Civil e Criminal na Era Digital',
-    excerpt: 'Descubra as consequências jurídicas das ofensas na internet, como identificar agressores, aplicar o Marco Civil e o Código Penal, e como produzir provas válidas.',
-    date: '2026-11-19',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MTA4Mzg4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'contratos-digitais-validade-juridica-e-principais-cuidados',
-    title: 'Contratos digitais: validade jurídica e principais cuidados',
-    excerpt: 'Entenda a validade dos contratos eletrônicos no Brasil, legislação aplicável e boas práticas para evitar riscos.',
-    date: '2026-11-18',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1782330300444-4acba20c673e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk1MDIxMTg4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'golpes-digitais-e-responsabilidade-juridica-das-plataformas',
-    title: 'Golpes digitais e responsabilidade jurídica das plataformas',
-    excerpt: 'Entenda os tipos de golpes online, a responsabilidade das plataformas e como proteger seus direitos.',
-    date: '2026-11-17',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1762267683517-6e9bc20675e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0OTUzMDE5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
+
+
+
+
+
+
+
 
   {
     slug: 'marco-civil-da-internet-entenda-os-reflexos-praticos-e-seus-direitos-digitais',
@@ -473,15 +289,7 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1548092372-0d1bd40894a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODcwODE2fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'monitoramento-de-empregados-e-lgpd-limites-eticos-e-juridicos-no-trabalho',
-    title: 'Monitoramento de Empregados e LGPD: Limites Éticos e Jurídicos no Trabalho',
-    excerpt: 'Entenda os limites legais do monitoramento de empregados pela LGPD e CLT. Descubra os direitos do trabalhador e as obrigações das empresas no ambiente corporativo.',
-    date: '2026-11-16',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1575925241243-c92143b66005?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0ODUyMjI3fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
 
   {
     slug: 'ofensas-nas-redes-sociais-e-suas-consequencias-juridicas',
@@ -503,75 +311,19 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1516618317270-b99d1715c58d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NzU2NTQxfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'criptomoedas-e-regulamentacao-juridica-no-brasil-panorama-atual',
-    title: 'Criptomoedas e regulamentação jurídica no Brasil: panorama atual',
-    excerpt: 'Entenda como a legislação brasileira trata criptoativos, obrigações de exchanges, tributação e proteção ao consumidor.',
-    date: '2026-11-14',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1782330389364-889dca412416?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjgyNTg3fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'fraudes-eletronicas-e-consequencias-no-direito-penal-brasileiro',
-    title: 'Fraudes Eletrônicas e Consequências no Direito Penal Brasileiro',
-    excerpt: 'Entenda os tipos de fraudes digitais, a legislação aplicável e como proteger seus direitos e agir judicialmente.',
-    date: '2026-11-14',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1670392206557-1aede9bfd387?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjY3ODI4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'contratos-digitais-e-sua-validade-juridica-no-brasil',
-    title: 'Contratos Digitais e Sua Validade Jurídica no Brasil',
-    excerpt: 'Entenda como funcionam os contratos digitais, os tipos de assinaturas eletrônicas, os requisitos de validade e como proteger seu negócio segundo a legislação brasileira.',
-    date: '2026-11-13',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1771789642845-bc6dd4d8f50e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NjAyODU4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'provas-digitais-no-processo-judicial-validade-cadeia-de-custodia-e-aspectos-legais',
-    title: 'Provas Digitais no Processo Judicial: Validade, Cadeia de Custódia e Aspectos Legais',
-    excerpt: 'Entenda o papel das provas digitais nos processos judiciais, seus requisitos de validade jurídica, a relevância da cadeia de custódia e como preservá-las adequadamente.',
-    date: '2026-11-13',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1736196073961-877792084e15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NTg1OTYwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'ataques-virtuais-e-responsabilidade-civil-saiba-seus-direitos-e-como-obter-indenizacao',
-    title: 'Ataques virtuais e responsabilidade civil: saiba seus direitos e como obter indenização',
-    excerpt: 'Entenda como funciona a responsabilidade civil em incidentes de segurança, vazamentos de dados e fraudes virtuais, além dos caminhos legais para obter ressarcimento.',
-    date: '2026-11-11',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1780764818910-80526d8aeb6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NDMwODU0fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'contratos-de-software-e-licencas-de-uso-guia-juridico-pratico-e-protecao-legal',
-    title: 'Contratos de Software e Licenças de Uso: Guia Jurídico Prático e Proteção Legal',
-    excerpt: 'Entenda os aspectos jurídicos dos contratos de software, licenças EULA, SaaS e direitos de autor. Proteja sua empresa e seus direitos com nosso guia completo.',
-    date: '2026-11-11',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1764432340198-c997e41fd8c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0NDEyNTEzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'monitoramento-de-empregados-e-protecao-de-dados-limites-legais-e-boas-praticas',
-    title: 'Monitoramento de empregados e proteção de dados: limites legais e boas práticas',
-    excerpt: 'Entenda os limites legais do monitoramento no trabalho e como a LGPD protege a privacidade dos colaboradores.',
-    date: '2026-11-10',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1633185075416-c9ef98858411?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MzQzMzA4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
+
+
+
 
   {
     slug: 'golpes-digitais-e-responsabilidade-juridica-das-plataformas-direitos-e-dever-de-seguranca',
@@ -583,175 +335,39 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1780723877280-753ce010ca3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MjY2MjMyfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'assinaturas-eletronicas-e-validade-juridica-nos-negocios-digitais',
-    title: 'Assinaturas Eletrônicas e Validade Jurídica nos Negócios Digitais',
-    excerpt: 'Entenda como funcionam as assinaturas eletrônicas no Brasil, as diferenças entre modalidades e o que a legislação exige para a validade plena dos seus contratos.',
-    date: '2026-11-09',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1757466762489-52fea38071ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MjQ4OTUwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-juridico-completo',
-    title: 'Remoção de Conteúdo Online e Responsabilidade das Plataformas: Guia Jurídico Completo',
-    excerpt: 'Entenda a legislação brasileira sobre a remoção de conteúdos ofensivos na internet, a responsabilidade das redes sociais e os direitos previstos no Marco Civil da Internet e na LGPD.',
-    date: '2026-11-08',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1670392205249-f7144f72b8eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MTYzMTU1fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'preservacao-de-provas-digitais-em-conflitos-juridicos-guia-pratico',
-    title: 'Preservação de Provas Digitais em Conflitos Jurídicos: Guia Prático',
-    excerpt: 'Aprenda como preservar prints, e-mails e áudios com validade jurídica perante os tribunais. Entenda a importância da cadeia de custódia e as regras da LGPD e Marco Civil.',
-    date: '2026-11-08',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1718241905916-1f9786324de9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MTQ5NDYwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-de-marketplaces-nas-relacoes-de-consumo-direitos-e-deveres-das-plataformas',
-    title: 'Responsabilidade de Marketplaces nas Relações de Consumo: Direitos e Deveres das Plataformas',
-    excerpt: 'Entenda a responsabilidade jurídica dos marketplaces em falhas na entrega, defeitos e fraudes, conforme o Código de Defesa do Consumidor e a jurisprudência.',
-    date: '2026-11-07',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1575925241243-c92143b66005?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MDc2MDU5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'contratos-de-software-e-licencas-de-uso-o-que-voce-precisa-saber',
-    title: 'Contratos de software e licenças de uso: o que você precisa saber',
-    excerpt: 'Guia completo sobre cláusulas essenciais, direitos do consumidor, LGPD e boas práticas na contratação de software.',
-    date: '2026-11-07',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzk0MDYyNjU2fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'crimes-contra-a-honra-praticados-pela-internet-legislacao-provas-e-reparacao',
-    title: 'Crimes contra a honra praticados pela internet: legislação, provas e reparação',
-    excerpt: 'Guia jurídico completo sobre calúnia, difamação e injúria na internet. Saiba como identificar os crimes, coletar provas válidas e acionar a Justiça.',
-    date: '2026-11-06',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1640158615573-cd28feb1bf4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTk2MDAzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-dos-provedores-de-internet-no-brasil-direitos-e-deveres',
-    title: 'Responsabilidade dos provedores de internet no Brasil: direitos e deveres',
-    excerpt: 'Entenda a responsabilidade civil e penal dos provedores de conexão e de aplicações, com base no Marco Civil, CDC e LGPD.',
-    date: '2026-11-06',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1718241905450-a26e6c964239?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTc5OTk0fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-de-marketplaces-nas-relacoes-de-consumo-guia-completo',
-    title: 'Responsabilidade de Marketplaces nas Relações de Consumo: Guia Completo',
-    excerpt: 'Entenda quando os marketplaces respondem por falhas de entrega, produtos com defeito e golpes online, segundo o CDC e as decisões do STJ.',
-    date: '2026-11-05',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1763568258143-904ea924ac53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzOTEyMzgyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'invasao-de-dispositivo-informatico-entenda-o-crime-e-suas-consequencias-juridicas',
-    title: 'Invasão de Dispositivo Informático: Entenda o Crime e Suas Consequências Jurídicas',
-    excerpt: 'Descubra o que caracteriza o crime de invasão de dispositivo informático, as leis aplicáveis como a Lei Carolina Dieckmann e o que fazer se você for vítima de ataques cibernéticos.',
-    date: '2026-11-04',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1641580550451-3a452effc5b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzODI0NjkwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-pratico',
-    title: 'Remoção de conteúdo online e responsabilidade das plataformas: guia prático',
-    excerpt: 'Entenda como funciona a remoção de conteúdos ilícitos, os deveres das plataformas e os direitos dos usuários segundo o Marco Civil, LGPD e CDC.',
-    date: '2026-11-04',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1756908992154-c8a89f5e517f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzODA4MTEwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-por-conteudo-ilicito-na-internet-regras-plataformas-e-reparacao-de-danos',
-    title: 'Responsabilidade por Conteúdo Ilícito na Internet: Regras, Plataformas e Reparação de Danos',
-    excerpt: 'Entenda quem responde pela publicação de conteúdo ilícito na internet. Conheça as regras do Marco Civil, as exceções para remoção e como buscar indenização civil.',
-    date: '2026-11-03',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1606606767399-01e271823a2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNzM3MzUyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-completo',
-    title: 'Remoção de Conteúdo Online e Responsabilidade das Plataformas: Guia Completo',
-    excerpt: 'Guia prático e jurídico sobre remoção de conteúdo ilícito na internet, responsabilidade das plataformas, Marco Civil da Internet, LGPD e jurisprudência atual.',
-    date: '2026-11-02',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1614064548306-51cd89c21764?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNjU4ODAzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'invasao-de-dispositivo-informatico-aspectos-legais-crimes-e-consequencias-juridicas',
-    title: 'Invasão de Dispositivo Informático: Aspectos Legais, Crimes e Consequências Jurídicas',
-    excerpt: 'Entenda o crime de invasão de dispositivo informático (Art. 154-A do CP), suas consequências penais e cíveis, e como se proteger juridicamente no ambiente digital.',
-    date: '2026-11-02',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1595896424050-f70867364590?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNjQyMjE3fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'e-commerce-e-direito-de-arrependimento-guia-pratico-dos-seus-direitos',
-    title: 'E-Commerce e Direito de Arrependimento: Guia Prático dos Seus Direitos',
-    excerpt: 'Entenda como funciona o direito de arrependimento em compras online, prazos de 7 dias, regras de frete de devolução e o que diz a jurisprudência.',
-    date: '2026-11-01',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1602130520529-8a9be291ca62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNTU4NzgxfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'invasao-de-dispositivo-informatico-consequencias-juridicas-e-direitos-da-vitima',
-    title: 'Invasão de Dispositivo Informático: Consequências Jurídicas e Direitos da Vítima',
-    excerpt: 'Descubra o que é a invasão de dispositivo informático segundo o Artigo 154-A do Código Penal, as sanções aplicáveis, a responsabilidade civil e como agir ao ser vítima de crimes cibernéticos.',
-    date: '2026-11-01',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1667372335962-5fd503a8ae5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNTQ0NzA5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-dos-marketplaces-nas-relacoes-de-consumo',
-    title: 'Responsabilidade dos Marketplaces nas Relações de Consumo',
-    excerpt: 'Entenda a responsabilidade civil e a solidariedade dos marketplaces em falhas de entrega, fraudes e defeitos de produtos no e-commerce.',
-    date: '2026-10-31',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNDcwMTY4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'invasao-de-dispositivo-informatico-crime-direitos-e-consequencias-juridicas',
-    title: 'Invasão de Dispositivo Informático: Crime, Direitos e Consequências Jurídicas',
-    excerpt: 'Entenda o crime de invasão de dispositivo informático (Art. 154-A do CP), reparações cíveis, LGPD e o passo a passo para proteger seus direitos digitais em caso de ataques cibernéticos.',
-    date: '2026-10-31',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1636054354111-620bb6a7d982?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzNDU2NTgyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
   {
     slug: 'responsabilidade-civil-por-danos-na-internet-direitos-e-indenizacoes',
@@ -793,45 +409,13 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1571818684035-c1afe7eab7f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMjg2MjA1fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'cyberbullying-e-consequencias-juridicas-no-brasil-direitos-penas-e-como-agir',
-    title: 'Cyberbullying e Consequências Jurídicas no Brasil: Direitos, Penas e Como Agir',
-    excerpt: 'Entenda as leis brasileiras sobre cyberbullying, a recente Lei 14.811/2024, as penas criminais, a reparação por danos morais e os passos jurídicos para vítimas e famílias.',
-    date: '2026-10-28',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1608742213509-815b97c30b36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMjE1MDUzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'marco-civil-da-internet-seus-reflexos-praticos-e-direitos-digitais',
-    title: 'Marco Civil da Internet: Seus Reflexos Práticos e Direitos Digitais',
-    excerpt: 'Compreenda o Marco Civil da Internet (Lei 12.965/14): neutralidade de rede, responsabilidade de plataformas, guarda de logs e proteção à privacidade.',
-    date: '2026-10-28',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1694340016914-e684a924f5b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTk5NDEzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'contratos-de-software-e-licencas-de-uso-guia-juridico-completo-para-empresas-e-usuarios',
-    title: 'Contratos de Software e Licenças de Uso: Guia Jurídico Completo para Empresas e Usuários',
-    excerpt: 'Entenda as regras essenciais dos contratos de software, licenças de uso, SaaS e LGPD no Direito Digital brasileiro com a advogada especialista Lisomar Barbosa.',
-    date: '2026-10-27',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1589225992735-1c7ff828fedc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTI4MzkzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-civil-por-danos-na-internet-guia-completo-dos-seus-direitos',
-    title: 'Responsabilidade Civil por Danos na Internet: Guia Completo dos Seus Direitos',
-    excerpt: 'Entenda como funciona a indenização por danos morais e materiais na internet segundo o Marco Civil, o Código Civil e o CDC. Saiba como agir e se proteger.',
-    date: '2026-10-27',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1589225992720-bae0fde0c592?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMTEwMTM1fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
 
   {
     slug: 'contratos-digitais-e-sua-validade-juridica-guia-pratico-e-legal',
@@ -853,65 +437,17 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1694283798186-90d1459eef3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkzMDI2Njc5fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'fraudes-eletronicas-e-o-direito-penal-crimes-riscos-e-responsabilidades',
-    title: 'Fraudes Eletrônicas e o Direito Penal: Crimes, Riscos e Responsabilidades',
-    excerpt: 'Entenda como o Direito Penal brasileiro pune fraudes eletrônicas, quais são os crimes virtuais mais comuns e como buscar a reparação de prejuízos.',
-    date: '2026-10-25',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1571818684035-c1afe7eab7f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyOTQ5MDAyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'nfts-e-propriedade-intelectual-guia-juridico-para-o-mercado-digital',
-    title: 'NFTs e Propriedade Intelectual: Guia Jurídico para o Mercado Digital',
-    excerpt: 'Entenda o impacto dos NFTs nos direitos autorais no Brasil. Análise da Lei 9.610/98, CDC e LGPD com orientações práticas para criadores e investidores.',
-    date: '2026-10-24',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1692607431230-5fabd2b717cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyODYxNzIyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'assedio-digital-e-responsabilidade-juridica-das-plataformas',
-    title: 'Assédio digital e responsabilidade jurídica das plataformas',
-    excerpt: 'Entenda os direitos das vítimas, a legislação aplicável e como responsabilizar plataformas por falhas na moderação de conteúdo abusivo.',
-    date: '2026-10-24',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1780723877285-5f8ae020f727?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyODQ1MjAxfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'golpes-digitais-e-a-responsabilidade-juridica-das-plataformas-de-internet',
-    title: 'Golpes digitais e a responsabilidade jurídica das plataformas de internet',
-    excerpt: 'Entenda quando redes sociais, bancos e plataformas digitais devem indenizar vítimas de fraudes e golpes virtuais segundo a legislação e jurisprudência brasileira.',
-    date: '2026-10-23',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1542903660-eedba2cda473?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNzc4NzY5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'revenge-porn-e-tutela-juridica-da-vitima-guia-completo-sobre-direitos-e-protecao-digital',
-    title: 'Revenge Porn e Tutela Jurídica da Vítima: Guia Completo sobre Direitos e Proteção Digital',
-    excerpt: 'Compreenda o enquadramento penal do vazamento de fotos e vídeos íntimos, como exigir a remoção de conteúdos na internet e buscar reparações financeiras pelos danos sofridos.',
-    date: '2026-10-23',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1581193633211-42cf83aaa734?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNzYwOTI3fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'monitoramento-de-empregados-e-protecao-de-dados-limites-legais-e-lgpd',
-    title: 'Monitoramento de Empregados e Proteção de Dados: Limites Legais e LGPD',
-    excerpt: 'Entenda os limites legais do monitoramento de empregados segundo a LGPD e CLT, direitos do trabalhador e como evitar abusos na fiscalização empresarial corporativa.',
-    date: '2026-10-22',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1579803167387-e9e0d40a9586?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNjc2MDI2fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
+
+
 
   {
     slug: 'provas-digitais-importancia-e-admissibilidade-nos-processos-judiciais',
@@ -923,35 +459,11 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1618058313199-9037610ec161?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNjA2OTE2fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'responsabilidade-de-marketplaces-nas-relacoes-de-consumo',
-    title: 'Responsabilidade de marketplaces nas relações de consumo',
-    excerpt: 'Entenda como a legislação brasileira define a responsabilidade de marketplaces e quais direitos o consumidor possui ao comprar em plataformas digitais.',
-    date: '2026-10-21',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1782700573234-6ca95532a555?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNTg5NTQwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'o-marco-civil-da-internet-na-pratica-direitos-deveres-e-responsabilidades-digitais',
-    title: 'O Marco Civil da Internet na Prática: Direitos, Deveres e Responsabilidades Digitais',
-    excerpt: 'Entenda os reflexos práticos do Marco Civil da Internet no Brasil, a responsabilidade de redes sociais, remoção de conteúdos, guarda de logs e a proteção dos seus direitos digitais.',
-    date: '2026-10-20',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1537430548591-5006ebd2d8a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNTAyOTA2fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'preservacao-de-provas-digitais-em-conflitos-juridicos-guia-pratico-e-legal',
-    title: 'Preservação de Provas Digitais em Conflitos Jurídicos: Guia Prático e Legal',
-    excerpt: 'Entenda como preservar mensagens, e-mails e prints de forma válida perante a Justiça. Conheça as exigências legais, ata notarial, LGPD e cadeia de custódia.',
-    date: '2026-10-19',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1542024477705-da3c99571800?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyNDIzNDMwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
 
   {
     slug: 'deepfake-responsabilidade-civil-e-penal-no-brasil',
@@ -963,15 +475,7 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1561148272-d0ef93ca98aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMzQzMDEwfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'contratos-digitais-validade-juridica-e-cuidados-essenciais',
-    title: 'Contratos digitais: validade jurídica e cuidados essenciais',
-    excerpt: 'Entenda a validade dos contratos eletrônicos no Brasil, legislação aplicável e boas práticas para evitar riscos.',
-    date: '2026-10-18',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1782221175646-9cbc0ef819fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMzI2NjgxfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
 
   {
     slug: 'ataques-virtuais-e-responsabilidade-civil-guia-dos-seus-direitos',
@@ -1003,45 +507,13 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1607944023727-62f96d76b2d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMTczMDEzfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'revenge-porn-e-tutela-juridica-da-vitima-protecao-direitos-e-medidas-cabiveis',
-    title: 'Revenge Porn e Tutela Jurídica da Vítima: Proteção, Direitos e Medidas Cabíveis',
-    excerpt: 'Entenda como a legislação brasileira protege vítimas de revenge porn, quais são os crimes praticados, o papel do Marco Civil e como agir rapidamente para remover conteúdos.',
-    date: '2026-10-16',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1771789642871-389d3ec88440?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMTU2Mjc3fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'revenge-porn-como-a-lei-protege-a-vitima-e-quais-sao-os-passos-para-buscar-justica',
-    title: 'Revenge porn: como a lei protege a vítima e quais são os passos para buscar justiça',
-    excerpt: 'Entenda o que caracteriza o revenge porn, a tutela jurídica disponível e como agir para garantir seus direitos e obter reparação.',
-    date: '2026-10-14',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkyMDAxODE1fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'golpes-digitais-e-responsabilidade-das-plataformas-o-que-voce-precisa-saber',
-    title: 'Golpes digitais e responsabilidade das plataformas: o que você precisa saber',
-    excerpt: 'Entenda como os golpes digitais funcionam, quais são as responsabilidades das plataformas e como se proteger conforme o CDC, LGPD e Marco Civil.',
-    date: '2026-10-12',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1616854675471-17b4fb2771b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxODI2MTE5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'estelionato-eletronico-e-direito-penal-tipificacao-penas-e-recuperacao-de-valores',
-    title: 'Estelionato Eletrônico e Direito Penal: Tipificação, Penas e Recuperação de Valores',
-    excerpt: 'Entenda o estelionato eletrônico no Direito Penal: as penas do Art. 171 § 2º-A, a jurisprudência, a responsabilidade dos bancos e como reaver prejuízos.',
-    date: '2026-10-11',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1790172068601-c192a0c1c0b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNzQ0MDg0fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
 
   {
     slug: 'direito-ao-esquecimento-na-internet-limites-e-como-exercer-seus-direitos',
@@ -1053,15 +525,7 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1645562249772-970ddfe33cd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNzMwMjE0fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'stalking-virtual-entenda-as-consequencias-juridicas-e-como-se-proteger',
-    title: 'Stalking virtual: entenda as consequências jurídicas e como se proteger',
-    excerpt: 'Artigo completo sobre stalking virtual, legislação aplicável, direitos da vítima e passos práticos para denunciar e prevenir.',
-    date: '2026-10-10',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1658909896496-3a9c405ca472?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNjU1ODI5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
 
   {
     slug: 'direito-ao-anonimato-na-internet-fundamentos-limites-e-protecao-pratica',
@@ -1073,35 +537,11 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1643302528971-ecbe713ffb20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNjQyMDUxfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'estelionato-eletronico-analise-penal-e-protecao-ao-consumidor',
-    title: 'Estelionato eletrônico: análise penal e proteção ao consumidor',
-    excerpt: 'Entenda a tipificação, as modalidades e as defesas jurídicas contra o estelionato praticado por meios eletrônicos, com base no Código Penal, CDC, LGPD e jurisprudência atual.',
-    date: '2026-10-09',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1762267683517-6e9bc20675e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNTczMjUyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'monitoramento-de-empregados-e-protecao-de-dados-direitos-e-limites-legais',
-    title: 'Monitoramento de empregados e proteção de dados: direitos e limites legais',
-    excerpt: 'Entenda como a LGPD, o CDC e o Marco Civil regulam o monitoramento no trabalho e quais cuidados a empresa deve tomar para evitar sanções.',
-    date: '2026-10-08',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1790746442364-1bb1046166a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNDcyNzg5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'marco-civil-da-internet-reflexos-praticos-para-usuarios-e-empresas',
-    title: 'Marco Civil da Internet: reflexos práticos para usuários e empresas',
-    excerpt: 'Entenda como o Marco Civil da Internet impacta direitos, responsabilidades e a proteção de dados no dia a dia digital.',
-    date: '2026-10-07',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1652532466485-b4dba5ac64b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxNDAyMjEyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
 
   {
     slug: 'monitoramento-de-empregados-e-protecao-de-dados-limites-trabalhistas-e-a-lgpd',
@@ -1113,15 +553,7 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxMjk4MjE3fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'phishing-e-engenharia-social-aspectos-juridicos-e-protecao-do-consumidor',
-    title: 'Phishing e engenharia social: aspectos jurídicos e proteção do consumidor',
-    excerpt: 'Entenda como a lei brasileira tipifica phishing, quais direitos você tem e como se proteger contra golpes de engenharia social.',
-    date: '2026-10-04',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1768861812598-33dfaec89765?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxMTIxNjc0fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
 
   {
     slug: 'criptomoedas-e-regulamentacao-juridica-no-brasil-o-guia-completo-para-investidores',
@@ -1133,45 +565,13 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1585079374502-415f8516dcc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxMDQ5NDY2fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'cyberbullying-no-brasil-aspectos-legais-e-protecao-das-vitimas',
-    title: 'Cyberbullying no Brasil: aspectos legais e proteção das vítimas',
-    excerpt: 'Entenda as consequências jurídicas do cyberbullying, leis aplicáveis e como proteger seus direitos online.',
-    date: '2026-10-03',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1758399743449-e87b218fa63c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkxMDMzMDE5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'fraudes-bancarias-digitais-responsabilidade-civil-e-como-se-proteger',
-    title: 'Fraudes bancárias digitais: responsabilidade civil e como se proteger',
-    excerpt: 'Entenda como funcionam as fraudes bancárias digitais, quem pode ser responsabilizado e quais medidas tomar para se proteger.',
-    date: '2026-10-02',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1581087724694-14c17b0c17fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwOTY3NDUyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-civil-por-danos-causados-na-internet-guia-pratico',
-    title: 'Responsabilidade civil por danos causados na internet: guia prático',
-    excerpt: 'Entenda como a legislação brasileira responsabiliza provedores, plataformas e usuários por danos online, com exemplos de jurisprudência e passos para proteger seus direitos.',
-    date: '2026-09-30',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1773245148743-c13c3b42095e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwNzk0NjQwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'stalking-virtual-direitos-legislacao-e-como-se-proteger',
-    title: 'Stalking virtual: direitos, legislação e como se proteger',
-    excerpt: 'Entenda o que configura stalking online, as penas previstas no Código Penal e na LGPD, e passos práticos para denunciar e se proteger.',
-    date: '2026-09-30',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1787676205159-aed31d4e142b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwNzc5NDA5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
 
   {
     slug: 'fraudes-eletronicas-como-o-direito-penal-protege-vitimas-e-responsabiliza-autores',
@@ -1183,35 +583,11 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1760548425298-22aa4b60fc16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwNTE2Mzg4fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'provas-digitais-relevancia-e-cuidados-em-processos-judiciais',
-    title: 'Provas digitais: relevância e cuidados em processos judiciais',
-    excerpt: 'Entenda como as provas digitais são admitidas, preservadas e valorizadas nos tribunais brasileiros, com base na LGPD, Marco Civil e jurisprudência.',
-    date: '2026-09-26',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1618385455730-2571c38966b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwNDQ0MDM4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'uso-indevido-de-imagem-na-internet-e-responsabilidade-civil',
-    title: 'Uso indevido de imagem na internet e responsabilidade civil',
-    excerpt: 'Entenda seus direitos e como agir quando sua imagem é usada sem autorização na web, com base na LGPD, CDC e Marco Civil.',
-    date: '2026-09-26',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1782088581730-a89b9c117757?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwNDI2Njk5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'crimes-contra-a-honra-na-internet-direitos-sancoes-e-como-se-proteger',
-    title: 'Crimes contra a honra na internet: direitos, sanções e como se proteger',
-    excerpt: 'Entenda os tipos de crimes contra a honra praticados online, a legislação aplicável e passos práticos para denunciar e se prevenir.',
-    date: '2026-09-25',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1573164713988-8665fc963095?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwMzQyNDMzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
 
   {
     slug: 'estelionato-eletronico-e-direito-penal-direitos-provas-e-responsabilidades-das-instituicoes',
@@ -1233,55 +609,15 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1782330300716-63c167c5efac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwMTg2OTE3fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'calunia-e-injuria-no-ambiente-digital-direitos-provas-e-protecao',
-    title: 'Calúnia e injúria no ambiente digital: direitos, provas e proteção',
-    excerpt: 'Entenda como a legislação brasileira trata calúnia e injúria praticadas na internet, quais provas coletar e como se proteger juridicamente.',
-    date: '2026-09-21',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1763568258439-de52f4b4e7f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzkwMDE3NDI5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'calunia-e-injuria-na-internet-direitos-provas-e-como-agir-em-casos-de-ataques-virtuais',
-    title: 'Calúnia e injúria na internet: direitos, provas e como agir em casos de ataques virtuais',
-    excerpt: 'Guia jurídico completo sobre calúnia e injúria digital. Saiba como identificar ofensas, produzir provas válidas, buscar indenização e acionar a Justiça.',
-    date: '2026-09-20',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1540569876033-6e5d046a1d77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5OTI0NDk3fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'calunia-e-injuria-no-ambiente-digital-como-se-proteger-e-agir-juridicamente',
-    title: 'Calúnia e Injúria no Ambiente Digital: Como se Proteger e Agir Juridicamente',
-    excerpt: 'Entenda o que caracteriza calúnia e injúria na internet, saiba seus direitos e veja passos práticos para denunciar e se defender.',
-    date: '2026-09-20',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1762340280248-66d1dfed1182?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5OTA4OTU4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'calunia-e-injuria-no-ambiente-digital-direitos-provas-e-defesa',
-    title: 'Calúnia e injúria no ambiente digital: direitos, provas e defesa',
-    excerpt: 'Entenda como calúnia e injúria ocorrem online, quais provas coletar, a legislação aplicável e passos práticos para se proteger e buscar reparação.',
-    date: '2026-09-19',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1718241905916-1f9786324de9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5ODM3MzUxfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'ataques-virtuais-e-responsabilidade-civil-como-funciona-a-reparacao-de-danos-na-era-digital',
-    title: 'Ataques Virtuais e Responsabilidade Civil: Como Funciona a Reparação de Danos na Era Digital',
-    excerpt: 'Entenda como a legislação brasileira trata os ataques virtuais, de quem é a responsabilidade pelos prejuízos e como buscar a reparação de danos materiais e morais na justiça.',
-    date: '2026-09-19',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1536926568015-57bb3c08fe10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5ODIwNzkyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
+
 
   {
     slug: 'calunia-e-injuria-no-ambiente-digital-o-que-voce-precisa-saber',
@@ -1293,35 +629,11 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1782330300311-fbe6f4389012?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NzUyNjI3fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'calunia-e-injuria-no-ambiente-digital-seus-direitos-e-como-agir',
-    title: 'Calúnia e Injúria no Ambiente Digital: Seus Direitos e Como Agir',
-    excerpt: 'Entenda a diferença entre calúnia e injúria na internet, as consequências penais e cíveis, e o passo a passo para preservar provas e buscar justiça.',
-    date: '2026-09-18',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1598495037740-2c360cf49e50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NzM1ODE2fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'calunia-e-injuria-no-ambiente-digital-direitos-e-protecao',
-    title: 'Calúnia e injúria no ambiente digital: direitos e proteção',
-    excerpt: 'Entenda como a lei brasileira trata calúnia e injúria praticadas online e quais medidas tomar para se proteger.',
-    date: '2026-09-17',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1761122827167-159d1d272313?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NjY3ODUwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'calunia-e-injuria-no-ambiente-digital-direitos-responsabilidades-e-como-se-proteger',
-    title: 'Calúnia e injúria no ambiente digital: direitos, responsabilidades e como se proteger',
-    excerpt: 'Entenda como a lei protege sua honra online, quais são os deveres das plataformas e quais medidas tomar ao ser vítima de calúnia ou injúria na internet.',
-    date: '2026-09-17',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1767481732836-f2ca9079e4ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NjUwNjczfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
 
   {
     slug: 'assedio-digital-e-responsabilidade-das-plataformas-guia-juridico',
@@ -1333,35 +645,11 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NTgxNTczfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'calunia-e-injuria-na-internet-seus-direitos-e-como-agir-legamente',
-    title: 'Calúnia e Injúria na Internet: Seus Direitos e Como Agir Legamente',
-    excerpt: 'Aprenda a identificar e combater calúnia e injúria no ambiente digital. Entenda a legislação, como preservar provas e buscar indenização com a advogada Lisomar Barbosa.',
-    date: '2026-09-16',
-    readTime: '11 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1762242298589-582f5f6c3fb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NTY0ODI3fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'assinaturas-eletronicas-e-a-validade-dos-negocios-juridicos',
-    title: 'Assinaturas Eletrônicas e a Validade dos Negócios Jurídicos',
-    excerpt: 'Entenda como as assinaturas eletrônicas garantem a validade jurídica de contratos no Brasil, os tipos legais e como assegurar proteção jurídica em negócios digitais.',
-    date: '2026-09-15',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1706759755851-6163305080f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NDk1MTcwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'calunia-e-injuria-na-internet-seus-direitos-e-como-agir-no-ambiente-digital',
-    title: 'Calúnia e Injúria na Internet: Seus Direitos e Como Agir no Ambiente Digital',
-    excerpt: 'Saiba como identificar, provar e combater crimes contra a honra como calúnia e injúria cometidos nas redes sociais e na internet, resguardando seus direitos com eficácia.',
-    date: '2026-09-15',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1717501219184-c3fc77f501c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NDc4MzQxfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
 
   {
     slug: 'liberdade-de-expressao-na-internet-e-seus-limites-juridicos',
@@ -1373,25 +661,9 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1748609523112-da78cb7210a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5Mzk3OTA1fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'preservacao-de-provas-digitais-como-validar-mensagens-e-prints-em-processos-judiciais',
-    title: 'Preservação de Provas Digitais: Como Validar Mensagens e Prints em Processos Judiciais',
-    excerpt: 'Aprenda como preservar prints, conversas de WhatsApp e e-mails com validade jurídica no Brasil, utilizando ata notarial, blockchain e cadeia de custódia segundo o CPC e a LGPD.',
-    date: '2026-09-13',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1706759755831-bbbcca338f67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5MzE5ODAzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'lgpd-e-protecao-de-dados-pessoais-nas-relacoes-digitais',
-    title: 'LGPD e Proteção de Dados Pessoais nas Relações Digitais',
-    excerpt: 'Entenda como a Lei Geral de Proteção de Dados (LGPD) protege sua privacidade no ambiente digital e quais as obrigações das empresas no tratamento de informações.',
-    date: '2026-09-13',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1718241905559-f76f2718ddc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5MzA1MjEwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
 
   {
     slug: 'responsabilidade-de-marketplaces-nas-relacoes-de-consumo-o-que-diz-a-lei',
@@ -1403,15 +675,7 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1677442135136-760c813028c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5MjMxNTE0fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'stalking-virtual-e-suas-consequencias-juridicas-no-brasil',
-    title: 'Stalking Virtual e Suas Consequências Jurídicas no Brasil',
-    excerpt: 'Entenda as consequências penais e cíveis do stalking virtual, a legislação aplicável como a Lei 14.132/2021 e como agir juridicamente perante a perseguição online.',
-    date: '2026-09-12',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1544847558-3ccacb31ee7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5MjE0ODU5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
 
   {
     slug: 'vazamento-de-dados-e-possiveis-consequencias-juridicas',
@@ -1433,65 +697,17 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1718241905439-3562f088758d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5MTMwNDY4fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'contratos-de-software-e-licencas-de-uso-guia-juridico-completo',
-    title: 'Contratos de Software e Licenças de Uso: Guia Jurídico Completo',
-    excerpt: 'Entenda os principais pontos legais, direitos do consumidor e obrigações das partes em contratos de software e licenças de uso.',
-    date: '2026-09-10',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1525540810550-5032f5d191b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5MDYxNDczfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'crimes-contra-a-honra-na-internet-direitos-penas-e-como-se-proteger',
-    title: 'Crimes contra a honra na internet: direitos, penas e como se proteger',
-    excerpt: 'Entenda os crimes de calúnia, difamação e injúria praticados online, a legislação aplicável e passos práticos para denunciar e se proteger.',
-    date: '2026-09-10',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1590098563837-5e7669b27e55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5MDQ0NTIwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'direito-ao-anonimato-na-internet-limites-e-protecoes-legais',
-    title: 'Anonimato, privacidade e identificação na internet: limites legais',
-    excerpt: 'Entenda a diferença entre privacidade, sigilo de dados e identificação de usuários nos limites da legislação brasileira.',
-    date: '2026-09-09',
-    readTime: '11 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1738641928061-e68c5e8e2f2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4OTc1MDY2fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'provas-digitais-e-sua-importancia-em-processos-judiciais-guia-completo',
-    title: 'Provas Digitais e Sua Importância em Processos Judiciais: Guia Completo',
-    excerpt: 'Entenda a validade, a coleta correta e a relevância das provas digitais nos processos judiciais brasileiros com a advogada especialista Lisomar Barbosa.',
-    date: '2026-09-09',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1592383010275-b028451b2947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4OTU4NDkzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'contratos-digitais-e-sua-validade-juridica-guia-completo-para-garantir-seguranca-e-eficacia',
-    title: 'Contratos Digitais e sua Validade Jurídica: Guia Completo para Garantir Segurança e Eficácia',
-    excerpt: 'Descubra como funcionam os contratos digitais no Brasil, as exigências de assinatura eletrônica, leis aplicáveis e como garantir a validade jurídica de suas transações online.',
-    date: '2026-09-08',
-    readTime: '11 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1762340278016-f5bb276dcf76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4ODcxNTk5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'responsabilidade-por-conteudo-ilicito-na-internet-guia-completo',
-    title: 'Responsabilidade por Conteúdo Ilícito na Internet: Guia Completo',
-    excerpt: 'Entenda a responsabilidade civil e criminal por conteúdos ilícitos na internet, os limites do Marco Civil da Internet e como agir em caso de agressões virtuais.',
-    date: '2026-09-07',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1598495037740-2c360cf49e50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4ODA1NTMzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
+
+
 
   {
     slug: 'protecao-de-menores-na-internet-guia-completo-sobre-as-obrigacoes-legais-das-plataformas-e-pais',
@@ -1503,15 +719,7 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1702368198452-d89194714d70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4NzEzMjE3fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'vazamento-de-dados-consequencias-juridicas-e-como-se-proteger',
-    title: 'Vazamento de dados: consequências jurídicas e como se proteger',
-    excerpt: 'Entenda as implicações legais de vazamentos de dados no Brasil, baseadas na LGPD, CDC e jurisprudência, e saiba quais medidas adotar.',
-    date: '2026-09-06',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1760548425298-22aa4b60fc16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4Njk2MTk0fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
 
   {
     slug: 'phishing-e-engenharia-social-aspectos-juridicos-e-direitos-das-vitimas',
@@ -1523,55 +731,15 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1595896424050-f70867364590?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4NjQ1OTA4fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'ofensas-nas-redes-sociais-consequencias-juridicas-e-como-se-proteger',
-    title: 'Ofensas nas redes sociais: consequências jurídicas e como se proteger',
-    excerpt: 'Entenda o que constitui ofensa nas redes, quais leis se aplicam e quais medidas você pode tomar para se defender ou evitar problemas.',
-    date: '2026-09-05',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1610465299996-30f240ac2b1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4NjA4NjM3fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'monitoramento-de-empregados-e-lgpd-limites-juridicos-e-privacidade-no-trabalho',
-    title: 'Monitoramento de Empregados e LGPD: Limites Jurídicos e Privacidade no Trabalho',
-    excerpt: 'Entenda os limites do monitoramento de funcionários à luz da LGPD e da CLT. Saiba como proteger a privacidade dos trabalhadores e evitar graves passivos trabalhistas.',
-    date: '2026-09-05',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1590098563831-d28f8c52726b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4NjA2MDMzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'ataques-virtuais-e-responsabilidade-civil-por-danos-causados-guia-pratico',
-    title: 'Ataques virtuais e responsabilidade civil por danos causados: guia prático',
-    excerpt: 'Entenda como a legislação brasileira trata a responsabilidade civil decorrente de ataques cibernéticos e quais medidas proteger seus direitos.',
-    date: '2026-09-03',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1536926568015-57bb3c08fe10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4NDU2NTU5fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'stalking-virtual-consequencias-juridicas-e-como-se-proteger',
-    title: 'Stalking virtual: consequências jurídicas e como se proteger',
-    excerpt: 'Entenda o que configura stalking virtual, as penas previstas no Código Penal e na LGPD, e saiba quais medidas práticas adotar para denunciar e se proteger.',
-    date: '2026-09-03',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1562408590-e32931084e23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4NDM4MDI4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'direito-de-arrependimento-no-e-commerce-regras-e-praticas',
-    title: 'Direito de Arrependimento no E-commerce: Regras e Práticas',
-    excerpt: 'Entenda como o CDC garante o arrependimento em compras online, prazos, devoluções e obrigações das lojas virtuais.',
-    date: '2026-09-02',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1588460789007-a79cfe129bcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4MzcxMzYyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
+
 
   {
     slug: 'uso-indevido-de-imagem-na-internet-responsabilidade-civil-e-protecao-de-direitos',
@@ -1583,15 +751,7 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1782330421256-c65e36240e05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4MzUyODY1fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'nfts-e-propriedade-intelectual-o-que-voce-realmente-possui-no-mundo-digital',
-    title: 'NFTs e Propriedade Intelectual: O que você realmente possui no mundo digital?',
-    excerpt: 'Entenda a relação entre NFTs e direitos autorais. Aprenda a distinguir a posse de um token da propriedade da obra digital e como proteger seus direitos no ambiente Web3.',
-    date: '2026-09-01',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1748609523112-da78cb7210a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4Mjg1MDcyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
 
   {
     slug: 'cyberbullying-e-consequencias-juridicas-no-brasil-direitos-e-responsabilidades',
@@ -1603,25 +763,9 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1636484227749-9bbeaf58be1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4MjY4NzQxfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'responsabilidade-dos-provedores-de-internet-no-brasil-guia-juridico',
-    title: 'Responsabilidade dos Provedores de Internet no Brasil: Guia Jurídico',
-    excerpt: 'Entenda como funciona a responsabilidade civil dos provedores de internet no Brasil, as regras do Marco Civil da Internet, da LGPD e os direitos dos usuários nas redes.',
-    date: '2026-08-31',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4MjA2Mzg4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'marco-civil-da-internet-e-seus-reflexos-praticos-na-protecao-de-direitos-digitais-no-brasil',
-    title: 'Marco Civil da Internet e seus Reflexos Práticos na Proteção de Direitos Digitais no Brasil',
-    excerpt: 'Entenda os princípios do Marco Civil da Internet (Lei 12.965/14), neutralidade da rede, guarda de registros e como a legislação protege seus direitos no ambiente digital.',
-    date: '2026-08-31',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1771922748624-b205cf5d002d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4MTkyMDI0fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
 
   {
     slug: 'stalking-virtual-consequencias-juridicas-e-como-se-proteger-da-perseguicao-online',
@@ -1633,45 +777,13 @@ export const blogPosts: BlogPost[] = [
     image: 'https://images.unsplash.com/photo-1758525589668-6fe313595396?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4MTEzMTgwfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
 
-  {
-    slug: 'estelionato-eletronico-e-direito-penal-direitos-penas-e-como-agir-em-casos-de-fraudes-virtuais',
-    title: 'Estelionato Eletrônico e Direito Penal: Direitos, Penas e Como Agir em Casos de Fraudes Virtuais',
-    excerpt: 'Entenda as regras do estelionato eletrônico no Direito Penal brasileiro, as penas da Lei 14.155/2021 e os passos para reaver prejuízos e buscar justiça.',
-    date: '2026-08-30',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1756908992154-c8a89f5e517f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4MDk3MjEwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'fraudes-bancarias-digitais-e-responsabilidade-civil-direitos-do-consumidor',
-    title: 'Fraudes bancárias digitais e responsabilidade civil: direitos do consumidor',
-    excerpt: 'Entenda como a legislação brasileira protege vítimas de golpes online e quais medidas adotar para buscar reparação.',
-    date: '2026-08-29',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1748609523112-da78cb7210a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4MDI1MTI4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'invasao-de-dispositivo-informatico-consequencias-juridicas-e-como-se-proteger',
-    title: 'Invasão de Dispositivo Informático: Consequências Jurídicas e Como se Proteger',
-    excerpt: 'Entenda as penalidades previstas no Código Penal, LGPD e Marco Civil para invasão de dispositivos, seus direitos e medidas práticas de defesa.',
-    date: '2026-08-29',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1782330300444-4acba20c673e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg4MDEwODg1fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
 
-  {
-    slug: 'fraudes-eletronicas-e-suas-consequencias-no-direito-penal-brasileiro',
-    title: 'Fraudes Eletrônicas e suas Consequências no Direito Penal Brasileiro',
-    excerpt: 'Entenda como o Direito Penal pune golpes virtuais, estelionato digital e invasão de dispositivos, além de saber como agir e se proteger perante a lei.',
-    date: '2026-08-29',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1632154131447-969e46f0b29b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTk4NzkzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
 
   {
     slug: 'crimes-digitais-e-os-limites-da-responsabilizacao-penal',
@@ -1682,51 +794,11 @@ export const blogPosts: BlogPost[] = [
     category: 'Direito Digital',
     image: 'https://images.unsplash.com/photo-1540569876033-6e5d046a1d77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTk3NzI2fA&ixlib=rb-4.1.0&q=80&w=1080',
   },
-  {
-    slug: 'inteligencia-artificial-e-responsabilidade-civil-quem-paga-paga-pelo-dano',
-    title: 'Inteligência Artificial e Responsabilidade Civil: Quem Paga Paga Pelo Dano?',
-    excerpt: 'Entenda como a legislação brasileira trata os danos causados por inteligência artificial e conheça os seus direitos perante erros e falhas em algoritmos.',
-    date: '2026-08-29',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1525540810550-5032f5d191b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTY2MjAwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'golpes-digitais-e-responsabilidade-juridica-das-plataformas-guia-de-direitos',
-    title: 'Golpes Digitais e Responsabilidade Jurídica das Plataformas: Guia de Direitos',
-    excerpt: 'Entenda quando redes sociais, bancos e plataformas digitais respondem juridicamente por golpes virtuais e saiba como reaver seus prejuízos financeiros.',
-    date: '2026-08-28',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1706759755831-bbbcca338f67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTQ3MTgxfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'criptomoedas-e-regulamentacao-juridica-no-brasil-guia-completo',
-    title: 'Criptomoedas e regulamentação jurídica no Brasil: guia completo',
-    excerpt: 'Entenda o marco legal das criptomoedas, obrigações de exchanges, proteção ao consumidor e riscos de lavagem de dinheiro no Brasil.',
-    date: '2026-08-27',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3ODc0MjE3fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'direito-digital-e-responsabilidade-civil-nas-relacoes-online-guia-pratico',
-    title: 'Direito Digital e Responsabilidade Civil nas Relações Online: Guia Prático',
-    excerpt: 'Entenda a responsabilidade civil no ambiente virtual, como reparar danos morais e materiais na internet e o que dizem o Marco Civil, a LGPD e o CDC.',
-    date: '2026-08-26',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1592383010275-b028451b2947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3NzIwNDIyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'direito-ao-esquecimento-limites-da-remocao-de-conteudo-digital',
-    title: 'Direito ao Esquecimento: Limites da Remoção de Conteúdo Digital',
-    excerpt: 'Entenda o direito ao esquecimento na LGPD e no Marco Civil, limites legais, jurisprudência e como solicitar remoção de dados ou conteúdos online com segurança jurídica.',
-    date: '2026-08-25',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1485740112426-0c2549fa8c86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3NjIxMTQyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
+
+
   {
     slug: 'difamacao-nas-redes-sociais-e-responsabilidade-juridica',
     title: 'Difamação nas redes sociais e responsabilidade jurídica',
@@ -1736,132 +808,20 @@ export const blogPosts: BlogPost[] = [
     category: 'Direito Digital',
     image: 'https://images.unsplash.com/photo-1776243365952-1f103dea9bec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3NjE4MjkzfA&ixlib=rb-4.1.0&q=80&w=1080',
   },
-  {
-    slug: 'stalking-virtual-o-que-e-e-quais-as-consequencias-juridicas-no-brasil',
-    title: 'Stalking Virtual: O que é e quais as consequências jurídicas no Brasil',
-    excerpt: 'Entenda o que é stalking virtual, como se proteger e quais as ações legais previstas no Brasil, incluindo LGPD, Marco Civil e Lei 13.869/2019.',
-    date: '2026-08-24',
-    readTime: '7 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1751448555253-f39c06e29d82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3NTc3MTkxfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'contratos-digitais-validade-juridica-assinaturas-direitos',
-    title: 'Contratos digitais: validade jurídica, assinaturas e o que você precisa saber antes de clicar em "concordo"',
-    excerpt: 'Da assinatura eletrônica simples ao certificado digital ICP-Brasil, entenda como a lei brasileira trata os acordos firmados no ambiente online, quais são os seus direitos como consumidor e como se proteger em negociações virtuais.',
-    date: '2026-08-23',
-    readTime: '11 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1645562249772-970ddfe33cd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3NTIwMDg4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'ofensas-redes-sociais-consequencias-juridicas',
-    title: 'Ofensas nas redes sociais: quando a tela não protege — entenda seus direitos e como agir',
-    excerpt: 'Um comentário cruel, um print fora de contexto, uma fake news compartilhada em segundos. O ambiente digital potencializa danos à honra e à imagem, mas a lei não ficou para trás. Saiba o que configura crime, como funciona a reparação civil e quais passos dar para se proteger.',
-    date: '2026-08-23',
-    readTime: '11 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=1200',
-  },
-  {
-    slug: 'direito-do-consumidor-compras-online',
-    title: 'Seus direitos nas compras online: o que a lei garante quando o produto não chega ou chega diferente do combinado',
-    excerpt: 'Comprar pela internet virou rotina, mas poucos sabem exatamente o que a lei protege quando algo dá errado. Este artigo explica, em linguagem clara, os principais direitos do consumidor digital e como agir diante de problemas reais.',
-    date: '2026-08-23',
-    readTime: '8 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1697545806029-f22eb0f36bb2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3NTA3NjgyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'direito-anonimato-internet-limites',
-    title: 'Direito ao anonimato na internet: onde termina a liberdade e começa a responsabilidade',
-    excerpt: 'Entenda como a Constituição, o Marco Civil da Internet e a LGPD equilibram privacidade, liberdade de expressão e responsabilização por abusos no ambiente digital.',
-    date: '2026-08-23',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3NDk1ODE1fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'contratos-software-licencas-uso-direitos-deveres',
-    title: 'Contratos de software e licenças de uso: o que você precisa saber antes de clicar em "concordo"',
-    excerpt: 'Saiba como funcionam licenças de uso, contratos de SaaS, desenvolvimento por encomenda, portabilidade de dados e cláusulas contratuais que merecem atenção.',
-    date: '2026-08-23',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1783547351290-e3c2cb1cb1a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3NDg0NDIyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'perseguicao-digital-protecao-juridica-vitima',
-    title: 'Perseguição digital: quando a tela do celular vira uma ameaça real e o que a lei faz para proteger você',
-    excerpt: 'O stalking digital é uma forma real de violência. Entenda a proteção jurídica disponível, a importância das provas e as medidas cabíveis para cessar a conduta.',
-    date: '2026-08-23',
-    readTime: '10 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1768637757717-3e47abf07422?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3NDQ3NTM3fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'crimes-contra-honra-internet-guia-completo',
-    title: 'Crimes contra a honra na internet: o que a lei protege, como provar e o que fazer quando a ofensa vem da tela',
-    excerpt: 'Entenda as diferenças entre calúnia, difamação e injúria no ambiente digital, como preservar provas e por que agir rápido pode ser decisivo.',
-    date: '2026-08-23',
-    readTime: '12 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1762340273954-afe9b71819c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3NDUwNzA1fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'stalking-virtual-consequencias-juridicas-lei-14132-2021',
-    title: 'Stalking Virtual e suas Consequências Jurídicas: Análise Completa à Luz da Lei 14.132/2021, Marco Civil, LGPD e Jurisprudência',
-    excerpt: 'Artigo técnico sobre o crime de perseguição no ambiente digital, seus desdobramentos civis e penais e os deveres das plataformas.',
-    date: '2026-08-22',
-    readTime: '13 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1588873281272-14886ba1f737?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3NDM2MTcyfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'invasao-dispositivo-informatico-consequencias-juridicas',
-    title: 'Invasão de Dispositivo Informático: Análise Completa das Consequências Jurídicas no Ordenamento Brasileiro',
-    excerpt: 'Estudo sobre o crime de invasão de dispositivo informático, responsabilidade civil, preservação de provas digitais e impactos jurídicos no Brasil.',
-    date: '2026-08-22',
-    readTime: '11 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1756671994948-183e2d833da0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3NDQxODI4fA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'regulamentacao-criptomoedas',
-    title: 'Regulamentação de Criptomoedas no Brasil: Marco Legal e Perspectivas',
-    excerpt: 'Análise do marco legal das criptomoedas no Brasil, incluindo regulação, tributação e desafios jurídicos do mercado cripto.',
-    date: '2025-03-10',
-    readTime: '14 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=1200&auto=format&fit=crop&q=80',
-  },
-  {
-    slug: 'compliance-lgpd',
-    title: 'Compliance com a LGPD: Guia Completo para Empresas',
-    excerpt: 'Guia prático para implementação de programa de compliance com a Lei Geral de Proteção de Dados.',
-    date: '2025-02-20',
-    readTime: '16 min',
-    category: 'LGPD',
-    image: 'https://images.unsplash.com/photo-1633265486064-086b219458ec?w=1200&auto=format&fit=crop&q=80',
-  },
-  {
-    slug: 'fake-news-difamacao',
-    title: 'Fake News e Difamação Digital: Seus Direitos e Como se Defender',
-    excerpt: 'Como agir juridicamente contra fake news e difamação nas redes sociais, com foco em honra, imagem e responsabilidade.',
-    date: '2025-01-25',
-    readTime: '13 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&auto=format&fit=crop&q=80',
-  },
-  {
-    slug: 'protecao-dados-pessoais',
-    title: 'Proteção de Dados Pessoais: Seus Direitos como Titular',
-    excerpt: 'Conheça os principais direitos do titular de dados pessoais garantidos pela LGPD e como exercê-los.',
-    date: '2025-01-10',
-    readTime: '11 min',
-    category: 'LGPD',
-    image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&auto=format&fit=crop&q=80',
-  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   {
     slug: 'custodia-criptoativos',
     title: 'Custódia de Criptoativos: Aspectos Jurídicos e Melhores Práticas',
@@ -1871,15 +831,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Direito Digital',
     image: 'https://images.unsplash.com/photo-1621761191319-c6fb62004040?w=1200&auto=format&fit=crop&q=80',
   },
-  {
-    slug: 'crimes-ciberneticos',
-    title: 'Crimes Cibernéticos: Como se Proteger e Buscar Justiça',
-    excerpt: 'Guia sobre crimes cibernéticos no Brasil, preservação de provas, registro de ocorrência e reparação judicial.',
-    date: '2024-11-20',
-    readTime: '14 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&auto=format&fit=crop&q=80',
-  },
+
   {
     slug: 'instagram-hackeado',
     title: 'Instagram Hackeado: O Que Fazer e Seus Direitos',
@@ -1898,35 +850,9 @@ export const blogPosts: BlogPost[] = [
     category: 'Cripto',
     image: 'https://images.unsplash.com/photo-1605792657660-596af9009e82?w=1200&auto=format&fit=crop&q=80',
   },
-  {
-    slug: 'lgpd-erros-comuns',
-    title: 'LGPD: Erros Comuns na Implementação e Como Evitá-los',
-    excerpt: 'Conheça falhas frequentes na implementação da LGPD e como reduzir riscos regulatórios e operacionais.',
-    date: '2024-09-10',
-    readTime: '12 min',
-    category: 'LGPD',
-    image: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&auto=format&fit=crop&q=80',
-  },
-  {
-    slug: 'deepfake-e-responsabilidade-civil-e-penal-direitos-crimes-e-indenizacoes-no-direito-digital',
-    title: 'Deepfake e Responsabilidade Civil e Penal: Direitos, Crimes e Indenizações no Direito Digital',
-    excerpt: 'Entenda os impactos jurídicos do deepfake. Saiba quais crimes são configurados, como funciona a reparação civil por danos e como agir ao ter sua imagem ou voz clonada.',
-    description: 'Entenda os impactos jurídicos do deepfake. Saiba quais crimes são configurados, como funciona a reparação civil por danos e como agir ao ter sua imagem ou voz clonada.',
-    date: '2026-08-29',
-    readTime: '11 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1620570623737-efc0ec4ab486?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTYyMDIzfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
-  {
-    slug: 'lgpd-e-a-protecao-de-dados-pessoais-nas-relacoes-digitais-guia-completo-dos-seus-direitos',
-    title: 'LGPD e a Proteção de Dados Pessoais nas Relações Digitais: Guia Completo dos seus Direitos',
-    excerpt: 'Saiba como a LGPD e o Marco Civil da Internet protegem seus dados pessoais nas relações digitais. Descubra os direitos dos titulares e deveres das empresas no ambiente virtual.',
-    description: 'Saiba como a LGPD e o Marco Civil da Internet protegem seus dados pessoais nas relações digitais. Descubra os direitos dos titulares e deveres das empresas no ambiente virtual.',
-    date: '2026-08-28',
-    readTime: '9 min',
-    category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1677442135136-760c813028c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg3OTU5OTUwfA&ixlib=rb-4.1.0&q=80&w=1080',
-  },
+
+
+
   {
     slug: 'revenge-porn-e-tutela-juridica-da-vitima-seus-direitos-e-como-agir',
     title: 'Revenge Porn e Tutela Jurídica da Vítima: Seus Direitos e Como Agir',

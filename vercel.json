@@ -31,6 +31,676 @@
       ],
       "destination": "https://www.lisomarbarbosa.adv.br/:path*",
       "permanent": true
+    },
+    {
+      "source": "/artigos/assedio-digital-e-responsabilidade-juridica-das-plataformas",
+      "destination": "/artigos/assedio-digital-e-responsabilidade-das-plataformas-guia-juridico",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/assinaturas-eletronicas-e-a-validade-dos-negocios-juridicos",
+      "destination": "/artigos/validade-juridica-das-assinaturas-eletronicas-em-contratos-e-negocios",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/assinaturas-eletronicas-e-validade-dos-negocios-juridicos-no-brasil",
+      "destination": "/artigos/validade-juridica-das-assinaturas-eletronicas-em-contratos-e-negocios",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/assinaturas-eletronicas-e-validade-juridica-nos-negocios-digitais",
+      "destination": "/artigos/validade-juridica-das-assinaturas-eletronicas-em-contratos-e-negocios",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/ataques-virtuais-e-responsabilidade-civil-como-funciona-a-reparacao-de-danos-na-era-digital",
+      "destination": "/artigos/ataques-virtuais-e-responsabilidade-civil-guia-dos-seus-direitos",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/ataques-virtuais-e-responsabilidade-civil-por-danos-causados",
+      "destination": "/artigos/ataques-virtuais-e-responsabilidade-civil-guia-dos-seus-direitos",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/ataques-virtuais-e-responsabilidade-civil-por-danos-causados-guia-pratico",
+      "destination": "/artigos/ataques-virtuais-e-responsabilidade-civil-guia-dos-seus-direitos",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/ataques-virtuais-e-responsabilidade-civil-saiba-seus-direitos-e-como-obter-indenizacao",
+      "destination": "/artigos/ataques-virtuais-e-responsabilidade-civil-guia-dos-seus-direitos",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/calunia-e-injuria-na-internet-direitos-provas-e-como-agir-em-casos-de-ataques-virtuais",
+      "destination": "/artigos/calunia-e-injuria-no-ambiente-digital-o-que-voce-precisa-saber",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/calunia-e-injuria-na-internet-seus-direitos-e-como-agir-legamente",
+      "destination": "/artigos/calunia-e-injuria-no-ambiente-digital-o-que-voce-precisa-saber",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/calunia-e-injuria-na-internet-seus-direitos-e-como-agir-no-ambiente-digital",
+      "destination": "/artigos/calunia-e-injuria-no-ambiente-digital-o-que-voce-precisa-saber",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/calunia-e-injuria-no-ambiente-digital-aspectos-juridicos-e-producao-de-provas",
+      "destination": "/artigos/calunia-e-injuria-no-ambiente-digital-o-que-voce-precisa-saber",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/calunia-e-injuria-no-ambiente-digital-como-se-proteger-e-agir-juridicamente",
+      "destination": "/artigos/calunia-e-injuria-no-ambiente-digital-o-que-voce-precisa-saber",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/calunia-e-injuria-no-ambiente-digital-direitos-e-protecao",
+      "destination": "/artigos/calunia-e-injuria-no-ambiente-digital-o-que-voce-precisa-saber",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/calunia-e-injuria-no-ambiente-digital-direitos-provas-e-defesa",
+      "destination": "/artigos/calunia-e-injuria-no-ambiente-digital-o-que-voce-precisa-saber",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/calunia-e-injuria-no-ambiente-digital-direitos-provas-e-protecao",
+      "destination": "/artigos/calunia-e-injuria-no-ambiente-digital-o-que-voce-precisa-saber",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/calunia-e-injuria-no-ambiente-digital-direitos-responsabilidades-e-como-se-proteger",
+      "destination": "/artigos/calunia-e-injuria-no-ambiente-digital-o-que-voce-precisa-saber",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/calunia-e-injuria-no-ambiente-digital-seus-direitos-e-como-agir",
+      "destination": "/artigos/calunia-e-injuria-no-ambiente-digital-o-que-voce-precisa-saber",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/compliance-lgpd",
+      "destination": "/artigos/protecao-de-dados-pessoais-e-responsabilidade-no-ambiente-digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/contratos-de-software-e-licencas-de-uso-guia-juridico-completo",
+      "destination": "/artigos/contratos-de-software-e-licencas-de-uso-guia-juridico-pratico",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/contratos-de-software-e-licencas-de-uso-guia-juridico-completo-para-empresas-e-usuarios",
+      "destination": "/artigos/contratos-de-software-e-licencas-de-uso-guia-juridico-pratico",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/contratos-de-software-e-licencas-de-uso-guia-juridico-pratico-e-protecao-legal",
+      "destination": "/artigos/contratos-de-software-e-licencas-de-uso-guia-juridico-pratico",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/contratos-de-software-e-licencas-de-uso-o-que-voce-precisa-saber",
+      "destination": "/artigos/contratos-de-software-e-licencas-de-uso-guia-juridico-pratico",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/contratos-digitais-e-sua-validade-juridica-guia-completo-para-garantir-seguranca-e-eficacia",
+      "destination": "/artigos/contratos-digitais-e-sua-validade-juridica-guia-pratico-e-legal",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/contratos-digitais-e-sua-validade-juridica-no-brasil",
+      "destination": "/artigos/contratos-digitais-e-sua-validade-juridica-guia-pratico-e-legal",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/contratos-digitais-validade-juridica-assinaturas-direitos",
+      "destination": "/artigos/contratos-digitais-e-sua-validade-juridica-guia-pratico-e-legal",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/contratos-digitais-validade-juridica-e-cuidados-essenciais",
+      "destination": "/artigos/contratos-digitais-e-sua-validade-juridica-guia-pratico-e-legal",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/contratos-digitais-validade-juridica-e-principais-cuidados",
+      "destination": "/artigos/contratos-digitais-e-sua-validade-juridica-guia-pratico-e-legal",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/contratos-software-licencas-uso-direitos-deveres",
+      "destination": "/artigos/contratos-de-software-e-licencas-de-uso-guia-juridico-pratico",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/crimes-ciberneticos",
+      "destination": "/artigos/crimes-digitais-e-os-limites-da-responsabilizacao-penal",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/crimes-contra-a-honra-na-internet-direitos-penas-e-como-se-proteger",
+      "destination": "/artigos/crimes-contra-a-honra-na-internet-calunia-difamacao-e-injuria-no-ambiente-digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/crimes-contra-a-honra-na-internet-direitos-sancoes-e-como-se-proteger",
+      "destination": "/artigos/crimes-contra-a-honra-na-internet-calunia-difamacao-e-injuria-no-ambiente-digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/crimes-contra-a-honra-praticados-pela-internet-legislacao-provas-e-reparacao",
+      "destination": "/artigos/crimes-contra-a-honra-na-internet-calunia-difamacao-e-injuria-no-ambiente-digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/crimes-contra-honra-internet-guia-completo",
+      "destination": "/artigos/crimes-contra-a-honra-na-internet-calunia-difamacao-e-injuria-no-ambiente-digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/criptomoedas-e-regulamentacao-juridica-no-brasil-guia-completo",
+      "destination": "/artigos/criptomoedas-e-regulamentacao-juridica-no-brasil-o-guia-completo-para-investidores",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/criptomoedas-e-regulamentacao-juridica-no-brasil-panorama-atual",
+      "destination": "/artigos/criptomoedas-e-regulamentacao-juridica-no-brasil-o-guia-completo-para-investidores",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/cyberbullying-e-consequencias-juridicas-no-brasil-direitos-penas-e-como-agir",
+      "destination": "/artigos/cyberbullying-e-consequencias-juridicas-no-brasil-direitos-e-responsabilidades",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/cyberbullying-no-brasil-aspectos-legais-e-protecao-das-vitimas",
+      "destination": "/artigos/cyberbullying-e-consequencias-juridicas-no-brasil-direitos-e-responsabilidades",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/deepfake-e-responsabilidade-civil-e-penal-direitos-crimes-e-indenizacoes-no-direito-digital",
+      "destination": "/artigos/deepfake-responsabilidade-civil-e-penal-no-brasil",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/direito-anonimato-internet-limites",
+      "destination": "/artigos/direito-ao-anonimato-na-internet-fundamentos-limites-e-protecao-pratica",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/direito-ao-anonimato-na-internet-limites-e-protecoes-legais",
+      "destination": "/artigos/direito-ao-anonimato-na-internet-fundamentos-limites-e-protecao-pratica",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/direito-ao-esquecimento-limites-da-remocao-de-conteudo-digital",
+      "destination": "/artigos/direito-ao-esquecimento-na-internet-limites-e-como-exercer-seus-direitos",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/direito-de-arrependimento-no-e-commerce-regras-e-praticas",
+      "destination": "/artigos/ecommerce-e-direito-de-arrependimento-guia-completo-para-consumidores-e-lojistas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/direito-digital-e-responsabilidade-civil-nas-relacoes-online-guia-pratico",
+      "destination": "/artigos/responsabilidade-civil-por-danos-na-internet-direitos-e-indenizacoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/direito-do-consumidor-compras-online",
+      "destination": "/artigos/direito-do-consumidor-nas-compras-pela-internet-guia-completo-e-pratico",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/e-commerce-e-direito-de-arrependimento-guia-pratico-dos-seus-direitos",
+      "destination": "/artigos/ecommerce-e-direito-de-arrependimento-guia-completo-para-consumidores-e-lojistas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/e-commerce-e-direito-de-arrependimento-guia-pratico-para-consumidores-e-lojas-virtuais",
+      "destination": "/artigos/ecommerce-e-direito-de-arrependimento-guia-completo-para-consumidores-e-lojistas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/e-commerce-e-o-direito-de-arrependimento-guia-juridico-completo-do-consumidor",
+      "destination": "/artigos/ecommerce-e-direito-de-arrependimento-guia-completo-para-consumidores-e-lojistas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/estelionato-eletronico-analise-penal-e-protecao-ao-consumidor",
+      "destination": "/artigos/estelionato-eletronico-e-direito-penal-direitos-provas-e-responsabilidades-das-instituicoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/estelionato-eletronico-e-direito-penal-direitos-penas-e-como-agir-em-casos-de-fraudes-virtuais",
+      "destination": "/artigos/estelionato-eletronico-e-direito-penal-direitos-provas-e-responsabilidades-das-instituicoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/estelionato-eletronico-e-direito-penal-tipificacao-penas-e-recuperacao-de-valores",
+      "destination": "/artigos/estelionato-eletronico-e-direito-penal-direitos-provas-e-responsabilidades-das-instituicoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/estelionato-eletronico-e-o-direito-penal-penas-protecao-e-direitos-da-vitima",
+      "destination": "/artigos/estelionato-eletronico-e-direito-penal-direitos-provas-e-responsabilidades-das-instituicoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/fake-news-difamacao",
+      "destination": "/artigos/difamacao-nas-redes-sociais-e-responsabilidade-juridica",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/fraudes-bancarias-digitais-e-responsabilidade-civil-direitos-do-consumidor",
+      "destination": "/artigos/fraudes-bancarias-digitais-e-responsabilidade-civil-seus-direitos-e-como-agir",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/fraudes-bancarias-digitais-responsabilidade-civil-e-como-se-proteger",
+      "destination": "/artigos/fraudes-bancarias-digitais-e-responsabilidade-civil-seus-direitos-e-como-agir",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/fraudes-eletronicas-e-consequencias-no-direito-penal-brasileiro",
+      "destination": "/artigos/fraudes-eletronicas-como-o-direito-penal-protege-vitimas-e-responsabiliza-autores",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/fraudes-eletronicas-e-o-direito-penal-crimes-riscos-e-responsabilidades",
+      "destination": "/artigos/fraudes-eletronicas-como-o-direito-penal-protege-vitimas-e-responsabiliza-autores",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/fraudes-eletronicas-e-o-direito-penal-entenda-os-golpes-virtuais-e-suas-consequencias-juridicas",
+      "destination": "/artigos/fraudes-eletronicas-como-o-direito-penal-protege-vitimas-e-responsabiliza-autores",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/fraudes-eletronicas-e-suas-consequencias-no-direito-penal-brasileiro",
+      "destination": "/artigos/fraudes-eletronicas-como-o-direito-penal-protege-vitimas-e-responsabiliza-autores",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/golpes-digitais-e-a-responsabilidade-juridica-das-plataformas-de-internet",
+      "destination": "/artigos/golpes-digitais-e-responsabilidade-juridica-das-plataformas-direitos-e-dever-de-seguranca",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/golpes-digitais-e-responsabilidade-das-plataformas-o-que-voce-precisa-saber",
+      "destination": "/artigos/golpes-digitais-e-responsabilidade-juridica-das-plataformas-direitos-e-dever-de-seguranca",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/golpes-digitais-e-responsabilidade-juridica-das-plataformas",
+      "destination": "/artigos/golpes-digitais-e-responsabilidade-juridica-das-plataformas-direitos-e-dever-de-seguranca",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/golpes-digitais-e-responsabilidade-juridica-das-plataformas-guia-de-direitos",
+      "destination": "/artigos/golpes-digitais-e-responsabilidade-juridica-das-plataformas-direitos-e-dever-de-seguranca",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/guia-do-direito-do-consumidor-nas-compras-pela-internet-seus-direitos-protegidos",
+      "destination": "/artigos/direito-do-consumidor-nas-compras-pela-internet-guia-completo-e-pratico",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/inteligencia-artificial-e-responsabilidade-civil-quem-paga-paga-pelo-dano",
+      "destination": "/artigos/inteligencia-artificial-e-responsabilidade-civil-quem-responde-pelos-danos",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/invasao-de-dispositivo-informatico-aspectos-legais-crimes-e-consequencias-juridicas",
+      "destination": "/artigos/invasao-de-dispositivo-informatico-crimes-direitos-das-vitimas-e-consequencias-juridicas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/invasao-de-dispositivo-informatico-consequencias-juridicas-e-como-se-proteger",
+      "destination": "/artigos/invasao-de-dispositivo-informatico-crimes-direitos-das-vitimas-e-consequencias-juridicas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/invasao-de-dispositivo-informatico-consequencias-juridicas-e-direitos-da-vitima",
+      "destination": "/artigos/invasao-de-dispositivo-informatico-crimes-direitos-das-vitimas-e-consequencias-juridicas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/invasao-de-dispositivo-informatico-crime-direitos-e-consequencias-juridicas",
+      "destination": "/artigos/invasao-de-dispositivo-informatico-crimes-direitos-das-vitimas-e-consequencias-juridicas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/invasao-de-dispositivo-informatico-entenda-o-crime-e-suas-consequencias-juridicas",
+      "destination": "/artigos/invasao-de-dispositivo-informatico-crimes-direitos-das-vitimas-e-consequencias-juridicas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/invasao-dispositivo-informatico-consequencias-juridicas",
+      "destination": "/artigos/invasao-de-dispositivo-informatico-crimes-direitos-das-vitimas-e-consequencias-juridicas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/lgpd-e-a-protecao-de-dados-pessoais-nas-relacoes-digitais-guia-completo-dos-seus-direitos",
+      "destination": "/artigos/protecao-de-dados-pessoais-e-responsabilidade-no-ambiente-digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/lgpd-e-protecao-de-dados-pessoais-nas-relacoes-digitais",
+      "destination": "/artigos/protecao-de-dados-pessoais-e-responsabilidade-no-ambiente-digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/lgpd-erros-comuns",
+      "destination": "/artigos/protecao-de-dados-pessoais-e-responsabilidade-no-ambiente-digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/marco-civil-da-internet-e-seus-reflexos-praticos-na-protecao-de-direitos-digitais-no-brasil",
+      "destination": "/artigos/marco-civil-da-internet-entenda-os-reflexos-praticos-e-seus-direitos-digitais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/marco-civil-da-internet-reflexos-praticos-para-usuarios-e-empresas",
+      "destination": "/artigos/marco-civil-da-internet-entenda-os-reflexos-praticos-e-seus-direitos-digitais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/marco-civil-da-internet-seus-reflexos-praticos-e-direitos-digitais",
+      "destination": "/artigos/marco-civil-da-internet-entenda-os-reflexos-praticos-e-seus-direitos-digitais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/monitoramento-de-empregados-e-lgpd-limites-eticos-e-juridicos-no-trabalho",
+      "destination": "/artigos/monitoramento-de-empregados-e-protecao-de-dados-limites-trabalhistas-e-a-lgpd",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/monitoramento-de-empregados-e-lgpd-limites-juridicos-e-privacidade-no-trabalho",
+      "destination": "/artigos/monitoramento-de-empregados-e-protecao-de-dados-limites-trabalhistas-e-a-lgpd",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/monitoramento-de-empregados-e-protecao-de-dados-direitos-e-limites-legais",
+      "destination": "/artigos/monitoramento-de-empregados-e-protecao-de-dados-limites-trabalhistas-e-a-lgpd",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/monitoramento-de-empregados-e-protecao-de-dados-limites-legais-e-a-lgpd",
+      "destination": "/artigos/monitoramento-de-empregados-e-protecao-de-dados-limites-trabalhistas-e-a-lgpd",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/monitoramento-de-empregados-e-protecao-de-dados-limites-legais-e-boas-praticas",
+      "destination": "/artigos/monitoramento-de-empregados-e-protecao-de-dados-limites-trabalhistas-e-a-lgpd",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/monitoramento-de-empregados-e-protecao-de-dados-limites-legais-e-lgpd",
+      "destination": "/artigos/monitoramento-de-empregados-e-protecao-de-dados-limites-trabalhistas-e-a-lgpd",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/nfts-e-propriedade-intelectual-guia-juridico-para-o-mercado-digital",
+      "destination": "/artigos/nfts-e-propriedade-intelectual-protegendo-direitos-autorais-na-era-digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/nfts-e-propriedade-intelectual-o-que-voce-realmente-possui-no-mundo-digital",
+      "destination": "/artigos/nfts-e-propriedade-intelectual-protegendo-direitos-autorais-na-era-digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/o-marco-civil-da-internet-na-pratica-direitos-deveres-e-responsabilidades-digitais",
+      "destination": "/artigos/marco-civil-da-internet-entenda-os-reflexos-praticos-e-seus-direitos-digitais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/ofensas-nas-redes-sociais-consequencias-juridicas-e-como-se-proteger",
+      "destination": "/artigos/ofensas-nas-redes-sociais-e-suas-consequencias-juridicas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/ofensas-nas-redes-sociais-limites-da-liberdade-de-expressao-e-consequencias-juridicas",
+      "destination": "/artigos/ofensas-nas-redes-sociais-e-suas-consequencias-juridicas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/ofensas-nas-redes-sociais-responsabilidade-civil-e-criminal-na-era-digital",
+      "destination": "/artigos/ofensas-nas-redes-sociais-e-suas-consequencias-juridicas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/ofensas-redes-sociais-consequencias-juridicas",
+      "destination": "/artigos/ofensas-nas-redes-sociais-e-suas-consequencias-juridicas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/perseguicao-digital-protecao-juridica-vitima",
+      "destination": "/artigos/stalking-virtual-consequencias-juridicas-e-como-se-proteger-da-perseguicao-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/phishing-e-engenharia-social-aspectos-juridicos-e-protecao-do-consumidor",
+      "destination": "/artigos/phishing-e-engenharia-social-aspectos-juridicos-e-direitos-das-vitimas",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/preservacao-de-provas-digitais-como-validar-mensagens-e-prints-em-processos-judiciais",
+      "destination": "/artigos/provas-digitais-importancia-e-admissibilidade-nos-processos-judiciais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/preservacao-de-provas-digitais-em-conflitos-juridicos-guia-pratico",
+      "destination": "/artigos/provas-digitais-importancia-e-admissibilidade-nos-processos-judiciais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/preservacao-de-provas-digitais-em-conflitos-juridicos-guia-pratico-e-legal",
+      "destination": "/artigos/provas-digitais-importancia-e-admissibilidade-nos-processos-judiciais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/protecao-dados-pessoais",
+      "destination": "/artigos/protecao-de-dados-pessoais-e-responsabilidade-no-ambiente-digital",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/provas-digitais-e-sua-importancia-em-processos-judiciais-guia-completo",
+      "destination": "/artigos/provas-digitais-importancia-e-admissibilidade-nos-processos-judiciais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/provas-digitais-importancia-validade-e-boas-praticas-no-processo-judicial",
+      "destination": "/artigos/provas-digitais-importancia-e-admissibilidade-nos-processos-judiciais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/provas-digitais-no-processo-judicial-validade-cadeia-de-custodia-e-aspectos-legais",
+      "destination": "/artigos/provas-digitais-importancia-e-admissibilidade-nos-processos-judiciais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/provas-digitais-relevancia-e-cuidados-em-processos-judiciais",
+      "destination": "/artigos/provas-digitais-importancia-e-admissibilidade-nos-processos-judiciais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/regulamentacao-criptomoedas",
+      "destination": "/artigos/criptomoedas-e-regulamentacao-juridica-no-brasil-o-guia-completo-para-investidores",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/regulamentacao-das-criptomoedas-no-brasil-direitos-deveres-e-seguranca-juridica-dos-ativos-virtuais",
+      "destination": "/artigos/criptomoedas-e-regulamentacao-juridica-no-brasil-o-guia-completo-para-investidores",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-completo",
+      "destination": "/artigos/remocao-de-conteudo-online-e-responsabilidade-das-plataformas-no-brasil",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-juridico",
+      "destination": "/artigos/remocao-de-conteudo-online-e-responsabilidade-das-plataformas-no-brasil",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-juridico-completo",
+      "destination": "/artigos/remocao-de-conteudo-online-e-responsabilidade-das-plataformas-no-brasil",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/remocao-de-conteudo-online-e-responsabilidade-das-plataformas-guia-pratico",
+      "destination": "/artigos/remocao-de-conteudo-online-e-responsabilidade-das-plataformas-no-brasil",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-civil-no-direito-digital-guia-completo-para-garantir-seus-direitos-online",
+      "destination": "/artigos/responsabilidade-civil-por-danos-na-internet-direitos-e-indenizacoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-civil-por-danos-causados-na-internet-guia-pratico",
+      "destination": "/artigos/responsabilidade-civil-por-danos-na-internet-direitos-e-indenizacoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-civil-por-danos-na-internet-guia-completo-dos-seus-direitos",
+      "destination": "/artigos/responsabilidade-civil-por-danos-na-internet-direitos-e-indenizacoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-civil-por-danos-na-internet-guia-completo-sobre-seus-direitos",
+      "destination": "/artigos/responsabilidade-civil-por-danos-na-internet-direitos-e-indenizacoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-de-marketplaces-nas-relacoes-de-consumo",
+      "destination": "/artigos/responsabilidade-de-marketplaces-nas-relacoes-de-consumo-o-que-diz-a-lei",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-de-marketplaces-nas-relacoes-de-consumo-direitos-e-deveres-das-plataformas",
+      "destination": "/artigos/responsabilidade-de-marketplaces-nas-relacoes-de-consumo-o-que-diz-a-lei",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-de-marketplaces-nas-relacoes-de-consumo-guia-completo",
+      "destination": "/artigos/responsabilidade-de-marketplaces-nas-relacoes-de-consumo-o-que-diz-a-lei",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-dos-marketplaces-nas-relacoes-de-consumo",
+      "destination": "/artigos/responsabilidade-de-marketplaces-nas-relacoes-de-consumo-o-que-diz-a-lei",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-dos-marketplaces-no-codigo-de-defesa-do-consumidor",
+      "destination": "/artigos/responsabilidade-de-marketplaces-nas-relacoes-de-consumo-o-que-diz-a-lei",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-dos-provedores-de-internet-no-brasil-direitos-e-deveres",
+      "destination": "/artigos/marco-civil-da-internet-entenda-os-reflexos-praticos-e-seus-direitos-digitais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-dos-provedores-de-internet-no-brasil-guia-juridico",
+      "destination": "/artigos/marco-civil-da-internet-entenda-os-reflexos-praticos-e-seus-direitos-digitais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-dos-provedores-de-internet-no-brasil-regras-excecoes-e-o-marco-civil",
+      "destination": "/artigos/marco-civil-da-internet-entenda-os-reflexos-praticos-e-seus-direitos-digitais",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-por-conteudo-ilicito-na-internet-guia-completo",
+      "destination": "/artigos/responsabilidade-por-conteudo-ilicito-na-internet-direitos-e-deveres",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-por-conteudo-ilicito-na-internet-regras-plataformas-e-reparacao-de-danos",
+      "destination": "/artigos/responsabilidade-por-conteudo-ilicito-na-internet-direitos-e-deveres",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-por-publicacao-de-conteudo-ilicito-na-internet",
+      "destination": "/artigos/responsabilidade-por-conteudo-ilicito-na-internet-direitos-e-deveres",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/responsabilidade-por-publicacao-de-conteudo-ilicito-na-internet-guia-juridico-completo",
+      "destination": "/artigos/responsabilidade-por-conteudo-ilicito-na-internet-direitos-e-deveres",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/revenge-porn-como-a-lei-protege-a-vitima-e-quais-sao-os-passos-para-buscar-justica",
+      "destination": "/artigos/revenge-porn-e-tutela-juridica-da-vitima-seus-direitos-e-como-agir",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/revenge-porn-e-tutela-juridica-como-a-lei-protege-as-vitimas-no-brasil",
+      "destination": "/artigos/revenge-porn-e-tutela-juridica-da-vitima-seus-direitos-e-como-agir",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/revenge-porn-e-tutela-juridica-da-vitima-guia-completo-sobre-direitos-e-protecao-digital",
+      "destination": "/artigos/revenge-porn-e-tutela-juridica-da-vitima-seus-direitos-e-como-agir",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/revenge-porn-e-tutela-juridica-da-vitima-protecao-direitos-e-medidas-cabiveis",
+      "destination": "/artigos/revenge-porn-e-tutela-juridica-da-vitima-seus-direitos-e-como-agir",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/stalking-virtual-consequencias-juridicas-e-como-se-proteger",
+      "destination": "/artigos/stalking-virtual-consequencias-juridicas-e-como-se-proteger-da-perseguicao-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/stalking-virtual-consequencias-juridicas-lei-14132-2021",
+      "destination": "/artigos/stalking-virtual-consequencias-juridicas-e-como-se-proteger-da-perseguicao-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/stalking-virtual-direitos-legislacao-e-como-se-proteger",
+      "destination": "/artigos/stalking-virtual-consequencias-juridicas-e-como-se-proteger-da-perseguicao-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/stalking-virtual-e-suas-consequencias-juridicas-no-brasil",
+      "destination": "/artigos/stalking-virtual-consequencias-juridicas-e-como-se-proteger-da-perseguicao-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/stalking-virtual-entenda-as-consequencias-juridicas-e-como-se-proteger",
+      "destination": "/artigos/stalking-virtual-consequencias-juridicas-e-como-se-proteger-da-perseguicao-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/stalking-virtual-o-que-e-e-quais-as-consequencias-juridicas-no-brasil",
+      "destination": "/artigos/stalking-virtual-consequencias-juridicas-e-como-se-proteger-da-perseguicao-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/uso-indevido-de-imagem-na-internet-e-responsabilidade-civil",
+      "destination": "/artigos/uso-indevido-de-imagem-na-internet-responsabilidade-civil-e-protecao-de-direitos",
+      "statusCode": 301
+    },
+    {
+      "source": "/artigos/vazamento-de-dados-consequencias-juridicas-e-como-se-proteger",
+      "destination": "/artigos/vazamento-de-dados-e-possiveis-consequencias-juridicas",
+      "statusCode": 301
     }
   ]
 }

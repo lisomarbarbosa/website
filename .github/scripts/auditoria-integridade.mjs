@@ -11,6 +11,12 @@ const contentFiles = readdirSync(CONTENT_DIR).filter((file) => file.endsWith(".t
 const blogData = readFileSync(BLOG_DATA_PATH, "utf8");
 const appSource = readFileSync(APP_PATH, "utf8");
 const articlePageSource = readFileSync(ARTICLE_PAGE_PATH, "utf8");
+// Consolidação SEO 25 dez 2026: conteúdo fora da lista é válido se tiver
+// redirect permanente no vercel.json para o artigo pilar.
+const vercel = JSON.parse(readFileSync(join(ROOT, "vercel.json"), "utf8"));
+const redirected = new Set((vercel.redirects || [])
+  .map((r) => (r.source || "").match(/^\/artigos\/(.+)$/)?.[1])
+  .filter(Boolean));
 const slugs = [...blogData.matchAll(/^\s*slug:\s*['"]([^'"]+)['"]/gm)].map((match) => match[1]);
 const errors = [];
 
@@ -25,8 +31,11 @@ for (const slug of slugs) {
 
 for (const file of contentFiles) {
   const slug = file.slice(0, -3);
-  if (!slugs.includes(slug)) {
-    errors.push(`Content module "${file}" is not registered in src/data/blog.ts.`);
+  if (!slugs.includes(slug) && !redirected.has(slug)) {
+    errors.push(`Content module "${file}" is not registered in src/data/blog.ts and has no redirect.`);
+  }
+  if (slugs.includes(slug) && redirected.has(slug)) {
+    errors.push(`Article "${slug}" is both published and redirected.`);
   }
 }
 
