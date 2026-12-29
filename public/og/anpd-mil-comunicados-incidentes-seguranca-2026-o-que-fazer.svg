@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="ANPD mais de mil comunicados de incidentes em 2026">
+  <title>ANPD mais de mil comunicados de incidentes em 2026</title>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#131720"/><stop offset="1" stop-color="#311D4D"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="930" cy="300" r="150" fill="none" stroke="#FFC61A" stroke-width="10"/>
+  <path d="M850 300 L915 365 L1025 235" fill="none" stroke="#FFC61A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFC61A">DIREITO DIGITAL</text>
+  <text x="70" y="214" font-family="DejaVu Sans, Arial, sans-serif" font-size="56" font-weight="bold" fill="#FFFFFF">ANPD: mais de mil</text>
+  <text x="70" y="292" font-family="DejaVu Sans, Arial, sans-serif" font-size="56" font-weight="bold" fill="#FFFFFF">incidentes em 2026</text>
+  <text x="70" y="570" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" fill="#C8D2E1">lisomarbarbosa.adv.br</text>
+  <rect y="616" width="1200" height="14" fill="#FFC61A"/>
+</svg>

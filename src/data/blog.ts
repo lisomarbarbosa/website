@@ -11,6 +11,51 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'anpd-radar-ransomware-1236-incidentes-2026-lgpd',
+    title: 'ANPD publica Radar sobre ransomware após 1.236 incidentes em 2026: o que muda para empresas e para você',
+    excerpt: 'A ANPD publicou em 28 de dezembro de 2026 o Radar Tecnológico número 7, sobre ransomware, após os comunicados de incidentes saltarem de 395 em 2025 para 1.236 em 2026, alta de 235 por cento. Entre janeiro de 2021 e setembro de 2026, o sequestro de dados respondeu por cerca de 26 por cento dos 2.028 incidentes comunicados. Entenda a dupla extorsão, o prazo de três dias úteis da LGPD e as sanções.',
+    date: '2026-12-29',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://www.lisomarbarbosa.adv.br/og/anpd-radar-ransomware-1236-incidentes-2026-lgpd.svg',
+  },
+  {
+    slug: 'mega-da-virada-2026-golpes-sites-falsos-boloes-caixa-alerta',
+    title: 'Mega da Virada 2026: Caixa alerta para sites falsos, bolões que não existem e falso prêmio antes do sorteio de R$ 1 bilhão',
+    excerpt: 'A Caixa alertou para quatro golpes ligados à Mega da Virada 2026: site clonado, bolão falso em rede social e grupo de mensagens, mensagem de falso prêmio pedindo taxa e falso atendimento pedindo senha e código. Apostas individuais até as 22h de 31 de dezembro, bolões digitais até as 9h de 1º de janeiro de 2027, sorteio às 11h do dia 1º e prêmio estimado em mais de R$ 1 bilhão. Entenda como se proteger e o que fazer se já pagou.',
+    date: '2026-12-28',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://www.lisomarbarbosa.adv.br/og/mega-da-virada-2026-golpes-sites-falsos-boloes-caixa-alerta.svg',
+  },
+  {
+    slug: 'anpd-mil-comunicados-incidentes-seguranca-2026-o-que-fazer',
+    title: 'ANPD passa de mil comunicados de incidentes em 2026: o que esse número diz sobre os seus dados',
+    excerpt: 'A ANPD recebeu mais de mil comunicados de incidentes de segurança entre 1º de janeiro e 15 de dezembro de 2026, contra 395 em todo o ano de 2025, alta de cerca de 150 por cento. Até setembro eram 423. Entenda o que comunicado significa, por que o volume disparou e o que fazer se uma empresa avisar que seus dados foram afetados.',
+    date: '2026-12-27',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://www.lisomarbarbosa.adv.br/og/anpd-mil-comunicados-incidentes-seguranca-2026-o-que-fazer.svg',
+  },
+  {
+    slug: 'banco-paulista-bc-alerta-evento-cibernetico-fraude-str',
+    title: 'Banco Paulista: Banco Central alerta bancos sobre possível evento cibernético ou fraude e pede bloqueio de valores suspeitos',
+    excerpt: 'Em 24 de dezembro de 2026, o Banco Central alertou participantes do STR sobre um possível evento cibernético ou fraude envolvendo o Banco Paulista e recomendou bloquear recursos recebidos em operações suspeitas. O banco confirmou o incidente de segurança e afirmou que sistemas, dados e valores de clientes estão preservados. Entenda o que foi confirmado, o que não foi e como não cair no golpe seguinte.',
+    date: '2026-12-26',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://www.lisomarbarbosa.adv.br/og/banco-paulista-bc-alerta-evento-cibernetico-fraude-str.svg',
+  },
+  {
+    slug: 'golpe-kit-natal-sadia-cacau-show-bauducco-quiz-falso',
+    title: 'Golpe do kit de Natal usa Sadia, Cacau Show e Bauducco: quiz falso pede seus dados e cobra frete',
+    excerpt: 'Campanhas falsas usaram Sadia, Cacau Show e Bauducco prometendo kits de Natal, chocolates, panetones e cestas, com quiz, roleta, pedido de dados pessoais e cobrança de frete. As três empresas negaram vínculo. Entenda como o phishing funciona, os sinais de alerta e o que fazer se você preencheu dados ou pagou por Pix.',
+    date: '2026-12-25',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://www.lisomarbarbosa.adv.br/og/golpe-kit-natal-sadia-cacau-show-bauducco-quiz-falso.svg',
+  },
+  {
     slug: 'ransomware-radioterapia-unicamp-sessoes-remarcadas-lgpd',
     title: 'Ransomware trava radioterapia da Unicamp e remarca sessões: sem vazamento, o dano já aconteceu',
     excerpt: 'Um ransomware atingiu em 20 de dezembro de 2026 um computador ligado ao sistema de radioterapia do Hospital da Mulher da Unicamp, em Campinas, e sessões marcadas de 21 a 23 de dezembro foram remarcadas. Segundo a Unicamp, o sistema foi restaurado com cópias de segurança, sem perda definitiva nem vazamento de dados e sem prejuízo ao planejamento clínico. Entenda o que a LGPD exige quando o dado de saúde trava.',
@@ -626,7 +671,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-09-18',
     readTime: '10 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1782330300311-fbe6f4389012?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5NzUyNjI3fA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/calunia-e-injuria-no-ambiente-digital-o-que-voce-precisa-saber.svg',
   },
 
 
@@ -684,7 +729,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-09-11',
     readTime: '9 min',
     category: 'Direito Digital',
-    image: 'https://images.unsplash.com/photo-1782330389279-6f1f273799c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDM3NzY4fDB8MXxyYW5kb218fHx8fHx8fHwxNzg5MTQ4MTM1fA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://www.lisomarbarbosa.adv.br/og/vazamento-de-dados-e-possiveis-consequencias-juridicas.svg',
   },
 
   {
