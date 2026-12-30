@@ -1,0 +1,83 @@
+export const slug = 'brasil-bitcoin-suspende-acesso-incidente-carteiras-o-que-fazer';
+export const title = 'Brasil Bitcoin suspende acesso após incidente nas carteiras: o que fazer se você tem saldo';
+export const description = 'A Brasil Bitcoin suspendeu o acesso à plataforma em 29 de dezembro de 2026 após identificar um incidente de segurança em carteiras de criptoativos. A Scam Sniffer estimou saídas de cerca de US$ 6,7 milhões em 15 blockchains, mas a empresa não confirmou perda, não disse se fundos de clientes foram afetados e não deu prazo para reabrir. Entenda o que guardar, o que não fazer e o que a Lei 14.478/2022 garante.';
+export const excerpt = 'A Brasil Bitcoin suspendeu o acesso à plataforma em 29 de dezembro de 2026 após identificar um incidente de segurança em carteiras de criptoativos. A Scam Sniffer estimou saídas de cerca de US$ 6,7 milhões em 15 blockchains, mas a empresa não confirmou perda, não disse se fundos de clientes foram afetados e não deu prazo para reabrir. Entenda o que guardar, o que não fazer e o que a Lei 14.478/2022 garante.';
+export const date = '2026-12-30';
+export const image = 'https://www.lisomarbarbosa.adv.br/og/brasil-bitcoin-suspende-acesso-incidente-carteiras-o-que-fazer.svg';
+export const category = 'Direito Digital';
+export const readTime = '13 min';
+
+export const content = `
+# Brasil Bitcoin suspende acesso após incidente nas carteiras: o que fazer se você tem saldo
+
+A Brasil Bitcoin suspendeu temporariamente o acesso à plataforma em 29 de dezembro de 2026, depois de identificar, na manhã daquele dia, um incidente de segurança em carteiras de criptoativos da empresa. Para quem tinha saldo, o problema é direto: a conta não abre, o saque não anda e, até o comunicado conhecido, a empresa não informou eventual perda, não disse se recursos de clientes foram atingidos e não deu data para a volta do acesso.
+
+Empresas que acompanham transações públicas estimaram saídas relevantes das carteiras ligadas à corretora. A Scam Sniffer estimou cerca de US$ 6,7 milhões em 15 blockchains, com quase metade na rede Tron e cerca de US$ 1,4 milhão em bitcoin. São estimativas de terceiros, não confirmação da empresa. Elas mostram movimentação na rede, mas não fecham a conta do prejuízo nem provam quanto pertencia a clientes e quanto pertencia à corretora.
+
+> **Resumo rápido: em 29 de dezembro de 2026, a Brasil Bitcoin identificou um incidente de segurança em carteiras de criptoativos e suspendeu o acesso como medida preventiva. Disse rastrear os ativos com parceiros do setor e autoridades. A Scam Sniffer estimou saídas de cerca de US$ 6,7 milhões em 15 blockchains, mas a corretora não confirmou perda, não informou se fundos de clientes foram afetados e não deu prazo para reabrir. Quem tem saldo deve guardar provas, não depositar mais e desconfiar de falso suporte.**
+
+## O que a empresa confirmou e o que continua sem resposta
+
+Segundo a cobertura do caso, a empresa identificou o incidente na manhã de terça-feira, 29 de dezembro, suspendeu o acesso para realizar as investigações necessárias e passou a rastrear os ativos com parceiros do setor e autoridades. Também disse que divulgaria novas informações nos canais oficiais. O comunicado saiu às 14h22 no horário universal coordenado, o UTC, ou 11h22 em Belém e em Brasília.
+
+O comunicado não traz o que mais interessa a quem tem dinheiro parado. Não há valor confirmado de perda, explicação da causa, afirmação de que os saldos dos clientes estão intactos, prazo de reabertura nem promessa de ressarcimento. Também não há lista de carteiras afetadas nem orientação sobre depósitos já enviados. Esse silêncio não autoriza concluir o pior nem tratar o caso como resolvido. Separe fato confirmado, estimativa externa e pergunta aberta.
+
+A Brasil Bitcoin afirma ter mais de 600 mil clientes, segundo a cobertura internacional. Quando uma plataforma desse tamanho fecha a porta de um dia para o outro, mesmo por prevenção, o cliente perde a capacidade de conferir saldo, baixar extrato e sacar. A primeira providência não é discutir a cotação do bitcoin. É preservar prova do que existia na conta antes do fechamento. E atenção ao nome parecido: Brasil Bitcoin e Mercado Bitcoin são empresas diferentes, e este incidente envolve só a primeira.
+
+## Por que os números das estimativas mudaram ao longo do dia
+
+Quem acompanhou as notícias em 29 de dezembro viu valores diferentes em poucas horas. Isso não significa, por si só, número inventado. Os primeiros alertas contam só as primeiras transações percebidas. Depois, com mais redes e endereços, a soma cresce. A SlowMist, outra empresa de segurança citada, pediu investigação cerca de meia hora depois do início das transferências sinalizadas e, no primeiro alerta, contou cerca de US$ 1,83 milhão, incluindo 26,42 bitcoins e tokens da rede Ethereum. A Scam Sniffer atualizou a estimativa para cerca de US$ 6,7 milhões em 15 blockchains.
+
+Na estimativa atualizada, foram cerca de US$ 3,27 milhões na rede Tron, quase metade do total, cerca de US$ 1,4 milhão em bitcoin e cerca de US$ 1,2 milhão na rede Ethereum. As transferências teriam começado por volta das 8h15 UTC, ou 5h15 em Belém e em Brasília, a partir de carteiras quentes. Carteira quente é a carteira conectada à internet, usada para depósitos e saques do dia a dia. Ela é necessária para a operação rápida, mas fica mais exposta do que a carteira guardada fora da rede. Por isso, ela costuma guardar só parte dos recursos.
+
+Aqui aparece um cuidado jurídico e prático. Dizer que saiu determinado valor de carteiras ligadas à empresa não é o mesmo que dizer que era todo de clientes, que nunca será recuperado ou que a empresa ficou sem recursos para pagar saldos. Também não é dizer que nada aconteceu. O rastreamento em rede pública é pista forte de movimentação anormal, ainda mais com a empresa confirmando incidente e fechando o acesso. Mas o fechamento da conta depende de dados que só a corretora e as autoridades têm: endereços afetados, saldos de clientes, bloqueios, recuperações e reservas.
+
+Pouco antes, em 10 de dezembro de 2026, a Brasil Bitcoin havia publicado seu primeiro relatório público de prova de reservas, segundo a cobertura. Ele indicava 67,33 bitcoins em reservas diante de 66,16 bitcoins devidos a clientes, conforme o SpaceMoney citado na reportagem. Prova de reservas é retrato de um momento, para mostrar que a empresa tinha criptoativos para cobrir o que devia aos clientes naquela data. Não é garantia permanente e não responde pelo que aconteceu dezenove dias depois. A empresa não informou se aqueles números continuam válidos.
+
+## O que fazer agora se você tem saldo na Brasil Bitcoin
+
+A primeira regra é não colocar mais dinheiro no problema. Não faça novos depósitos em reais e não envie criptoativos para endereços antigos da conta enquanto a empresa não disser, em canal oficial, quais carteiras estão seguras. Endereço salvo pode continuar recebendo transferência mesmo com a plataforma fechada. Se a carteira de destino estiver comprometida, o depósito novo pode sair do seu controle em segundos, e transferência confirmada costuma ser difícil de desfazer.
+
+A segunda regra é juntar prova agora mesmo hoje. Separe extratos, capturas de tela do saldo, e-mails de confirmação de compra e venda, comprovantes dos Pix enviados à corretora, comprovantes de saque, códigos das transações de criptoativos, os hashes, e mensagens oficiais recebidas. Guarde os arquivos originais, sem editar, e anote data e hora de cada documento. Prova boa é prova que outra pessoa consegue conferir depois, sem depender da sua lembrança.
+
+A terceira regra é formalizar o pedido de informação por escrito, no canal oficial que você já conhecia antes do incidente. Peça a posição da conta, o saldo em reais e em cada criptoativo, a situação de depósitos e saques pendentes e o prazo para resposta. Guarde protocolo, cópia da mensagem e resposta. Se o canal estiver fora do ar, registre a tentativa com data, hora e captura da tela de erro. Esse registro mostra que você buscou a empresa.
+
+A quarta regra é proteger o resto da sua vida digital. Se a senha da corretora é a mesma de e-mail, banco, rede social ou outra corretora, troque essa senha nos outros serviços e ative a verificação em duas etapas onde ela existir. Não há confirmação de vazamento de senhas de clientes neste caso. Mesmo assim, senha repetida transforma qualquer vazamento em chave mestra, e a troca é precaução barata.
+
+A quinta regra é desconfiar da segunda onda. Depois de incidente em corretora, costuma aparecer falso suporte prometendo liberar saldo ou recuperar moeda mediante taxa, senha, código de verificação ou frase de recuperação. Nenhuma corretora precisa da sua senha nem da sua frase de recuperação para devolver dinheiro. Frase de recuperação é a sequência de palavras que controla uma carteira própria; quem a recebe passa a controlar os ativos. Não pague taxa a desconhecido que se apresenta como funcionário em rede social ou aplicativo de mensagens.
+
+Se a empresa não responder ou responder de forma vaga, a reclamação pode ir ao Procon e à plataforma consumidor.gov.br, se a empresa estiver cadastrada nela. Também é possível reclamar ao Banco Central, que supervisiona o setor. O Banco Central usa reclamações na fiscalização, mas não resolve sozinho o caso individual nem manda pagar um saldo específico. Para cobrar prejuízo concreto, com perda comprovada e negativa ou demora injustificada, o caminho pode ser a Justiça, com as provas reunidas.
+
+## A corretora tem de devolver o dinheiro se houve perda?
+
+A resposta curta é que criptoativo não tem cobertura do Fundo Garantidor de Créditos, o FGC. Se houver perda de clientes, a cobrança recai sobre a própria empresa, e não sobre um fundo de garantia como em alguns produtos bancários. Por isso importa saber se a perda atingiu recursos de clientes, qual é o tamanho dela e se a empresa pode recompor saldos. Sem essas respostas, prometer devolução integral ou afirmar que ninguém receberá nada seria chute.
+
+A lei brasileira não deixa o cliente sem regra. A Lei número 14.478, de 21 de dezembro de 2022, o Marco Legal dos Ativos Virtuais, define ativo virtual como representação digital de valor negociável ou transferível por meios eletrônicos, usada para pagamento ou investimento, com exclusões como moeda nacional e moeda eletrônica. A mesma lei considera prestadora a pessoa jurídica que executa, em nome de terceiros, serviços como troca entre ativo virtual e moeda, troca entre ativos virtuais, transferência e custódia ou administração de ativos virtuais.
+
+Custódia é a palavra central. Quando o cliente deixa bitcoin na corretora, em geral ele não guarda sozinho as chaves que movimentam aqueles ativos. Quem controla as carteiras é a empresa. Por isso, a segurança das carteiras não é detalhe técnico interno. Ela é parte do serviço contratado. Se a empresa guarda o ativo, precisa proteger o acesso, separar recursos, registrar operações e responder pelo que acontece sob sua guarda, conforme a lei, o contrato e as provas de cada caso.
+
+A Lei número 14.478, de 2022, também manda aplicar, no que couber, o Código de Defesa do Consumidor às operações no mercado de ativos virtuais. A relação entre corretora e cliente não é terra sem lei só porque o ativo é digital. Informação clara, segurança do serviço e reparação de dano entram na conversa. O Código, porém, não transforma investimento de risco em investimento garantido. Variação de preço é risco de mercado. Sumir saldo por falha de custódia é outra discussão.
+
+As diretrizes da lei reforçam esse ponto: governança, transparência nas operações, segurança da informação, proteção de dados pessoais, proteção e defesa de consumidores e usuários, proteção à poupança popular e solidez e eficiência das operações. Quem guarda dinheiro e criptoativo de muita gente precisa mostrar organização compatível com essa confiança. Quando um incidente fecha a plataforma, transparência vira obrigação prática: dizer o que aconteceu, quem foi atingido, o que está sendo feito e quando o cliente volta a acessar o que é dele.
+
+A cobertura lembrou ainda que, em 2025, a Quarta Turma do Superior Tribunal de Justiça responsabilizou uma plataforma pelo sumiço de 3,8 bitcoins da conta de um cliente, mesmo com a empresa alegando invasão do computador dele. Esse precedente não decide automaticamente o caso da Brasil Bitcoin, porque cada processo depende das provas e da forma como a perda ocorreu. Mas mostra que tribunal já enfrentou o tema e não aceitou, naquele caso, jogar todo o prejuízo no cliente só com a alegação de invasão do aparelho dele.
+
+## Autorização, segregação e o projeto que ainda aguarda sanção
+
+Outro ponto de dúvida é a autorização. A Lei número 14.478, de 2022, diz que prestadoras só poderão funcionar no país mediante prévia autorização de órgão ou entidade federal. Na prática, o Banco Central assumiu a regulação e a supervisão do setor. A cobertura de 29 de dezembro informou que o pedido ligado à Brasil Bitcoin foi protocolado em outubro em nome da Brasil 8, empresa ligada a dois sócios da corretora, sem registro de aprovação nas reportagens daquele dia. Quem já operava e pediu no prazo pode continuar até a decisão, nas regras de transição citadas. Estar na fila não é estar autorizado.
+
+Também existe a separação do patrimônio. Segregação patrimonial é separar recursos e criptoativos dos clientes do patrimônio da empresa. O Projeto de Lei número 4.932, de 2023, altera a Lei número 14.478, de 2022, para exigir transferências por contas individualizadas e determinar essa segregação. No registro oficial do Congresso Nacional consultado em 30 de dezembro de 2026, ele consta aprovado pelo Plenário, remetido à sanção em 18 de dezembro de 2026, com prazo de veto ou sanção até 11 de janeiro de 2027. Até essa consulta, ainda não era lei sancionada e publicada.
+
+Essa distinção evita dois erros. O primeiro é dizer que o cliente já tem, por esse projeto, proteção nova e completa neste momento. Projeto enviado à sanção ainda depende da decisão presidencial e da publicação. O segundo é dizer que, sem ele, a empresa pode tratar saldo de cliente como dinheiro próprio. A lei atual já traz governança, transparência, segurança e proteção do consumidor. Se sancionado, o projeto tende a deixar a separação mais expressa em lei, com efeito em dívida, falência ou liquidação. Mas segregação não é seguro contra invasão: ela diz de quem é o ativo, sem impedir ataque a carteira quente.
+
+Para o cliente, a pergunta é concreta. Os saldos estavam separados? Quanto estava em carteira quente? Qual foi a causa? Houve bloqueio em outras plataformas? A empresa tem recursos próprios para recompor eventual perda sem usar saldo de outros clientes? Quando o acesso volta e em que condições? Essas respostas não estão no comunicado conhecido e precisam vir da empresa, com números conferíveis, e não de boato em rede social.
+
+## Conclusão
+
+O incidente de 29 de dezembro de 2026 confirmou o fechamento temporário da plataforma e deixou abertas as perguntas que decidem o tamanho do problema: valor da perda, atingimento de fundos de clientes, causa e data de reabertura. As estimativas externas, como os cerca de US$ 6,7 milhões em 15 blockchains da Scam Sniffer, mostram movimentação anormal relevante, mas não substituem a conta oficial. A prova de reservas de 10 de dezembro é retrato anterior e não garante a situação depois do incidente.
+
+Quem tem saldo deve agir assim: não depositar mais, guardar extratos e comprovantes, pedir posição por escrito em canal oficial, proteger senhas repetidas e recusar falso suporte que peça senha, código, frase de recuperação ou taxa. A Lei número 14.478, de 2022, aplica o Código de Defesa do Consumidor no que couber e coloca segurança, transparência e proteção do usuário como diretrizes do setor. O Projeto de Lei número 4.932, de 2023, aguardava sanção ou veto até 11 de janeiro de 2027. Até a empresa abrir os números, o cliente precisa de prova guardada, informação clara e acesso de volta ao que é seu.
+
+Fontes consultadas: CoinMarketCap, Brasil Bitcoin suspende plataforma após incidente de segurança em carteiras, publicado em 29 de dezembro de 2026, em coinmarketcap.com. Clique Finanças, Brasil Bitcoin fora do ar: o que fazer se você tem saldo, publicado em 29 de dezembro de 2026, em cliquefinancas.com.br. Lei número 14.478, de 21 de dezembro de 2022, texto oficial na Presidência da República, em portaldalegislacao.presidencia.gov.br. Congresso Nacional, Projeto de Lei número 4.932, de 2023, registro oficial de tramitação consultado em 30 de dezembro de 2026, em congressonacional.leg.br.
+
+`;
