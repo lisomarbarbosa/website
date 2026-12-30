@@ -11,6 +11,15 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'brasil-bitcoin-suspende-acesso-incidente-carteiras-o-que-fazer',
+    title: 'Brasil Bitcoin suspende acesso após incidente nas carteiras: o que fazer se você tem saldo',
+    excerpt: 'A Brasil Bitcoin suspendeu o acesso à plataforma em 29 de dezembro de 2026 após identificar um incidente de segurança em carteiras de criptoativos. A Scam Sniffer estimou saídas de cerca de US$ 6,7 milhões em 15 blockchains, mas a empresa não confirmou perda, não disse se fundos de clientes foram afetados e não deu prazo para reabrir. Entenda o que guardar, o que não fazer e o que a Lei 14.478/2022 garante.',
+    date: '2026-12-30',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://www.lisomarbarbosa.adv.br/og/brasil-bitcoin-suspende-acesso-incidente-carteiras-o-que-fazer.svg',
+  },
+  {
     slug: 'anpd-radar-ransomware-1236-incidentes-2026-lgpd',
     title: 'ANPD publica Radar sobre ransomware após 1.236 incidentes em 2026: o que muda para empresas e para você',
     excerpt: 'A ANPD publicou em 28 de dezembro de 2026 o Radar Tecnológico número 7, sobre ransomware, após os comunicados de incidentes saltarem de 395 em 2025 para 1.236 em 2026, alta de 235 por cento. Entre janeiro de 2021 e setembro de 2026, o sequestro de dados respondeu por cerca de 26 por cento dos 2.028 incidentes comunicados. Entenda a dupla extorsão, o prazo de três dias úteis da LGPD e as sanções.',
