@@ -11,6 +11,15 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'banestes-pix-sem-autorizacao-falhas-o-que-fazer',
+    title: 'Banestes: Pix sem autorização e falhas desde 20 de dezembro, o que fazer se saiu dinheiro da sua conta',
+    excerpt: 'Clientes do Banestes relataram falhas desde 20 de dezembro de 2026, Pix indisponível a partir de 24 de dezembro e transferências sem autorização, como mais de R$ 150 mil em menos de 30 minutos. O banco respondeu ao Ministério Público em 30 de dezembro falando em falhas técnicas, manutenção e atividades atípicas, sem explicar a causa. Entenda como contestar pelo MED e o que o Código de Defesa do Consumidor garante.',
+    date: '2026-12-31',
+    readTime: '13 min',
+    category: 'Direito Digital',
+    image: 'https://www.lisomarbarbosa.adv.br/og/banestes-pix-sem-autorizacao-falhas-o-que-fazer.svg',
+  },
+  {
     slug: 'brasil-bitcoin-suspende-acesso-incidente-carteiras-o-que-fazer',
     title: 'Brasil Bitcoin suspende acesso após incidente nas carteiras: o que fazer se você tem saldo',
     excerpt: 'A Brasil Bitcoin suspendeu o acesso à plataforma em 29 de dezembro de 2026 após identificar um incidente de segurança em carteiras de criptoativos. A Scam Sniffer estimou saídas de cerca de US$ 6,7 milhões em 15 blockchains, mas a empresa não confirmou perda, não disse se fundos de clientes foram afetados e não deu prazo para reabrir. Entenda o que guardar, o que não fazer e o que a Lei 14.478/2022 garante.',

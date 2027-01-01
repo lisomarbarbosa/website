@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Banestes Pix sem autorizacao e falhas">
+  <title>Banestes Pix sem autorizacao e falhas</title>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2A4A"/><stop offset="1" stop-color="#5B1A1A"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="850" y="150" width="260" height="170" rx="24" fill="none" stroke="#FFC61A" stroke-width="10"/>
+  <path d="M890 235 L1070 235" stroke="#FFC61A" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="980" cy="405" r="52" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+  <path d="M945 440 L1015 370" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <text x="70" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFC61A">DIREITO DIGITAL</text>
+  <text x="70" y="214" font-family="DejaVu Sans, Arial, sans-serif" font-size="56" font-weight="bold" fill="#FFFFFF">Banestes</text>
+  <text x="70" y="292" font-family="DejaVu Sans, Arial, sans-serif" font-size="56" font-weight="bold" fill="#FFFFFF">Pix sem autorização</text>
+  <text x="70" y="570" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" fill="#C8D2E1">lisomarbarbosa.adv.br</text>
+  <rect y="616" width="1200" height="14" fill="#FFC61A"/>
+</svg>
