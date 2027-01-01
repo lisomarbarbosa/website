@@ -6,9 +6,9 @@
 
 ---
 
-## 📄 banestes-pix-sem-autorizacao-falhas-o-que-fazer.ts
+## 📄 brb-sem-envio-pix-ocorrencia-seguranca-o-que-fazer.ts
 
-**Caminho:** `src/content/blog/banestes-pix-sem-autorizacao-falhas-o-que-fazer.ts`
+**Caminho:** `src/content/blog/brb-sem-envio-pix-ocorrencia-seguranca-o-que-fazer.ts`
 
 | Lei / Norma | Status | Observação |
 |---|---|---|
