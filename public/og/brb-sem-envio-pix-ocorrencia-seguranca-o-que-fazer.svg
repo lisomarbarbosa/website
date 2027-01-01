@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="BRB sem envio de Pix">
+  <title>BRB sem envio de Pix</title>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06231F"/><stop offset="1" stop-color="#123B6D"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="850" y="150" width="260" height="170" rx="24" fill="none" stroke="#32BCAD" stroke-width="10"/>
+  <path d="M890 235 L1070 235" stroke="#32BCAD" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="980" cy="405" r="52" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+  <path d="M945 440 L1015 370" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <text x="70" y="112" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="bold" fill="#32BCAD">DIREITO DIGITAL</text>
+  <text x="70" y="214" font-family="DejaVu Sans, Arial, sans-serif" font-size="56" font-weight="bold" fill="#FFFFFF">BRB</text>
+  <text x="70" y="292" font-family="DejaVu Sans, Arial, sans-serif" font-size="56" font-weight="bold" fill="#FFFFFF">Pix sem envio</text>
+  <text x="70" y="570" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" fill="#C8D2E1">lisomarbarbosa.adv.br</text>
+  <rect y="616" width="1200" height="14" fill="#32BCAD"/>
+</svg>
