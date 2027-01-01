@@ -11,6 +11,15 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'brb-sem-envio-pix-ocorrencia-seguranca-o-que-fazer',
+    title: 'BRB segue sem envio de Pix após ocorrência de segurança: o que funciona, o que guardar e como reclamar',
+    excerpt: 'O BRB suspendeu o Pix em 30 de dezembro de 2026 após identificar uma ocorrência de segurança restrita ao ambiente interno. Em 31 de dezembro, o recebimento foi normalizado, mas o envio continuava indisponível, sem prazo divulgado. O banco afirmou que nenhum cliente sofreu prejuízo e que os dados estão preservados. Entenda o que funciona no feriado, como guardar prova do prejuízo e o que o Código de Defesa do Consumidor garante.',
+    date: '2027-01-01',
+    readTime: '16 min',
+    category: 'Direito Digital',
+    image: 'https://www.lisomarbarbosa.adv.br/og/brb-sem-envio-pix-ocorrencia-seguranca-o-que-fazer.svg',
+  },
+  {
     slug: 'banestes-pix-sem-autorizacao-falhas-o-que-fazer',
     title: 'Banestes: Pix sem autorização e falhas desde 20 de dezembro, o que fazer se saiu dinheiro da sua conta',
     excerpt: 'Clientes do Banestes relataram falhas desde 20 de dezembro de 2026, Pix indisponível a partir de 24 de dezembro e transferências sem autorização, como mais de R$ 150 mil em menos de 30 minutos. O banco respondeu ao Ministério Público em 30 de dezembro falando em falhas técnicas, manutenção e atividades atípicas, sem explicar a causa. Entenda como contestar pelo MED e o que o Código de Defesa do Consumidor garante.',
